@@ -1,7 +1,7 @@
 const VESSEL_API_BASE_URL = 'https://api.vesselapi.com';
 const REFRESH_TIMES_UK = [
-  { hour: 6, minute: 15 },
-  { hour: 18, minute: 15 },
+  { hour: 6, minute: 0 },
+  { hour: 18, minute: 0 },
 ];
 
 const PORTS = [
@@ -197,7 +197,7 @@ export async function handler() {
       ok: true,
       source: 'vesselapi',
       generatedAt: now.toISOString(),
-      refreshSchedule: '06:15 and 18:15 Europe/London',
+      refreshSchedule: '06:00 and 18:00 Europe/London',
       ports,
       partial: ports.length !== PORTS.length,
     });
