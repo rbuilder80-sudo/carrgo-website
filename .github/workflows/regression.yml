@@ -14,3 +14,5 @@ jobs:
           node-version: '22'
       - name: Run Carrgo SaaS regression suite
         run: node tests/regression.js
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
