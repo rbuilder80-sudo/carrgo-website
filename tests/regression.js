@@ -62,7 +62,9 @@ function check(name, ok, detail) {
   const ageSec = poll ? Math.round((Date.now() - new Date(poll)) / 1000) : null;
   check('heartbeat present', poll !== null, 'last-poll=' + (poll || 'NONE'));
   check('heartbeat fresh (<60m)', ageSec !== null && ageSec < 3600, 'age=' + (ageSec === null ? 'n/a' : ageSec + 's'));
-  const tree = await fetch(`https://api.github.com/repos/rbuilder80-sudo/carrgo-website/git/trees/main?recursive=1`, { headers: { Accept: 'application/vnd.github+json' } }).then(r => r.json());
+  const treeHeaders = { Accept: 'application/vnd.github+json' };
+  if (process.env.GITHUB_TOKEN) treeHeaders.Authorization = 'Bearer ' + process.env.GITHUB_TOKEN;
+  const tree = await fetch(`https://api.github.com/repos/rbuilder80-sudo/carrgo-website/git/trees/main?recursive=1`, { headers: treeHeaders }).then(r => r.json());
   const paths = (tree.tree || []).map(x => x.path);
   const doneCount = paths.filter(p => /^tasks\/done\/.+\.md$/.test(p)).length;
   check('tasks completed >= 1', doneCount >= 1, 'done=' + doneCount);
