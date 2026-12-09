@@ -2,7 +2,7 @@ name: Refresh port evidence
 
 # Once-daily refresh of the port-congestion evidence files from VesselAPI.
 # 06:00 UTC is 06:00 London time in winter (GMT); during BST (summer) it runs at 07:00 London time.
-# public/data/port-evidence/ are committed — no site code or pages change.
+# Only data files under public/data/port-evidence/ are committed — no site code or pages change.
 # A push to main triggers the normal deploy, so the refreshed evidence goes
 # live with the next site build. This workflow is not triggered by pushes,
 # so its own commits cannot loop.
