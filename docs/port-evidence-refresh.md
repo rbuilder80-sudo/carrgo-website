@@ -2,15 +2,15 @@
 
 The port congestion tracker (`src/pages/resources/PortCongestion.tsx`) reads
 the static file `public/data/port-evidence/latest.json`. That file is
-refreshed automatically, twice a day, from VesselAPI.
+refreshed automatically, once a day, from VesselAPI.
 
 ## What runs when
 
 - **Workflow:** `.github/workflows/port-evidence-refresh.yml`
-- **Schedule:** 06:00 and 18:00 UTC, every day, plus manual runs via
+- **Schedule:** 06:00 UTC, every day, plus manual runs via
   Actions → "Refresh port evidence" → Run workflow.
-  - 06:00/18:00 UTC is 06:00/18:00 London time in winter (GMT). During BST
-    (summer) it runs at 07:00/19:00 London time.
+  - 06:00 UTC is 06:00 London time in winter (GMT). During BST
+    (summer) it runs at 07:00 London time.
 - **Generator:** `scripts/refresh-port-evidence.mjs` (Node, no extra
   dependencies). It calls the same VesselAPI endpoints the Netlify function
   uses — `/v1/portevents/port/{unlocode}` and `/v1/port/{unlocode}/inbound`
