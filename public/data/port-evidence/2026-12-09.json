@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checkedOn": "2026-12-09",
-  "checkedAt": "2026-12-09T02:57:11.604Z",
+  "checkedAt": "2026-12-09T20:01:00.537Z",
   "measurementObservedAt": null,
   "previousComparableObservation": null,
   "coverage": 17,
@@ -21,23 +21,23 @@
   },
   "reuse": "Original factual summaries with links; source documents are not republished or relicensed. Source owners retain their rights.",
   "vesselApi": {
-    "observedAt": "2026-12-09T02:57:11.604Z",
+    "observedAt": "2026-12-09T20:01:00.537Z",
     "windowHours": 24,
     "source": "VesselAPI",
     "ports": {
       "felixstowe": {
-        "inbound": 8,
-        "events": 43,
+        "inbound": 6,
+        "events": 50,
         "ok": true
       },
       "southampton": {
-        "inbound": 19,
+        "inbound": 22,
         "events": 50,
         "ok": true
       },
       "london-gateway": {
-        "inbound": 6,
-        "events": 29,
+        "inbound": 3,
+        "events": 22,
         "ok": true
       },
       "liverpool": {
@@ -46,54 +46,54 @@
         "ok": true
       },
       "bristol": {
-        "inbound": 2,
+        "inbound": 1,
         "events": 0,
         "ok": true
       },
       "tilbury": {
-        "inbound": 6,
+        "inbound": 8,
         "events": 50,
         "ok": true
       },
       "immingham": {
-        "inbound": 13,
-        "events": 50,
-        "ok": true
-      },
-      "grangemouth": {
-        "inbound": 2,
-        "events": 10,
-        "ok": true
-      },
-      "holyhead": {
-        "inbound": 2,
-        "events": 19,
-        "ok": true
-      },
-      "belfast": {
         "inbound": 14,
         "events": 50,
         "ok": true
       },
+      "grangemouth": {
+        "inbound": null,
+        "events": null,
+        "ok": false
+      },
+      "holyhead": {
+        "inbound": null,
+        "events": null,
+        "ok": false
+      },
+      "belfast": {
+        "inbound": null,
+        "events": null,
+        "ok": false
+      },
       "larne": {
-        "inbound": 1,
-        "events": 12,
-        "ok": true
+        "inbound": null,
+        "events": null,
+        "ok": false
       },
       "londonderry": {
-        "inbound": 2,
-        "events": 4,
-        "ok": true
+        "inbound": null,
+        "events": null,
+        "ok": false
       },
       "dublin": {
-        "inbound": 21,
-        "events": 50,
-        "ok": true
+        "inbound": null,
+        "events": null,
+        "ok": false
       },
       "cork": {
-        "inbound": 3,
-        "events": 25,
-        "ok": true
+        "inbound": null,
+        "events": null,
+        "ok": false
       },
       "rosslare-europort": {
         "inbound": null,
@@ -101,24 +101,24 @@
         "ok": false
       },
       "shannon-foynes": {
-        "inbound": 0,
-        "events": 1,
-        "ok": true
+        "inbound": null,
+        "events": null,
+        "ok": false
       },
       "waterford": {
-        "inbound": 3,
-        "events": 4,
-        "ok": true
+        "inbound": null,
+        "events": null,
+        "ok": false
       }
     }
   },
   "audit": {
     "sourceBranch": "main",
-    "sourceCommit": "623d7fbff61c6f6aff656b7d05edd9a4aae8a16c",
-    "changesSincePrevious": "Inbound vessel counts changed at 15 of 17 ports since the previous check: Felixstowe, Southampton, London Gateway, Liverpool, Tilbury, Immingham, Grangemouth, Holyhead, Belfast, Larne, Londonderry, Dublin, Cork, Shannon Foynes, Waterford. Port-event counts changed at 8 of 17 ports: Felixstowe, London Gateway, Tilbury, Grangemouth, Holyhead, Londonderry, Cork, Shannon Foynes. No VesselAPI observation was available for Rosslare Europort in this run.",
+    "sourceCommit": "b47a182c292ec86f47ca77b8cc83a1c28206d2bf",
+    "changesSincePrevious": "Inbound vessel counts changed at 6 of 17 ports since the previous check: Felixstowe, Southampton, London Gateway, Bristol, Tilbury, Immingham. Port-event counts changed at 2 of 17 ports: Felixstowe, London Gateway. No VesselAPI observation was available for Grangemouth, Holyhead, Belfast, Larne, Londonderry, Dublin, Cork, Rosslare Europort, Shannon Foynes, Waterford in this run.",
     "findings": []
   },
-  "changesSincePreviousCheck": "Inbound vessel counts changed at 15 of 17 ports since the previous check: Felixstowe, Southampton, London Gateway, Liverpool, Tilbury, Immingham, Grangemouth, Holyhead, Belfast, Larne, Londonderry, Dublin, Cork, Shannon Foynes, Waterford. Port-event counts changed at 8 of 17 ports: Felixstowe, London Gateway, Tilbury, Grangemouth, Holyhead, Londonderry, Cork, Shannon Foynes. No VesselAPI observation was available for Rosslare Europort in this run.",
+  "changesSincePreviousCheck": "Inbound vessel counts changed at 6 of 17 ports since the previous check: Felixstowe, Southampton, London Gateway, Bristol, Tilbury, Immingham. Port-event counts changed at 2 of 17 ports: Felixstowe, London Gateway. No VesselAPI observation was available for Grangemouth, Holyhead, Belfast, Larne, Londonderry, Dublin, Cork, Rosslare Europort, Shannon Foynes, Waterford in this run.",
   "sources": [
     {
       "id": "vesselapi-felixstowe-2026-12-09",
@@ -129,11 +129,11 @@
       "kind": "vessel-movement-observation",
       "access": "VesselAPI vessel-movement data; counts only, no operator notice text",
       "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
-      "claim": "VesselAPI reported 8 vessels inbound to Felixstowe and 43 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "supportedClaim": "VesselAPI reported 8 vessels inbound to Felixstowe and 43 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
+      "claim": "VesselAPI reported 6 vessels inbound to Felixstowe and 50 port events in the 24 hours to 2026-12-09T20:01:00.537Z. This is a vessel-movement count, not a port-wide congestion measurement.",
+      "supportedClaim": "VesselAPI reported 6 vessels inbound to Felixstowe and 50 port events in the 24 hours to 2026-12-09T20:01:00.537Z. This is a vessel-movement count, not a port-wide congestion measurement.",
       "publishedAt": null,
-      "checkedAt": "2026-12-09T02:57:11.604Z",
-      "observedAt": "2026-12-09T02:57:11.604Z",
+      "checkedAt": "2026-12-09T20:01:00.537Z",
+      "observedAt": "2026-12-09T20:01:00.537Z",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison."
     },
     {
@@ -145,11 +145,11 @@
       "kind": "vessel-movement-observation",
       "access": "VesselAPI vessel-movement data; counts only, no operator notice text",
       "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
-      "claim": "VesselAPI reported 19 vessels inbound to Southampton and 50 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "supportedClaim": "VesselAPI reported 19 vessels inbound to Southampton and 50 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
+      "claim": "VesselAPI reported 22 vessels inbound to Southampton and 50 port events in the 24 hours to 2026-12-09T20:01:00.537Z. This is a vessel-movement count, not a port-wide congestion measurement.",
+      "supportedClaim": "VesselAPI reported 22 vessels inbound to Southampton and 50 port events in the 24 hours to 2026-12-09T20:01:00.537Z. This is a vessel-movement count, not a port-wide congestion measurement.",
       "publishedAt": null,
-      "checkedAt": "2026-12-09T02:57:11.604Z",
-      "observedAt": "2026-12-09T02:57:11.604Z",
+      "checkedAt": "2026-12-09T20:01:00.537Z",
+      "observedAt": "2026-12-09T20:01:00.537Z",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison."
     },
     {
@@ -161,11 +161,11 @@
       "kind": "vessel-movement-observation",
       "access": "VesselAPI vessel-movement data; counts only, no operator notice text",
       "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
-      "claim": "VesselAPI reported 6 vessels inbound to London Gateway and 29 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "supportedClaim": "VesselAPI reported 6 vessels inbound to London Gateway and 29 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
+      "claim": "VesselAPI reported 3 vessels inbound to London Gateway and 22 port events in the 24 hours to 2026-12-09T20:01:00.537Z. This is a vessel-movement count, not a port-wide congestion measurement.",
+      "supportedClaim": "VesselAPI reported 3 vessels inbound to London Gateway and 22 port events in the 24 hours to 2026-12-09T20:01:00.537Z. This is a vessel-movement count, not a port-wide congestion measurement.",
       "publishedAt": null,
-      "checkedAt": "2026-12-09T02:57:11.604Z",
-      "observedAt": "2026-12-09T02:57:11.604Z",
+      "checkedAt": "2026-12-09T20:01:00.537Z",
+      "observedAt": "2026-12-09T20:01:00.537Z",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison."
     },
     {
@@ -177,11 +177,11 @@
       "kind": "vessel-movement-observation",
       "access": "VesselAPI vessel-movement data; counts only, no operator notice text",
       "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
-      "claim": "VesselAPI reported 9 vessels inbound to Liverpool and 50 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "supportedClaim": "VesselAPI reported 9 vessels inbound to Liverpool and 50 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
+      "claim": "VesselAPI reported 9 vessels inbound to Liverpool and 50 port events in the 24 hours to 2026-12-09T20:01:00.537Z. This is a vessel-movement count, not a port-wide congestion measurement.",
+      "supportedClaim": "VesselAPI reported 9 vessels inbound to Liverpool and 50 port events in the 24 hours to 2026-12-09T20:01:00.537Z. This is a vessel-movement count, not a port-wide congestion measurement.",
       "publishedAt": null,
-      "checkedAt": "2026-12-09T02:57:11.604Z",
-      "observedAt": "2026-12-09T02:57:11.604Z",
+      "checkedAt": "2026-12-09T20:01:00.537Z",
+      "observedAt": "2026-12-09T20:01:00.537Z",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison."
     },
     {
@@ -193,11 +193,11 @@
       "kind": "vessel-movement-observation",
       "access": "VesselAPI vessel-movement data; counts only, no operator notice text",
       "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
-      "claim": "VesselAPI reported 2 vessels inbound to Bristol and 0 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "supportedClaim": "VesselAPI reported 2 vessels inbound to Bristol and 0 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
+      "claim": "VesselAPI reported 1 vessel inbound to Bristol and 0 port events in the 24 hours to 2026-12-09T20:01:00.537Z. This is a vessel-movement count, not a port-wide congestion measurement.",
+      "supportedClaim": "VesselAPI reported 1 vessel inbound to Bristol and 0 port events in the 24 hours to 2026-12-09T20:01:00.537Z. This is a vessel-movement count, not a port-wide congestion measurement.",
       "publishedAt": null,
-      "checkedAt": "2026-12-09T02:57:11.604Z",
-      "observedAt": "2026-12-09T02:57:11.604Z",
+      "checkedAt": "2026-12-09T20:01:00.537Z",
+      "observedAt": "2026-12-09T20:01:00.537Z",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison."
     },
     {
@@ -209,11 +209,11 @@
       "kind": "vessel-movement-observation",
       "access": "VesselAPI vessel-movement data; counts only, no operator notice text",
       "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
-      "claim": "VesselAPI reported 6 vessels inbound to Tilbury and 50 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "supportedClaim": "VesselAPI reported 6 vessels inbound to Tilbury and 50 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
+      "claim": "VesselAPI reported 8 vessels inbound to Tilbury and 50 port events in the 24 hours to 2026-12-09T20:01:00.537Z. This is a vessel-movement count, not a port-wide congestion measurement.",
+      "supportedClaim": "VesselAPI reported 8 vessels inbound to Tilbury and 50 port events in the 24 hours to 2026-12-09T20:01:00.537Z. This is a vessel-movement count, not a port-wide congestion measurement.",
       "publishedAt": null,
-      "checkedAt": "2026-12-09T02:57:11.604Z",
-      "observedAt": "2026-12-09T02:57:11.604Z",
+      "checkedAt": "2026-12-09T20:01:00.537Z",
+      "observedAt": "2026-12-09T20:01:00.537Z",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison."
     },
     {
@@ -225,155 +225,11 @@
       "kind": "vessel-movement-observation",
       "access": "VesselAPI vessel-movement data; counts only, no operator notice text",
       "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
-      "claim": "VesselAPI reported 13 vessels inbound to Immingham and 50 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "supportedClaim": "VesselAPI reported 13 vessels inbound to Immingham and 50 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
+      "claim": "VesselAPI reported 14 vessels inbound to Immingham and 50 port events in the 24 hours to 2026-12-09T20:01:00.537Z. This is a vessel-movement count, not a port-wide congestion measurement.",
+      "supportedClaim": "VesselAPI reported 14 vessels inbound to Immingham and 50 port events in the 24 hours to 2026-12-09T20:01:00.537Z. This is a vessel-movement count, not a port-wide congestion measurement.",
       "publishedAt": null,
-      "checkedAt": "2026-12-09T02:57:11.604Z",
-      "observedAt": "2026-12-09T02:57:11.604Z",
-      "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison."
-    },
-    {
-      "id": "vesselapi-grangemouth-2026-12-09",
-      "publisher": "VesselAPI",
-      "url": "https://api.vesselapi.com",
-      "publishedOn": "2026-12-09",
-      "checkedOn": "2026-12-09",
-      "kind": "vessel-movement-observation",
-      "access": "VesselAPI vessel-movement data; counts only, no operator notice text",
-      "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
-      "claim": "VesselAPI reported 2 vessels inbound to Grangemouth and 10 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "supportedClaim": "VesselAPI reported 2 vessels inbound to Grangemouth and 10 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "publishedAt": null,
-      "checkedAt": "2026-12-09T02:57:11.604Z",
-      "observedAt": "2026-12-09T02:57:11.604Z",
-      "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison."
-    },
-    {
-      "id": "vesselapi-holyhead-2026-12-09",
-      "publisher": "VesselAPI",
-      "url": "https://api.vesselapi.com",
-      "publishedOn": "2026-12-09",
-      "checkedOn": "2026-12-09",
-      "kind": "vessel-movement-observation",
-      "access": "VesselAPI vessel-movement data; counts only, no operator notice text",
-      "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
-      "claim": "VesselAPI reported 2 vessels inbound to Holyhead and 19 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "supportedClaim": "VesselAPI reported 2 vessels inbound to Holyhead and 19 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "publishedAt": null,
-      "checkedAt": "2026-12-09T02:57:11.604Z",
-      "observedAt": "2026-12-09T02:57:11.604Z",
-      "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison."
-    },
-    {
-      "id": "vesselapi-belfast-2026-12-09",
-      "publisher": "VesselAPI",
-      "url": "https://api.vesselapi.com",
-      "publishedOn": "2026-12-09",
-      "checkedOn": "2026-12-09",
-      "kind": "vessel-movement-observation",
-      "access": "VesselAPI vessel-movement data; counts only, no operator notice text",
-      "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
-      "claim": "VesselAPI reported 14 vessels inbound to Belfast and 50 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "supportedClaim": "VesselAPI reported 14 vessels inbound to Belfast and 50 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "publishedAt": null,
-      "checkedAt": "2026-12-09T02:57:11.604Z",
-      "observedAt": "2026-12-09T02:57:11.604Z",
-      "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison."
-    },
-    {
-      "id": "vesselapi-larne-2026-12-09",
-      "publisher": "VesselAPI",
-      "url": "https://api.vesselapi.com",
-      "publishedOn": "2026-12-09",
-      "checkedOn": "2026-12-09",
-      "kind": "vessel-movement-observation",
-      "access": "VesselAPI vessel-movement data; counts only, no operator notice text",
-      "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
-      "claim": "VesselAPI reported 1 vessel inbound to Larne and 12 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "supportedClaim": "VesselAPI reported 1 vessel inbound to Larne and 12 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "publishedAt": null,
-      "checkedAt": "2026-12-09T02:57:11.604Z",
-      "observedAt": "2026-12-09T02:57:11.604Z",
-      "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison."
-    },
-    {
-      "id": "vesselapi-londonderry-2026-12-09",
-      "publisher": "VesselAPI",
-      "url": "https://api.vesselapi.com",
-      "publishedOn": "2026-12-09",
-      "checkedOn": "2026-12-09",
-      "kind": "vessel-movement-observation",
-      "access": "VesselAPI vessel-movement data; counts only, no operator notice text",
-      "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
-      "claim": "VesselAPI reported 2 vessels inbound to Londonderry and 4 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "supportedClaim": "VesselAPI reported 2 vessels inbound to Londonderry and 4 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "publishedAt": null,
-      "checkedAt": "2026-12-09T02:57:11.604Z",
-      "observedAt": "2026-12-09T02:57:11.604Z",
-      "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison."
-    },
-    {
-      "id": "vesselapi-dublin-2026-12-09",
-      "publisher": "VesselAPI",
-      "url": "https://api.vesselapi.com",
-      "publishedOn": "2026-12-09",
-      "checkedOn": "2026-12-09",
-      "kind": "vessel-movement-observation",
-      "access": "VesselAPI vessel-movement data; counts only, no operator notice text",
-      "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
-      "claim": "VesselAPI reported 21 vessels inbound to Dublin and 50 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "supportedClaim": "VesselAPI reported 21 vessels inbound to Dublin and 50 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "publishedAt": null,
-      "checkedAt": "2026-12-09T02:57:11.604Z",
-      "observedAt": "2026-12-09T02:57:11.604Z",
-      "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison."
-    },
-    {
-      "id": "vesselapi-cork-2026-12-09",
-      "publisher": "VesselAPI",
-      "url": "https://api.vesselapi.com",
-      "publishedOn": "2026-12-09",
-      "checkedOn": "2026-12-09",
-      "kind": "vessel-movement-observation",
-      "access": "VesselAPI vessel-movement data; counts only, no operator notice text",
-      "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
-      "claim": "VesselAPI reported 3 vessels inbound to Cork and 25 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "supportedClaim": "VesselAPI reported 3 vessels inbound to Cork and 25 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "publishedAt": null,
-      "checkedAt": "2026-12-09T02:57:11.604Z",
-      "observedAt": "2026-12-09T02:57:11.604Z",
-      "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison."
-    },
-    {
-      "id": "vesselapi-shannon-foynes-2026-12-09",
-      "publisher": "VesselAPI",
-      "url": "https://api.vesselapi.com",
-      "publishedOn": "2026-12-09",
-      "checkedOn": "2026-12-09",
-      "kind": "vessel-movement-observation",
-      "access": "VesselAPI vessel-movement data; counts only, no operator notice text",
-      "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
-      "claim": "VesselAPI reported 0 vessels inbound to Shannon Foynes and 1 port event in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "supportedClaim": "VesselAPI reported 0 vessels inbound to Shannon Foynes and 1 port event in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "publishedAt": null,
-      "checkedAt": "2026-12-09T02:57:11.604Z",
-      "observedAt": "2026-12-09T02:57:11.604Z",
-      "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison."
-    },
-    {
-      "id": "vesselapi-waterford-2026-12-09",
-      "publisher": "VesselAPI",
-      "url": "https://api.vesselapi.com",
-      "publishedOn": "2026-12-09",
-      "checkedOn": "2026-12-09",
-      "kind": "vessel-movement-observation",
-      "access": "VesselAPI vessel-movement data; counts only, no operator notice text",
-      "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
-      "claim": "VesselAPI reported 3 vessels inbound to Waterford and 4 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "supportedClaim": "VesselAPI reported 3 vessels inbound to Waterford and 4 port events in the 24 hours to 2026-12-09T02:57:11.604Z. This is a vessel-movement count, not a port-wide congestion measurement.",
-      "publishedAt": null,
-      "checkedAt": "2026-12-09T02:57:11.604Z",
-      "observedAt": "2026-12-09T02:57:11.604Z",
+      "checkedAt": "2026-12-09T20:01:00.537Z",
+      "observedAt": "2026-12-09T20:01:00.537Z",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison."
     }
   ],
@@ -384,11 +240,11 @@
       "sources": [
         "vesselapi-felixstowe-2026-12-09"
       ],
-      "review": "VesselAPI recorded 8 vessels inbound and 43 port events for Felixstowe in the 24 hours to 2026-12-09T02:57:11.604Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
-      "observedAt": "2026-12-09T02:57:11.604Z",
+      "review": "VesselAPI recorded 6 vessels inbound and 50 port events for Felixstowe in the 24 hours to 2026-12-09T20:01:00.537Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
+      "observedAt": "2026-12-09T20:01:00.537Z",
       "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison.",
-      "changesSinceLastComparableObservation": "VesselAPI counts changed since the previous check (was 5 inbound, 44 events; now 8 inbound, 43 events)."
+      "changesSinceLastComparableObservation": "VesselAPI counts changed since the previous check (was 8 inbound, 43 events; now 6 inbound, 50 events)."
     },
     {
       "port": "Southampton",
@@ -396,11 +252,11 @@
       "sources": [
         "vesselapi-southampton-2026-12-09"
       ],
-      "review": "VesselAPI recorded 19 vessels inbound and 50 port events for Southampton in the 24 hours to 2026-12-09T02:57:11.604Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
-      "observedAt": "2026-12-09T02:57:11.604Z",
+      "review": "VesselAPI recorded 22 vessels inbound and 50 port events for Southampton in the 24 hours to 2026-12-09T20:01:00.537Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
+      "observedAt": "2026-12-09T20:01:00.537Z",
       "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison.",
-      "changesSinceLastComparableObservation": "VesselAPI counts changed since the previous check (was 0 inbound, 50 events; now 19 inbound, 50 events)."
+      "changesSinceLastComparableObservation": "VesselAPI counts changed since the previous check (was 19 inbound, 50 events; now 22 inbound, 50 events)."
     },
     {
       "port": "London Gateway",
@@ -408,11 +264,11 @@
       "sources": [
         "vesselapi-london-gateway-2026-12-09"
       ],
-      "review": "VesselAPI recorded 6 vessels inbound and 29 port events for London Gateway in the 24 hours to 2026-12-09T02:57:11.604Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
-      "observedAt": "2026-12-09T02:57:11.604Z",
+      "review": "VesselAPI recorded 3 vessels inbound and 22 port events for London Gateway in the 24 hours to 2026-12-09T20:01:00.537Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
+      "observedAt": "2026-12-09T20:01:00.537Z",
       "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison.",
-      "changesSinceLastComparableObservation": "VesselAPI counts changed since the previous check (was 5 inbound, 22 events; now 6 inbound, 29 events)."
+      "changesSinceLastComparableObservation": "VesselAPI counts changed since the previous check (was 6 inbound, 29 events; now 3 inbound, 22 events)."
     },
     {
       "port": "Liverpool",
@@ -420,11 +276,11 @@
       "sources": [
         "vesselapi-liverpool-2026-12-09"
       ],
-      "review": "VesselAPI recorded 9 vessels inbound and 50 port events for Liverpool in the 24 hours to 2026-12-09T02:57:11.604Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
-      "observedAt": "2026-12-09T02:57:11.604Z",
+      "review": "VesselAPI recorded 9 vessels inbound and 50 port events for Liverpool in the 24 hours to 2026-12-09T20:01:00.537Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
+      "observedAt": "2026-12-09T20:01:00.537Z",
       "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison.",
-      "changesSinceLastComparableObservation": "VesselAPI counts changed since the previous check (was 0 inbound, 50 events; now 9 inbound, 50 events)."
+      "changesSinceLastComparableObservation": "No change in VesselAPI counts since the previous check."
     },
     {
       "port": "Bristol",
@@ -432,11 +288,11 @@
       "sources": [
         "vesselapi-bristol-2026-12-09"
       ],
-      "review": "VesselAPI recorded 2 vessels inbound and 0 port events for Bristol in the 24 hours to 2026-12-09T02:57:11.604Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
-      "observedAt": "2026-12-09T02:57:11.604Z",
+      "review": "VesselAPI recorded 1 vessel inbound and 0 port events for Bristol in the 24 hours to 2026-12-09T20:01:00.537Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
+      "observedAt": "2026-12-09T20:01:00.537Z",
       "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison.",
-      "changesSinceLastComparableObservation": "No change in VesselAPI counts since the previous check."
+      "changesSinceLastComparableObservation": "VesselAPI counts changed since the previous check (was 2 inbound, 0 events; now 1 inbound, 0 events)."
     },
     {
       "port": "Tilbury",
@@ -444,11 +300,11 @@
       "sources": [
         "vesselapi-tilbury-2026-12-09"
       ],
-      "review": "VesselAPI recorded 6 vessels inbound and 50 port events for Tilbury in the 24 hours to 2026-12-09T02:57:11.604Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
-      "observedAt": "2026-12-09T02:57:11.604Z",
+      "review": "VesselAPI recorded 8 vessels inbound and 50 port events for Tilbury in the 24 hours to 2026-12-09T20:01:00.537Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
+      "observedAt": "2026-12-09T20:01:00.537Z",
       "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison.",
-      "changesSinceLastComparableObservation": "VesselAPI counts changed since the previous check (was unknown inbound, unknown events; now 6 inbound, 50 events)."
+      "changesSinceLastComparableObservation": "VesselAPI counts changed since the previous check (was 6 inbound, 50 events; now 8 inbound, 50 events)."
     },
     {
       "port": "Immingham",
@@ -456,95 +312,81 @@
       "sources": [
         "vesselapi-immingham-2026-12-09"
       ],
-      "review": "VesselAPI recorded 13 vessels inbound and 50 port events for Immingham in the 24 hours to 2026-12-09T02:57:11.604Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
-      "observedAt": "2026-12-09T02:57:11.604Z",
+      "review": "VesselAPI recorded 14 vessels inbound and 50 port events for Immingham in the 24 hours to 2026-12-09T20:01:00.537Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
+      "observedAt": "2026-12-09T20:01:00.537Z",
       "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison.",
-      "changesSinceLastComparableObservation": "VesselAPI counts changed since the previous check (was 12 inbound, 50 events; now 13 inbound, 50 events)."
+      "changesSinceLastComparableObservation": "VesselAPI counts changed since the previous check (was 13 inbound, 50 events; now 14 inbound, 50 events)."
     },
     {
       "port": "Grangemouth",
       "slug": "grangemouth",
-      "sources": [
-        "vesselapi-grangemouth-2026-12-09"
-      ],
-      "review": "VesselAPI recorded 2 vessels inbound and 10 port events for Grangemouth in the 24 hours to 2026-12-09T02:57:11.604Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
-      "observedAt": "2026-12-09T02:57:11.604Z",
-      "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
+      "sources": [],
+      "review": "No VesselAPI observation was available for Grangemouth in this run. No primary operational measurement was reviewed.",
+      "observedAt": null,
+      "confidence": "none — no observation in this run",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison.",
-      "changesSinceLastComparableObservation": "VesselAPI counts changed since the previous check (was 0 inbound, 9 events; now 2 inbound, 10 events)."
+      "changesSinceLastComparableObservation": null
     },
     {
       "port": "Holyhead",
       "slug": "holyhead",
-      "sources": [
-        "vesselapi-holyhead-2026-12-09"
-      ],
-      "review": "VesselAPI recorded 2 vessels inbound and 19 port events for Holyhead in the 24 hours to 2026-12-09T02:57:11.604Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
-      "observedAt": "2026-12-09T02:57:11.604Z",
-      "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
+      "sources": [],
+      "review": "No VesselAPI observation was available for Holyhead in this run. No primary operational measurement was reviewed.",
+      "observedAt": null,
+      "confidence": "none — no observation in this run",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison.",
-      "changesSinceLastComparableObservation": "VesselAPI counts changed since the previous check (was 3 inbound, 17 events; now 2 inbound, 19 events)."
+      "changesSinceLastComparableObservation": null
     },
     {
       "port": "Belfast",
       "slug": "belfast",
-      "sources": [
-        "vesselapi-belfast-2026-12-09"
-      ],
-      "review": "VesselAPI recorded 14 vessels inbound and 50 port events for Belfast in the 24 hours to 2026-12-09T02:57:11.604Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
-      "observedAt": "2026-12-09T02:57:11.604Z",
-      "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
+      "sources": [],
+      "review": "No VesselAPI observation was available for Belfast in this run. No primary operational measurement was reviewed.",
+      "observedAt": null,
+      "confidence": "none — no observation in this run",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison.",
-      "changesSinceLastComparableObservation": "VesselAPI counts changed since the previous check (was 16 inbound, 50 events; now 14 inbound, 50 events)."
+      "changesSinceLastComparableObservation": null
     },
     {
       "port": "Larne",
       "slug": "larne",
-      "sources": [
-        "vesselapi-larne-2026-12-09"
-      ],
-      "review": "VesselAPI recorded 1 vessel inbound and 12 port events for Larne in the 24 hours to 2026-12-09T02:57:11.604Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
-      "observedAt": "2026-12-09T02:57:11.604Z",
-      "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
+      "sources": [],
+      "review": "No VesselAPI observation was available for Larne in this run. No primary operational measurement was reviewed.",
+      "observedAt": null,
+      "confidence": "none — no observation in this run",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison.",
-      "changesSinceLastComparableObservation": "VesselAPI counts changed since the previous check (was 0 inbound, 12 events; now 1 inbound, 12 events)."
+      "changesSinceLastComparableObservation": null
     },
     {
       "port": "Londonderry",
       "slug": "londonderry",
-      "sources": [
-        "vesselapi-londonderry-2026-12-09"
-      ],
-      "review": "VesselAPI recorded 2 vessels inbound and 4 port events for Londonderry in the 24 hours to 2026-12-09T02:57:11.604Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
-      "observedAt": "2026-12-09T02:57:11.604Z",
-      "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
+      "sources": [],
+      "review": "No VesselAPI observation was available for Londonderry in this run. No primary operational measurement was reviewed.",
+      "observedAt": null,
+      "confidence": "none — no observation in this run",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison.",
-      "changesSinceLastComparableObservation": "VesselAPI counts changed since the previous check (was unknown inbound, unknown events; now 2 inbound, 4 events)."
+      "changesSinceLastComparableObservation": null
     },
     {
       "port": "Dublin",
       "slug": "dublin",
-      "sources": [
-        "vesselapi-dublin-2026-12-09"
-      ],
-      "review": "VesselAPI recorded 21 vessels inbound and 50 port events for Dublin in the 24 hours to 2026-12-09T02:57:11.604Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
-      "observedAt": "2026-12-09T02:57:11.604Z",
-      "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
+      "sources": [],
+      "review": "No VesselAPI observation was available for Dublin in this run. No primary operational measurement was reviewed.",
+      "observedAt": null,
+      "confidence": "none — no observation in this run",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison.",
-      "changesSinceLastComparableObservation": "VesselAPI counts changed since the previous check (was 19 inbound, 50 events; now 21 inbound, 50 events)."
+      "changesSinceLastComparableObservation": null
     },
     {
       "port": "Cork",
       "slug": "cork",
-      "sources": [
-        "vesselapi-cork-2026-12-09"
-      ],
-      "review": "VesselAPI recorded 3 vessels inbound and 25 port events for Cork in the 24 hours to 2026-12-09T02:57:11.604Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
-      "observedAt": "2026-12-09T02:57:11.604Z",
-      "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
+      "sources": [],
+      "review": "No VesselAPI observation was available for Cork in this run. No primary operational measurement was reviewed.",
+      "observedAt": null,
+      "confidence": "none — no observation in this run",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison.",
-      "changesSinceLastComparableObservation": "VesselAPI counts changed since the previous check (was 1 inbound, 0 events; now 3 inbound, 25 events)."
+      "changesSinceLastComparableObservation": null
     },
     {
       "port": "Rosslare Europort",
@@ -559,26 +401,22 @@
     {
       "port": "Shannon Foynes",
       "slug": "shannon-foynes",
-      "sources": [
-        "vesselapi-shannon-foynes-2026-12-09"
-      ],
-      "review": "VesselAPI recorded 0 vessels inbound and 1 port event for Shannon Foynes in the 24 hours to 2026-12-09T02:57:11.604Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
-      "observedAt": "2026-12-09T02:57:11.604Z",
-      "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
+      "sources": [],
+      "review": "No VesselAPI observation was available for Shannon Foynes in this run. No primary operational measurement was reviewed.",
+      "observedAt": null,
+      "confidence": "none — no observation in this run",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison.",
-      "changesSinceLastComparableObservation": "VesselAPI counts changed since the previous check (was 1 inbound, 0 events; now 0 inbound, 1 events)."
+      "changesSinceLastComparableObservation": null
     },
     {
       "port": "Waterford",
       "slug": "waterford",
-      "sources": [
-        "vesselapi-waterford-2026-12-09"
-      ],
-      "review": "VesselAPI recorded 3 vessels inbound and 4 port events for Waterford in the 24 hours to 2026-12-09T02:57:11.604Z. Vessel movements are not a measurement of port-wide congestion: no timestamped queue, waiting-time or berth-utilisation measurement was verified, so congestion remains unknown.",
-      "observedAt": "2026-12-09T02:57:11.604Z",
-      "confidence": "low for congestion; vessel counts do not measure queues, waiting time or berth utilisation",
+      "sources": [],
+      "review": "No VesselAPI observation was available for Waterford in this run. No primary operational measurement was reviewed.",
+      "observedAt": null,
+      "confidence": "none — no observation in this run",
       "missingEvidence": "Timestamped port-wide queue, waiting-time and berth-utilisation measurements suitable for comparison.",
-      "changesSinceLastComparableObservation": "VesselAPI counts changed since the previous check (was 2 inbound, 4 events; now 3 inbound, 4 events)."
+      "changesSinceLastComparableObservation": null
     }
   ]
 }
