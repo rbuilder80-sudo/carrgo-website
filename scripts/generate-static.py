@@ -388,6 +388,9 @@ ROUTES = {
         "h1": "Road Freight Forwarder for UK &amp; Europe",
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     ,
+        "staticBody": """
+<p>Importing from Spain? <a href="/routes/spain-to-uk/">Compare Spain to UK freight options</a>.</p>
+""",
         "structuredData": [
             {
                 "@context": "https://schema.org",
@@ -982,18 +985,27 @@ ROUTES = {
         ]
     },
     "/routes/spain-to-uk": {
-        "title": "Shipping from Spain to UK | Road & Sea Freight | Carrgo",
-        "description": "Shipping from Spain to UK? Carrgo offers road freight (4-9 days) and sea freight (7-12 days) with full customs clearance. Barcelona, Madrid to UK. Get your Spain-UK freight quote.",
+        "title": "Spain to UK Freight | Road, Sea & Customs | Carrgo",
+        "description": "Compare Spain to UK pallet groupage, full truck loads and sea freight. Get a shipment-specific quote for collection, UK customs and delivery.",
         "keywords": "shipping from spain to uk, spain to uk freight, road freight spain uk",
         "canonical": "https://www.carrgo.co.uk/routes/spain-to-uk",
-        "h1": "Shipping from Spain to UK — Road &amp; Sea Freight",
+        "h1": "Spain to UK Freight: Road, Sea and Customs",
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     ,
+        "staticBody": """
+<h2>Compare Spain to UK freight options</h2>
+<ul>
+  <li><strong>Road groupage (shared truck):</strong> For one or several pallets when you do not need a full vehicle. Your freight shares trailer space and can move on a consolidation schedule.</li>
+  <li><strong>Full truck load (dedicated vehicle):</strong> For larger loads or shipments that need dedicated trailer space. Share the loading requirements and delivery deadline so Carrgo can confirm availability.</li>
+  <li><strong>Sea freight (shared or full container):</strong> For container-sized, heavier or less urgent consignments. Compare sailing schedules, port handling and inland delivery before deciding.</li>
+</ul>
+<p>For a shipment-specific quote, send the collection and delivery postcodes, goods description, pallet count, dimensions, gross weight and cargo-ready date.</p>
+""",
         "structuredData": [
             {
                 "@context": "https://schema.org",
                 "@type": "Service",
-                "name": "Shipping from Spain to UK — Road &amp; Sea Freight",
+                "name": "Spain to UK Freight: Road, Sea and Customs",
                 "serviceType": "Spain To Uk",
                 "provider": {
                     "@type": "Organization",
@@ -1001,7 +1013,7 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "Shipping from Spain to UK? Carrgo offers road freight (4-9 days) and sea freight (7-12 days) with full customs clearance. Barcelona, Madrid to UK. Get your Spain-UK freight quote.",
+                "description": "Compare Spain to UK pallet groupage, full truck loads and sea freight. Get a shipment-specific quote for collection, UK customs and delivery.",
                 "url": "https://www.carrgo.co.uk/routes/spain-to-uk"
             }
         ]
