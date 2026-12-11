@@ -95,6 +95,9 @@ export default function RoadFreight() {
                 <p className="text-lg text-[#4B5563] mb-8 leading-relaxed">
                   Carrgo is a road freight forwarder for FTL (Full Truck Load) and LTL groupage from Germany, Netherlands, Spain, France, Ireland and all EU countries to the UK. Daily departures with full post-Brexit customs clearance and GPS tracking.
                 </p>
+                <p className="mb-8 text-[#4B5563]">
+                  Importing from Spain? <Link to="/routes/spain-to-uk/" className="font-semibold text-[#1557CC] underline underline-offset-4">Compare Spain to UK freight options</Link>.
+                </p>
                 <ul className="space-y-3 mb-8">
                   {[
                     'FTL and LTL groupage services',
