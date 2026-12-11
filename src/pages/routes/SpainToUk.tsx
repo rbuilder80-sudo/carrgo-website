@@ -48,8 +48,8 @@ export default function SpainToUk() {
   return (
     <>
       <Seo
-        title="Spain to UK Freight | Road, Sea & Air Shipping | Carrgo"
-        description="Ship goods from Spain to UK — road freight 4-6 days, sea 4-9 days, air 1-2 days. Popular for food &amp; automotive parts & textiles. Full post-Brexit customs clearance."
+        title="Spain to UK Freight | Road, Sea & Customs | Carrgo"
+        description="Compare Spain to UK pallet groupage, full truck loads and sea freight. Get a shipment-specific quote for collection, UK customs and delivery."
         keywords="spain to uk freight, shipping from spain to uk, spanish road freight uk, barcelona to uk shipping, valencia to southampton"
         ogUrl="https://www.carrgo.co.uk/routes/spain-to-uk/"
         canonical="https://www.carrgo.co.uk/routes/spain-to-uk/"
@@ -71,10 +71,10 @@ export default function SpainToUk() {
               <div>
                 <span className="inline-block text-xs font-semibold tracking-wider uppercase text-brand-200 mb-3">SHIPPING ROUTE</span>
                 <h1 id="hero-heading" className="text-4xl lg:text-5xl font-extrabold leading-tight mb-6">
-                  Spain to UK Freight — Road, Sea & Air Shipping
+                  Spain to UK Freight: Road, Sea and Customs
                 </h1>
                 <p className="text-lg text-brand-100 mb-8 leading-relaxed">
-                  Ship goods from Spain to the UK with Carrgo. Road freight 4–6 days, sea freight 4–9 days, air freight 1–2 days. Popular for food &amp; beverage, automotive parts, and textiles.
+                  Compare shared pallet transport, a dedicated truck or sea freight for commercial goods from Spain to the UK. Carrgo can coordinate collection, UK customs clearance and final delivery.
                 </p>
                 <div className="grid grid-cols-3 gap-4 mb-8">
                   <div className="bg-white/10 backdrop-blur rounded-lg p-4 text-center border border-white/20">
@@ -95,7 +95,7 @@ export default function SpainToUk() {
                 </div>
                 <div className="flex flex-wrap gap-4">
                   <Link to="/get-a-quote" className="inline-flex items-center gap-2 bg-white text-brand-900 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors min-h-[44px]">
-                    Get a Quote <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                    Request a Spain to UK Quote <ArrowRight className="w-4 h-4" aria-hidden="true" />
                   </Link>
                   <Link to="/contact" className="inline-flex items-center gap-2 bg-brand-700 text-white px-6 py-3 rounded-lg font-semibold hover:bg-brand-600 transition-colors min-h-[44px]">
                     Contact Us
@@ -120,26 +120,29 @@ export default function SpainToUk() {
           </div>
         </section>
 
-        {/* ====== ROUTE OVERVIEW ====== */}
-        <section className="py-16 md:py-24 bg-white">
+        {/* ====== FREIGHT OPTION COMPARISON ====== */}
+        <section aria-labelledby="freight-options-heading" className="py-16 md:py-24 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="text-3xl font-bold text-center text-gray-900 mb-4">What is the Spain to UK trade lane?</h2>
-            <p className="text-center text-gray-600 mb-12 max-w-3xl mx-auto">
-              Spain is one of the UK&apos;s top European trading partners, with bilateral trade exceeding £55 billion annually. Spain&apos;s diverse manufacturing base produces everything from automotive parts and machinery to world-renowned food and beverage products. The well-established transport links between Spain and the UK ensure reliable, efficient shipping across all modes.
-            </p>
-            <div className="grid md:grid-cols-3 gap-8 text-center">
-              <div>
-                <div className="text-4xl font-extrabold text-[#1A6DFF] mb-1">£55B+</div>
-                <p className="text-gray-600">Annual UK-Spain trade</p>
-              </div>
-              <div>
-                <div className="text-4xl font-extrabold text-[#1A6DFF] mb-1">4-6 Days</div>
-                <p className="text-gray-600">Road freight transit time</p>
-              </div>
-              <div>
-                <div className="text-4xl font-extrabold text-[#1A6DFF] mb-1">6+</div>
-                <p className="text-gray-600">Spanish ports with UK services</p>
-              </div>
+            <h2 id="freight-options-heading" className="text-3xl font-bold text-center text-gray-900 mb-8">Compare Spain to UK freight options</h2>
+            <div className="grid gap-6 md:grid-cols-3">
+              <article className="rounded-xl border border-gray-200 bg-gray-50 p-6">
+                <h3 className="mb-3 text-xl font-semibold text-gray-900">Road groupage (shared truck)</h3>
+                <p className="leading-relaxed text-gray-600">For one or several pallets when you do not need a full vehicle. Your freight shares trailer space and can move on a consolidation schedule.</p>
+              </article>
+              <article className="rounded-xl border border-gray-200 bg-gray-50 p-6">
+                <h3 className="mb-3 text-xl font-semibold text-gray-900">Full truck load (dedicated vehicle)</h3>
+                <p className="leading-relaxed text-gray-600">For larger loads or shipments that need dedicated trailer space. Share the loading requirements and delivery deadline so Carrgo can confirm availability.</p>
+              </article>
+              <article className="rounded-xl border border-gray-200 bg-gray-50 p-6">
+                <h3 className="mb-3 text-xl font-semibold text-gray-900">Sea freight (shared or full container)</h3>
+                <p className="leading-relaxed text-gray-600">For container-sized, heavier or less urgent consignments. Compare sailing schedules, port handling and inland delivery before deciding.</p>
+              </article>
+            </div>
+            <div className="mt-8 flex flex-wrap items-center justify-between gap-4 rounded-xl bg-gray-50 p-6">
+              <p className="max-w-2xl text-gray-700">For a shipment-specific quote, send the collection and delivery postcodes, goods description, pallet count, dimensions, gross weight and cargo-ready date.</p>
+              <Link to="/get-a-quote" className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#1A6DFF] px-5 py-3 font-semibold text-white hover:bg-[#1557CC]">
+                Request a quote <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
             </div>
           </div>
         </section>
