@@ -1,6 +1,7 @@
 name: Refresh port evidence
 
-# Once-daily refresh of the port-congestion evidence files from VesselAPI.
+# Weekly (Monday) refresh of the port-congestion evidence files from VesselAPI.
+# Weekly fits the VesselAPI free quota (34 calls per refresh, 150/month).
 # 06:00 UTC is 06:00 London time in winter (GMT); during BST (summer) it runs at 07:00 London time.
 # Only data files under public/data/port-evidence/ are committed — no site code or pages change.
 # A push to main triggers the normal deploy, so the refreshed evidence goes
@@ -9,7 +10,7 @@ name: Refresh port evidence
 
 on:
   schedule:
-    - cron: '0 6 * * *'
+    - cron: '0 6 * * 1'
   workflow_dispatch:
 
 permissions:
