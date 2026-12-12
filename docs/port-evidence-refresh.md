@@ -2,12 +2,15 @@
 
 The port congestion tracker (`src/pages/resources/PortCongestion.tsx`) reads
 the static file `public/data/port-evidence/latest.json`. That file is
-refreshed automatically, once a day, from VesselAPI.
+refreshed automatically, once a week on Mondays, from VesselAPI.
+Weekly fits the VesselAPI free quota: each refresh uses 34 calls
+(17 ports x 2), so weekly is about 147 calls a month against the
+150-call free allowance. Daily would need about 1,054 calls a month.
 
 ## What runs when
 
 - **Workflow:** `.github/workflows/port-evidence-refresh.yml`
-- **Schedule:** 06:00 UTC, every day, plus manual runs via
+- **Schedule:** 06:00 UTC, every Monday, plus manual runs via
   Actions → "Refresh port evidence" → Run workflow.
   - 06:00 UTC is 06:00 London time in winter (GMT). During BST
     (summer) it runs at 07:00 London time.
