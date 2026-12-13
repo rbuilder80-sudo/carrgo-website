@@ -1759,7 +1759,6 @@ STATIC_REDIRECTS = {
     "/route-support/belgiumshippingtime": "/routes/netherlands-to-uk",
     "/ports/southamptonport": "/ports/southampton",
     "/tasks": "/contact",
-    "/routes/belgium-to-uk": "/routes/netherlands-to-uk",
     "/industries/packaging.html": "/resources/industries",
     "/ports/dublinport": "/ports/dublin",
     "/routes/chinatoliverpool.html": "/routes/china-to-uk",
