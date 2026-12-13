@@ -108,7 +108,6 @@ http://carrgo-uk-website.netlify.app/* https://www.carrgo.co.uk/:splat 301!
 /route-support/belgiumshippingtime /routes/netherlands-to-uk 301
 /ports/southamptonport /ports/southampton 301
 /tasks /contact 301
-/routes/belgium-to-uk /routes/netherlands-to-uk 301
 /industries/packaging.html /resources/industries 301
 /ports/dublinport /ports/dublin 301
 /routes/chinatoliverpool.html /routes/china-to-uk 301
