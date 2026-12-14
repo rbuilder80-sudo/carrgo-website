@@ -80,7 +80,7 @@ export default function OurProcess() {
     <>
       <Seo
         title="Our Process | Carrgo Freight Solutions"
-        description="Our 5-step freight forwarding process from quote to delivery. See how we handle your shipment every step of the way."
+        description="How freight forwarding works with Carrgo: a 5-step process from quote request and booking to customs clearance and final delivery."
       />
 
       {/* Hero */}

@@ -70,8 +70,8 @@ export default function Furniture() {
   return (
     <>
       <Seo
-        title="Furniture Freight Forwarding UK | Flat-Pack & Upholstered | Carrgo"
-        description="Freight forwarding for furniture — flat-pack, upholstered, office, and bespoke. Sea, road, and rail shipping with careful handling. Get a quote."
+        title="Furniture Freight UK | Flat-Pack Shipping | Carrgo"
+        description="Furniture freight for flat-pack and upholstered goods, with protective wrapping, crating options and delivery across the UK."
         keywords="furniture freight forwarding, flat pack shipping, furniture import UK, sofa shipping, China furniture freight"
         ogUrl="https://www.carrgo.co.uk/industries/furniture"
         canonical="https://www.carrgo.co.uk/industries/furniture"

@@ -48,8 +48,8 @@ export default function BelfastToUk() {
   return (
     <>
       <Seo
-        title="Belfast Freight Forwarding | Northern Ireland's Gateway | Carrgo"
-        description="Belfast freight forwarding services for Northern Ireland trade. Sea, road & customs clearance. Belfast Harbour, Larne & Foyle Port. NI Protocol & Windsor Framework specialists."
+        title="Belfast & Northern Ireland Shipping | Carrgo"
+        description="Shipping between Northern Ireland and GB: Belfast, Larne and Londonderry freight by sea, road and air, with Windsor Framework paperwork."
         keywords="belfast freight forwarder, northern ireland customs clearance, freight belfast to uk, northern ireland shipping, belfast port freight, ni protocol freight, irish sea trade, windsor framework, t2 transit documents"
         ogUrl="https://www.carrgo.co.uk/routes/belfast-northern-ireland/"
         canonical="https://www.carrgo.co.uk/routes/belfast-northern-ireland/"

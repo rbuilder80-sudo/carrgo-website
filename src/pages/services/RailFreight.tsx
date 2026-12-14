@@ -76,7 +76,7 @@ export default function RailFreight() {
     <>
       <Seo
         title="Rail Freight China to UK | New Silk Road Shipping | Carrgo"
-        description="China-UK rail freight via the New Silk Road — 14-20 days transit, 40% cheaper than air. FCL & LCL from Shanghai, Yiwu, Chengdu & Shenzhen to UK."
+        description="Rail freight from China to the UK via the New Silk Road in 14-20 days, with customs clearance and tracking. Request a shipment-specific quote."
         keywords="rail freight china to uk, new silk road, yiwu to london train, china rail freight, rail shipping uk, train freight europe"
         ogUrl="https://www.carrgo.co.uk/services/rail-freight-china-uk"
         canonical="https://www.carrgo.co.uk/services/rail-freight-china-uk"

@@ -70,8 +70,8 @@ export default function Medical() {
   return (
     <>
       <Seo
-        title="Medical & Pharmaceutical Freight Forwarding UK | GDP Compliant | Carrgo"
-        description="GDP-compliant freight forwarding for medical devices, pharmaceuticals, and cold chain products. Air, road, and sea shipping with full regulatory documentation."
+        title="Medical Freight UK | Pharmaceutical Shipping | Carrgo"
+        description="Medical and pharmaceutical freight with cold-chain options, GDP-aware handling, customs clearance and secure UK delivery."
         keywords="medical freight forwarding, pharmaceutical shipping, GDP compliant, cold chain logistics, medical device import UK"
         ogUrl="https://www.carrgo.co.uk/industries/medical"
         canonical="https://www.carrgo.co.uk/industries/medical"

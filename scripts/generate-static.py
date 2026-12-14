@@ -24,7 +24,7 @@ def normalize_page_url(url):
 ROUTES = {
     "/": {
         "title": "Cargo Services UK | Sea & Air Freight Quotes | Carrgo",
-        "description": "UK cargo services for businesses. Compare sea freight and door-to-door air freight, with collection, customs clearance and delivery. Request a freight quote.",
+        "description": "UK cargo services for businesses. Compare sea and door-to-door air freight, with collection, customs clearance and delivery. Request a freight quote.",
         "keywords": "cargo services uk, freight forwarder uk, freight forwarding company uk, shipping and cargo services, cargo transportation, cargo logistics, cargo freight forwarding, cargo forwarder, cargo shippers, cargo shipping company, freight forwarder near me, shipping company uk, logistics company, freight company, customs clearance agents uk, import shipping uk, export shipping uk, freight quote uk, manchester freight",
         "canonical": "https://www.carrgo.co.uk/",
         "h1": "UK Cargo Services, Shipping and Freight Forwarding",
@@ -34,6 +34,7 @@ ROUTES = {
 <p>Use Carrgo when you are comparing cargo shippers, cargo freight forwarding, a cargo shipping company, cargo transportation or a cargo forwarder for UK imports and exports.</p>
 <p><a href="https://www.carrgo.co.uk/cargo-shipping-company/">Compare cargo shipping company services</a> before you request a quote.</p>
 <p>Compare <a href="https://www.carrgo.co.uk/services/air-freight/">door-to-door air freight</a>, <a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK shipping</a> and <a href="https://www.carrgo.co.uk/routes/turkey-to-uk/">Turkey to UK freight</a> for your route and delivery requirements.</p>
+<p>New to importing? Start with the <a href="https://www.carrgo.co.uk/guides/">UK import guides</a>. North West businesses can see <a href="https://www.carrgo.co.uk/freight-forwarder-manchester/">freight forwarder Manchester</a> and <a href="https://www.carrgo.co.uk/customs-clearance-manchester/">customs clearance Manchester</a>, or browse the <a href="https://www.carrgo.co.uk/sitemap/">full sitemap</a>.</p>
 """,
         "ogImage": "https://www.carrgo.co.uk/og-image.png",
         "structuredData": [
@@ -95,11 +96,15 @@ ROUTES = {
         ]
     },
     "/services/sea-freight": {
-        "title": "Sea Freight UK | Container Shipping | Import & Export | Carrgo",
-        "description": "Need affordable container shipping from China, Europe, or USA? Carrgo's sea freight UK service handles FCL, LCL, and bulk cargo with full customs clearance. Get your sea shipment-specific freight quote. Reliable, tracked, HMRC-compliant.",
+        "title": "Sea Freight UK | Container Shipping | Carrgo",
+        "description": "Sea freight UK for FCL, LCL and bulk cargo from China, Europe and the USA, with customs clearance and delivery. Request a shipment-specific quote.",
         "keywords": "sea freight uk, fcl lcl shipping, container shipping uk, sea freight from china to uk, freight forwarder uk",
         "canonical": "https://www.carrgo.co.uk/services/sea-freight",
         "h1": "Sea Freight Services UK — FCL &amp; LCL Container Shipping",
+        "staticBody": """
+<h2>Sea freight costs and project cargo</h2>
+<p>Read the <a href="https://www.carrgo.co.uk/blog/sea-freight-costs-2026.html">sea freight costs 2026 guide</a> for surcharges, terminal handling and inland delivery, or see <a href="https://www.carrgo.co.uk/services/break-bulk-project-cargo/">break-bulk and project cargo</a> for oversized loads that do not fit a container.</p>
+""",
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     ,
         "structuredData": [
@@ -114,7 +119,7 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "Need affordable container shipping from China, Europe, or USA? Carrgo's sea freight UK service handles FCL, LCL, and bulk cargo with full customs clearance. Get your sea shipment-specific freight quote. Reliable, tracked, HMRC-compliant.",
+                "description": "Sea freight UK for FCL, LCL and bulk cargo from China, Europe and the USA, with customs clearance and delivery. Request a shipment-specific quote.",
                 "url": "https://www.carrgo.co.uk/services/sea-freight"
             }
         ]
@@ -131,6 +136,7 @@ ROUTES = {
 <h2>Which cargo service should I use?</h2>
 <p>Use sea freight for lower-cost pallets and containers, door-to-door air freight for urgent cargo, road freight for European loads, and customs-backed door-to-door shipping when you need one team to manage collection, paperwork and final delivery.</p>
 <p>For UK businesses, that means one freight quote covering the movement, paperwork and final delivery instead of separate suppliers for shipping, customs and haulage.</p>
+<p>Also available: <a href="https://www.carrgo.co.uk/services/container-shipping/">container shipping</a>, <a href="https://www.carrgo.co.uk/services/logistics/">logistics</a>, <a href="https://www.carrgo.co.uk/services/break-bulk-project-cargo/">break-bulk and project cargo</a> and <a href="https://www.carrgo.co.uk/services/ddp-shipping-uk/">DDP shipping to the UK</a>.</p>
 """,
         "ogImage": "https://www.carrgo.co.uk/og-image.png",
         "structuredData": [
@@ -182,7 +188,7 @@ ROUTES = {
     },
     "/freight-forwarder-manchester": {
         "title": "Freight Forwarder Manchester | Cargo Services | Carrgo",
-        "description": "Freight forwarder for Manchester and North West businesses. Sea, air and road cargo with customs clearance, tracking and door-to-door delivery. Request a shipment-specific quote.",
+        "description": "Freight forwarder for Manchester and North West businesses: sea, air and road cargo, customs clearance, tracking and door-to-door delivery.",
         "keywords": "freight forwarder manchester, freight forwarder near me, manchester freight forwarder, cargo services manchester, shipping company manchester, customs clearance manchester, manchester air freight, north west freight forwarder",
         "canonical": "https://www.carrgo.co.uk/freight-forwarder-manchester",
         "h1": "Freight Forwarder Manchester",
@@ -192,6 +198,7 @@ ROUTES = {
 <h2>What services are available?</h2>
 <p>Manchester importers and exporters can use Carrgo for supplier collection, Manchester Airport air freight, sea freight through UK ports, European road freight, customs clearance and delivery to warehouses, shops, sites or fulfilment centres.</p>
 <p>Use Carrgo when you want one freight forwarder to quote the full movement instead of managing separate carriers, customs brokers and delivery companies.</p>
+<p>For declaration-only support, see <a href="https://www.carrgo.co.uk/customs-clearance-manchester/">customs clearance Manchester</a>.</p>
 """,
         "ogImage": "https://www.carrgo.co.uk/og-image.png",
         "structuredData": [
@@ -308,10 +315,15 @@ ROUTES = {
     },
     "/routes": {
         "title": "International Freight Routes to the UK | Carrgo",
-        "description": "Freight routes to the UK from China, Europe, USA, India, Turkey, UAE, Spain, Ireland and Northern Ireland. Compare sea, air, road and rail options and get a shipment-specific quote.",
+        "description": "Freight routes to the UK from China, Europe, the USA, India, Turkey, UAE, Spain and Ireland. Compare sea, air, road and rail options.",
         "keywords": "freight routes uk, shipping routes to uk, international freight routes, uk import routes, cargo routes uk",
         "canonical": "https://www.carrgo.co.uk/routes",
         "h1": "Freight Routes to the UK",
+        "staticBody": """
+<h2>All freight routes to the UK</h2>
+<p><a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK</a> | <a href="https://www.carrgo.co.uk/routes/france-to-uk/">France to UK</a> | <a href="https://www.carrgo.co.uk/routes/belgium-to-uk/">Belgium to UK</a> | <a href="https://www.carrgo.co.uk/routes/germany-to-uk/">Germany to UK</a> | <a href="https://www.carrgo.co.uk/routes/netherlands-to-uk/">Netherlands to UK</a> | <a href="https://www.carrgo.co.uk/routes/italy-to-uk/">Italy to UK</a> | <a href="https://www.carrgo.co.uk/routes/poland-to-uk/">Poland to UK</a> | <a href="https://www.carrgo.co.uk/routes/spain-to-uk/">Spain to UK</a> | <a href="https://www.carrgo.co.uk/routes/turkey-to-uk/">Turkey to UK</a> | <a href="https://www.carrgo.co.uk/routes/india-to-uk/">India to UK</a> | <a href="https://www.carrgo.co.uk/routes/pakistan-to-uk/">Pakistan to UK</a> | <a href="https://www.carrgo.co.uk/routes/vietnam-to-uk/">Vietnam to UK</a> | <a href="https://www.carrgo.co.uk/routes/uae-to-uk/">UAE to UK</a> | <a href="https://www.carrgo.co.uk/routes/usa-to-uk/">USA to UK</a> | <a href="https://www.carrgo.co.uk/routes/belfast-northern-ireland/">Belfast and Northern Ireland</a> | <a href="https://www.carrgo.co.uk/routes/dublin-ireland/">Dublin and Ireland</a></p>
+<p>For dated China-UK rate context, see the <a href="https://www.carrgo.co.uk/resources/china-uk-rates-july-2026/">China-UK shipping rates July 2026 analysis</a>.</p>
+""",
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     },
     "/services/air-freight": {
@@ -382,7 +394,7 @@ ROUTES = {
     },
     "/services/road-freight": {
         "title": "Road Freight Forwarder UK | European Haulage | Carrgo",
-        "description": "Road freight forwarder for UK and European haulage. FTL and LTL transport from Germany, Netherlands, France, Spain, Ireland and Northern Ireland. Request a shipment-specific quote.",
+        "description": "Road freight forwarder for UK and European haulage. FTL and LTL transport from Germany, Netherlands, France, Spain and Ireland.",
         "keywords": "road freight forwarder, road freight uk, european haulage, pallet shipping, groupage freight, ftl ltl uk",
         "canonical": "https://www.carrgo.co.uk/services/road-freight",
         "h1": "Road Freight Forwarder for UK &amp; Europe",
@@ -403,14 +415,14 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "Road freight forwarder for UK and European haulage. FTL and LTL transport from Germany, Netherlands, France, Spain, Ireland and Northern Ireland. Request a shipment-specific quote.",
+                "description": "Road freight forwarder for UK and European haulage. FTL and LTL transport from Germany, Netherlands, France, Spain and Ireland.",
                 "url": "https://www.carrgo.co.uk/services/road-freight"
             }
         ]
     },
     "/services/rail-freight-china-uk": {
         "title": "Rail Freight China to UK | New Silk Road Shipping | Carrgo",
-        "description": "Need faster than sea, cheaper than air? Carrgo's rail freight China to UK service via the New Silk Road delivers in 14-20 days. Full customs clearance. Track your cargo. Get your quote.",
+        "description": "Rail freight from China to the UK via the New Silk Road in 14-20 days, with customs clearance and tracking. Request a shipment-specific quote.",
         "keywords": "rail freight china to uk, new silk road shipping, china rail freight, intermodal shipping",
         "canonical": "https://www.carrgo.co.uk/services/rail-freight-china-uk",
         "h1": "Rail Freight China to UK — New Silk Road Shipping",
@@ -428,14 +440,14 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "Need faster than sea, cheaper than air? Carrgo's rail freight China to UK service via the New Silk Road delivers in 14-20 days. Full customs clearance. Track your cargo. Get your quote.",
+                "description": "Rail freight from China to the UK via the New Silk Road in 14-20 days, with customs clearance and tracking. Request a shipment-specific quote.",
                 "url": "https://www.carrgo.co.uk/services/rail-freight-china-uk"
             }
         ]
     },
     "/services/customs-clearance": {
         "title": "Customs Clearance UK | Import & Export Support | Carrgo",
-        "description": "UK customs-clearance support for imports and exports: document review, CDS declaration coordination, commodity-code checks, duty and VAT planning, and port release.",
+        "description": "UK customs-clearance support for imports and exports: document review, CDS declarations, commodity codes, duty and VAT, and port release.",
         "keywords": "customs clearance uk, customs declaration support, import customs clearance, export customs declaration, cds declaration, commodity code checks",
         "canonical": "https://www.carrgo.co.uk/services/customs-clearance",
         "h1": "UK Customs Clearance for Imports and Exports",
@@ -455,6 +467,7 @@ ROUTES = {
 <h2>Official sources and related guidance</h2>
 <p>Check the <a href="https://www.gov.uk/government/collections/customs-declaration-service">Customs Declaration Service</a>, <a href="https://www.gov.uk/guidance/appoint-someone-to-deal-with-customs-on-your-behalf">GOV.UK intermediary guidance</a>, <a href="https://www.gov.uk/trade-tariff">UK Trade Tariff</a>, <a href="https://www.gov.uk/eori">EORI guidance</a> and <a href="https://www.gov.uk/guidance/check-when-you-can-account-for-import-vat-on-your-vat-return">postponed VAT accounting guidance</a>.</p>
 <p>For Carrgo guidance, see the <a href="/guides/commodity-codes/">commodity-code guide</a>, <a href="/resources/incoterms-guide/">Incoterms guide</a>, <a href="/services/sea-freight/">sea freight service</a> and <a href="/services/road-freight/">road freight service</a>.</p>
+<p>Manchester importers can see <a href="https://www.carrgo.co.uk/customs-clearance-manchester/">customs clearance Manchester</a> and the step-by-step <a href="https://www.carrgo.co.uk/blog/uk-customs-clearance-process-2026.html">UK customs clearance process 2026 guide</a>.</p>
 <p><a href="/get-a-quote/">Request a customs-clearance quote</a> with the origin, destination, goods, approximate weight or volume and available documents.</p>
 """,
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
@@ -477,8 +490,8 @@ ROUTES = {
         ]
     },
     "/services/door-to-door": {
-        "title": "Door-to-Door Freight & Cargo UK | Factory to Warehouse | Carrgo",
-        "description": "Door-to-door cargo and freight for UK importers. Supplier collection, sea, air, road or rail freight, customs clearance and final delivery. Request a shipment-specific quote.",
+        "title": "Door-to-Door Freight UK | Factory to Warehouse | Carrgo",
+        "description": "Door-to-door cargo for UK importers: supplier collection, sea, air, road or rail freight, customs clearance and final delivery.",
         "keywords": "door to door freight, door to door cargo, door to door shipping uk, factory to warehouse shipping, complete logistics uk, cargo shippers uk",
         "canonical": "https://www.carrgo.co.uk/services/door-to-door",
         "h1": "Door-to-Door Freight — Factory to Warehouse Delivery",
@@ -503,7 +516,7 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "Door-to-door cargo and freight for UK importers. Supplier collection, sea, air, road or rail freight, customs clearance and final delivery. Request a shipment-specific quote.",
+                "description": "Door-to-door cargo for UK importers: supplier collection, sea, air, road or rail freight, customs clearance and final delivery.",
                 "url": "https://www.carrgo.co.uk/services/door-to-door"
             },
             {
@@ -539,8 +552,8 @@ ROUTES = {
         ]
     },
     "/guides/commodity-codes": {
-        "title": "How to Find a Commodity Code for UK Imports | HS Code Guide | Carrgo",
-        "description": "Find the right commodity code or HS code for UK imports. Learn how codes affect duty, VAT, licences and customs delays, with Carrgo support for freight quotes.",
+        "title": "Commodity Code Finder for UK Imports | HS Guide | Carrgo",
+        "description": "Find the right commodity code or HS code for UK imports, and how codes affect duty, VAT, licences and customs delays.",
         "keywords": "commodity code, HS code UK, trade tariff, import classification, customs commodity code, UK import duty code",
         "canonical": "https://www.carrgo.co.uk/guides/commodity-codes",
         "h1": "How to Find a Commodity Code for UK Imports",
@@ -559,7 +572,7 @@ ROUTES = {
     },
     "/services/amazon-fba-freight": {
         "title": "Amazon FBA Freight UK | FBA Prep & Delivery | Carrgo",
-        "description": "Amazon FBA sellers — struggling with inbound logistics? Carrgo handles FBA prep, labelling, palletisation, and delivery to all UK fulfilment centres. BHX4, EMA1, LBA1. Get your FBA freight quote.",
+        "description": "Amazon FBA freight for UK sellers: FBA prep, labelling, palletisation and delivery to UK fulfilment centres including BHX4, EMA1 and LBA1.",
         "keywords": "amazon fba freight uk, fba prep services, fba delivery, amazon fulfilment shipping",
         "canonical": "https://www.carrgo.co.uk/services/amazon-fba-freight",
         "h1": "Amazon FBA Freight UK — Prep &amp; Delivery to Fulfilment Centres",
@@ -577,14 +590,14 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "Amazon FBA sellers — struggling with inbound logistics? Carrgo handles FBA prep, labelling, palletisation, and delivery to all UK fulfilment centres. BHX4, EMA1, LBA1. Get your FBA freight quote.",
+                "description": "Amazon FBA freight for UK sellers: FBA prep, labelling, palletisation and delivery to UK fulfilment centres including BHX4, EMA1 and LBA1.",
                 "url": "https://www.carrgo.co.uk/services/amazon-fba-freight"
             }
         ]
     },
     "/services/warehousing": {
         "title": "Warehousing UK | Midlands Storage | Pick & Pack | Carrgo",
-        "description": "Need flexible UK storage with pick and pack? Carrgo's Midlands warehousing offers short and long-term storage, inventory management, and fulfilment services. Get your warehousing quote.",
+        "description": "UK warehousing in the Midlands with short and long-term storage, pick and pack, inventory management and fulfilment services.",
         "keywords": "warehousing uk, midlands storage, pick and pack uk, fulfilment warehouse",
         "canonical": "https://www.carrgo.co.uk/services/warehousing",
         "h1": "Warehousing UK — Midlands Storage &amp; Pick &amp; Pack Services",
@@ -602,14 +615,14 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "Need flexible UK storage with pick and pack? Carrgo's Midlands warehousing offers short and long-term storage, inventory management, and fulfilment services. Get your warehousing quote.",
+                "description": "UK warehousing in the Midlands with short and long-term storage, pick and pack, inventory management and fulfilment services.",
                 "url": "https://www.carrgo.co.uk/services/warehousing"
             }
         ]
     },
     "/services/container-shipping": {
         "title": "Container Shipping UK | FCL & LCL | 20ft & 40ft | Carrgo",
-        "description": "Need container shipping for your imports? Carrgo handles 20ft, 40ft, and 40ft HC containers with FCL and LCL options. Full customs clearance. Get your container shipment-specific shipping quote.",
+        "description": "Container shipping UK: 20ft, 40ft and 40ft HC containers with FCL and LCL options, customs clearance and delivery. Request a quote.",
         "keywords": "container shipping uk, fcl lcl containers, 20ft container, 40ft container",
         "canonical": "https://www.carrgo.co.uk/services/container-shipping",
         "h1": "Container Shipping UK — FCL &amp; LCL Container Services",
@@ -627,14 +640,14 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "Need container shipping for your imports? Carrgo handles 20ft, 40ft, and 40ft HC containers with FCL and LCL options. Full customs clearance. Get your container shipment-specific shipping quote.",
+                "description": "Container shipping UK: 20ft, 40ft and 40ft HC containers with FCL and LCL options, customs clearance and delivery. Request a quote.",
                 "url": "https://www.carrgo.co.uk/services/container-shipping"
             }
         ]
     },
     "/services/air-cargo": {
         "title": "Air Cargo UK | Express & Charter Freight | Carrgo",
-        "description": "Time-sensitive cargo needs air freight. Carrgo's air cargo service handles express, charter, and standard air freight with customs clearance. Get your air cargo quote in 30 minutes.",
+        "description": "Air cargo UK: express and standard air freight with customs clearance and delivery for time-sensitive commercial cargo. Request a quote.",
         "keywords": "air cargo uk, express air freight, charter freight, air cargo quotes",
         "canonical": "https://www.carrgo.co.uk/services/air-cargo",
         "h1": "Air Cargo UK — Express &amp; Charter Freight Services",
@@ -652,14 +665,14 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "Time-sensitive cargo needs air freight. Carrgo's air cargo service handles express, charter, and standard air freight with customs clearance. Get your air cargo quote in 30 minutes.",
+                "description": "Air cargo UK: express and standard air freight with customs clearance and delivery for time-sensitive commercial cargo. Request a quote.",
                 "url": "https://www.carrgo.co.uk/services/air-cargo"
             }
         ]
     },
     "/services/logistics": {
         "title": "Logistics UK | Supply Chain Solutions | Carrgo",
-        "description": "Need end-to-end logistics management? Carrgo provides supply chain solutions, freight consolidation, and multi-modal transport. Reduce costs and improve delivery times. Get your logistics quote.",
+        "description": "End-to-end logistics for UK businesses: freight consolidation, multi-modal transport, customs clearance and final delivery in one plan.",
         "keywords": "logistics uk, supply chain solutions, freight consolidation, multi modal transport",
         "canonical": "https://www.carrgo.co.uk/services/logistics",
         "h1": "Logistics UK — End-to-End Supply Chain Solutions",
@@ -677,14 +690,14 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "Need end-to-end logistics management? Carrgo provides supply chain solutions, freight consolidation, and multi-modal transport. Reduce costs and improve delivery times. Get your logistics quote.",
+                "description": "End-to-end logistics for UK businesses: freight consolidation, multi-modal transport, customs clearance and final delivery in one plan.",
                 "url": "https://www.carrgo.co.uk/services/logistics"
             }
         ]
     },
     "/routes/china-to-uk": {
         "title": "Shipping from China to UK | Sea, Air & Rail Freight | Carrgo",
-        "description": "Compare sea, air and rail freight from China to the UK, including supplier collection, customs clearance and final delivery. Request a shipment-specific quote.",
+        "description": "Compare sea, air and rail freight from China to the UK, including supplier collection, customs clearance and final delivery.",
         "keywords": "shipping from china to uk, china to uk freight, sea freight china to uk, import from china",
         "canonical": "https://www.carrgo.co.uk/routes/china-to-uk",
         "h1": "Shipping from China to UK — Sea, Air &amp; Rail Freight",
@@ -702,14 +715,14 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "Compare sea, air and rail freight from China to the UK, including supplier collection, customs clearance and final delivery. Request a shipment-specific quote.",
+                "description": "Compare sea, air and rail freight from China to the UK, including supplier collection, customs clearance and final delivery.",
                 "url": "https://www.carrgo.co.uk/routes/china-to-uk"
             }
         ]
     },
     "/routes/germany-to-uk": {
         "title": "Shipping from Germany to UK | Road & Sea Freight | Carrgo",
-        "description": "Shipping from Germany to UK? Carrgo offers road freight (2-4 days) and sea freight (5-8 days) with full customs clearance. Get your Germany-UK shipment-specific freight quote.",
+        "description": "Shipping from Germany to the UK by road freight in 2-4 days or sea freight in 5-8 days, with customs clearance and UK delivery.",
         "keywords": "shipping from germany to uk, germany to uk freight, road freight germany uk",
         "canonical": "https://www.carrgo.co.uk/routes/germany-to-uk",
         "h1": "Shipping from Germany to UK — Road &amp; Sea Freight",
@@ -727,14 +740,14 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "Shipping from Germany to UK? Carrgo offers road freight (2-4 days) and sea freight (5-8 days) with full customs clearance. Get your Germany-UK shipment-specific freight quote.",
+                "description": "Shipping from Germany to the UK by road freight in 2-4 days or sea freight in 5-8 days, with customs clearance and UK delivery.",
                 "url": "https://www.carrgo.co.uk/routes/germany-to-uk"
             }
         ]
     },
     "/routes/netherlands-to-uk": {
-        "title": "Shipping from Netherlands to UK | Rotterdam Freight Forwarder | Carrgo",
-        "description": "Shipping from Netherlands to UK with daily road freight, Rotterdam sea freight, Amsterdam air cargo, customs clearance and UK delivery. Get a shipment-specific quote.",
+        "title": "Netherlands to UK Shipping | Rotterdam Freight | Carrgo",
+        "description": "Shipping from the Netherlands to the UK: road freight, Rotterdam sea freight and Amsterdam air cargo, with customs clearance.",
         "keywords": "shipping from netherlands to uk, netherlands to uk freight, rotterdam to uk freight, rotterdam to uk shipping, shipping from holland to uk, dutch road freight uk, freight forwarder netherlands uk",
         "canonical": "https://www.carrgo.co.uk/routes/netherlands-to-uk",
         "h1": "Shipping from Netherlands to UK — Rotterdam Freight Forwarder",
@@ -800,7 +813,7 @@ ROUTES = {
     },
     "/routes/india-to-uk": {
         "title": "Shipping from India to UK | Sea & Air Freight | Carrgo",
-        "description": "Importing from India? Carrgo handles India to UK shipping with sea freight (20-28 days) and air freight (3-5 days). Mumbai, Chennai, Delhi to UK. Full customs clearance. Get your quote.",
+        "description": "India to UK shipping by sea freight in 20-28 days or air freight in 3-5 days from Mumbai, Chennai and Delhi, with customs clearance.",
         "keywords": "shipping from india to uk, india to uk freight, sea freight india to uk, import from india",
         "canonical": "https://www.carrgo.co.uk/routes/india-to-uk",
         "h1": "Shipping from India to UK — Sea &amp; Air Freight",
@@ -818,14 +831,14 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "Importing from India? Carrgo handles India to UK shipping with sea freight (20-28 days) and air freight (3-5 days). Mumbai, Chennai, Delhi to UK. Full customs clearance. Get your quote.",
+                "description": "India to UK shipping by sea freight in 20-28 days or air freight in 3-5 days from Mumbai, Chennai and Delhi, with customs clearance.",
                 "url": "https://www.carrgo.co.uk/routes/india-to-uk"
             }
         ]
     },
     "/routes/usa-to-uk": {
-        "title": "USA to UK Freight Forwarder | Sea & Air Cargo Shipping | Carrgo",
-        "description": "USA to UK freight forwarding for commercial cargo. Sea freight from New York, Savannah, Houston and LA, air freight in 1-3 days, customs and UK delivery included.",
+        "title": "USA to UK Freight Forwarder | Sea & Air Cargo | Carrgo",
+        "description": "USA to UK freight forwarding: sea freight from New York, Savannah, Houston and LA, air freight in 1-3 days, customs and UK delivery.",
         "keywords": "usa to uk freight forwarder, sea freight usa to uk, usa to uk shipping, shipping from usa to uk, cargo from usa to uk, air freight usa to uk, us freight forwarder uk, new york to felixstowe, los angeles to southampton, transatlantic freight",
         "canonical": "https://www.carrgo.co.uk/routes/usa-to-uk",
         "h1": "USA to UK Freight Forwarder for Sea &amp; Air Cargo",
@@ -961,7 +974,7 @@ ROUTES = {
     },
     "/routes/uae-to-uk": {
         "title": "Shipping from UAE to UK | Dubai Freight | Sea & Air | Carrgo",
-        "description": "Shipping from UAE to UK? Carrgo handles Dubai and Abu Dhabi freight with sea freight (18-24 days) and air freight (2-4 days). Full customs clearance. Get your UAE-UK freight quote.",
+        "description": "Shipping from the UAE to the UK: Dubai and Abu Dhabi sea freight in 18-24 days or air freight in 2-4 days, with customs clearance.",
         "keywords": "shipping from uae to uk, dubai to uk freight, uae freight forwarding",
         "canonical": "https://www.carrgo.co.uk/routes/uae-to-uk",
         "h1": "Shipping from UAE to UK — Dubai Freight Services",
@@ -979,7 +992,7 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "Shipping from UAE to UK? Carrgo handles Dubai and Abu Dhabi freight with sea freight (18-24 days) and air freight (2-4 days). Full customs clearance. Get your UAE-UK freight quote.",
+                "description": "Shipping from the UAE to the UK: Dubai and Abu Dhabi sea freight in 18-24 days or air freight in 2-4 days, with customs clearance.",
                 "url": "https://www.carrgo.co.uk/routes/uae-to-uk"
             }
         ]
@@ -1019,8 +1032,8 @@ ROUTES = {
         ]
     },
     "/routes/belfast-northern-ireland": {
-        "title": "Shipping to Belfast & Northern Ireland | Freight | Customs | Carrgo",
-        "description": "Shipping to Northern Ireland? Carrgo handles Belfast, Larne, and Londonderry freight with full NI Protocol compliance. Sea, road, and air options. Windsor Framework documentation included.",
+        "title": "Belfast & Northern Ireland Shipping | Carrgo",
+        "description": "Shipping between Northern Ireland and GB: Belfast, Larne and Londonderry freight by sea, road and air, with Windsor Framework paperwork.",
         "keywords": "shipping to northern ireland, belfast freight, ni protocol shipping, windsor framework",
         "canonical": "https://www.carrgo.co.uk/routes/belfast-northern-ireland",
         "h1": "Shipping to Belfast &amp; Northern Ireland — NI Protocol Compliant",
@@ -1038,14 +1051,14 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "Shipping to Northern Ireland? Carrgo handles Belfast, Larne, and Londonderry freight with full NI Protocol compliance. Sea, road, and air options. Windsor Framework documentation included.",
+                "description": "Shipping between Northern Ireland and GB: Belfast, Larne and Londonderry freight by sea, road and air, with Windsor Framework paperwork.",
                 "url": "https://www.carrgo.co.uk/routes/belfast-northern-ireland"
             }
         ]
     },
     "/routes/dublin-ireland": {
         "title": "Shipping to Dublin & Ireland | Freight | Customs | Carrgo",
-        "description": "Shipping to Ireland? Carrgo handles Dublin, Cork, Rosslare, and Shannon Foynes freight with full Irish customs clearance. Sea, road, and air options. Get your Ireland freight quote.",
+        "description": "Shipping between Ireland and the UK: Dublin, Cork, Rosslare and Shannon Foynes freight by sea, road and air, with customs clearance.",
         "keywords": "shipping to ireland, dublin freight, ireland customs clearance, cork shipping",
         "canonical": "https://www.carrgo.co.uk/routes/dublin-ireland",
         "h1": "Shipping to Dublin &amp; Ireland — Full Customs Clearance",
@@ -1063,7 +1076,7 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "Shipping to Ireland? Carrgo handles Dublin, Cork, Rosslare, and Shannon Foynes freight with full Irish customs clearance. Sea, road, and air options. Get your Ireland freight quote.",
+                "description": "Shipping between Ireland and the UK: Dublin, Cork, Rosslare and Shannon Foynes freight by sea, road and air, with customs clearance.",
                 "url": "https://www.carrgo.co.uk/routes/dublin-ireland"
             }
         ]
@@ -1093,15 +1106,21 @@ ROUTES = {
     },
     "/resources/shipping-guides": {
         "title": "Shipping Guides | UK Import & Export Documentation | Carrgo",
-        "description": "Confused by shipping documentation? Carrgo's free shipping guides cover UK import/export paperwork, Incoterms, customs declarations, and compliance requirements. Download now.",
+        "description": "Shipping guides for UK importers and exporters: paperwork, Incoterms, customs declarations, EORI, commodity codes and compliance.",
         "keywords": "shipping guides uk, import export documentation, shipping paperwork, freight documentation",
         "canonical": "https://www.carrgo.co.uk/resources/shipping-guides",
         "h1": "Shipping Guides — UK Import &amp; Export Documentation",
+        "staticBody": """
+<h2>Import guides and readiness checks</h2>
+<p>Start with the <a href="https://www.carrgo.co.uk/guides/">UK import guides hub</a>, the <a href="https://www.carrgo.co.uk/blog/uk-customs-clearance-process-2026.html">UK customs clearance process 2026 guide</a> and the <a href="https://www.carrgo.co.uk/blog/sea-freight-costs-2026.html">sea freight costs 2026 guide</a>.</p>
+<p>Platform readiness checks: <a href="https://www.carrgo.co.uk/business-central-import-duty-landed-cost-readiness/">Business Central import duty and landed-cost readiness</a> | <a href="https://www.carrgo.co.uk/salesforce-freight-quote-readiness/">Salesforce freight quote readiness</a> | <a href="https://www.carrgo.co.uk/sap-business-one-import-duty-landed-cost-readiness/">SAP Business One import duty and landed-cost readiness</a> | <a href="https://www.carrgo.co.uk/shipstation-uk-customs-delay-check/">ShipStation UK customs-delay check</a> | <a href="https://www.carrgo.co.uk/squarespace-import-duties-ddp-tariff-uk-sellers/">Squarespace import duties and DDP guide for UK sellers</a>.</p>
+<p>North West importers can also see <a href="https://www.carrgo.co.uk/freight-forwarder-manchester/">freight forwarder Manchester</a> and <a href="https://www.carrgo.co.uk/customs-clearance-manchester/">customs clearance Manchester</a>.</p>
+""",
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     },
     "/resources/container-size-guide": {
         "title": "Container Size Guide | 20ft, 40ft, HC | FCL & LCL | Carrgo",
-        "description": "Not sure what container size you need? Carrgo's container size guide explains 20ft, 40ft, and 40ft HC dimensions, capacities, and FCL vs LCL. Plan your shipment efficiently.",
+        "description": "Container size guide: 20ft, 40ft and 40ft HC dimensions, capacities and weight limits, and how to choose between FCL and LCL.",
         "keywords": "container size guide, 20ft container, 40ft container, fcl vs lcl, container dimensions",
         "canonical": "https://www.carrgo.co.uk/resources/container-size-guide",
         "h1": "Container Size Guide — 20ft, 40ft &amp; High Cube Containers",
@@ -1109,7 +1128,7 @@ ROUTES = {
     },
     "/resources/incoterms-guide": {
         "title": "Incoterms Guide 2020 | EXW, FOB, CIF, DDP Explained | Carrgo",
-        "description": "Confused by Incoterms? Carrgo's guide explains EXW, FOB, CIF, DDP, and all 2020 Incoterms with clear examples. Know exactly who pays for what in your international shipment.",
+        "description": "Incoterms guide: EXW, FOB, CIF, DDP and all 2020 Incoterms explained, including who pays for transport, insurance and customs.",
         "keywords": "incoterms guide, exw fob cif ddp, incoterms 2020 explained, shipping terms",
         "canonical": "https://www.carrgo.co.uk/resources/incoterms-guide",
         "h1": "Incoterms Guide 2020 — EXW, FOB, CIF, DDP Explained",
@@ -1117,7 +1136,7 @@ ROUTES = {
     },
     "/resources/freight-faqs": {
         "title": "Freight FAQs | Common Shipping Questions Answered | Carrgo",
-        "description": "Got questions about freight forwarding? Carrgo answers the most common questions about shipping costs, transit times, customs, documentation, and insurance. Get the answers you need.",
+        "description": "Freight forwarding FAQs: shipping costs, transit times, customs, documentation, Incoterms and insurance for UK importers and exporters.",
         "keywords": "freight faqs, shipping questions, common freight questions, freight forwarding faq",
         "canonical": "https://www.carrgo.co.uk/resources/freight-faqs",
         "h1": "Freight FAQs — Common Shipping Questions Answered",
@@ -1138,47 +1157,47 @@ ROUTES = {
     },
     "/resources/industries": {
         "title": "Industries We Serve | Freight Solutions by Sector | Carrgo",
-        "description": "Whatever your industry, Carrgo has freight solutions. We serve furniture, e-commerce, automotive, construction, electronics, and fashion sectors. Find your industry's shipping solution.",
+        "description": "Freight solutions by industry: furniture, ecommerce, automotive, construction, electronics, medical, retail and manufacturing.",
         "keywords": "industries served freight, freight by sector, shipping solutions industry",
         "canonical": "https://www.carrgo.co.uk/resources/industries",
         "h1": "Industries We Serve — Freight Solutions by Sector",
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     },
     "/industries/ecommerce": {
-        "title": "Ecommerce Freight UK | Amazon FBA Shipping | Online Retail | Carrgo",
-        "description": "Ecommerce sellers — struggling with shipping to Amazon FBA or direct-to-consumer fulfilment? Carrgo handles ecommerce freight including FBA prep, labelling, and delivery to UK fulfilment centres. Fast quotes.",
+        "title": "Ecommerce Freight UK | Amazon FBA Shipping | Carrgo",
+        "description": "Ecommerce freight for UK sellers: Amazon FBA prep, labelling and delivery to UK fulfilment centres, plus direct-to-consumer stock imports.",
         "keywords": "ecommerce freight uk, amazon fba shipping, online retail logistics, ecommerce delivery uk",
         "canonical": "https://www.carrgo.co.uk/industries/ecommerce",
         "h1": "Ecommerce Freight UK — Amazon FBA &amp; Online Retail Shipping",
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     },
     "/industries/manufacturing": {
-        "title": "Manufacturing Freight UK | Raw Materials & Machinery Shipping | Carrgo",
-        "description": "Manufacturers — need reliable shipping for raw materials, machinery, and components? Carrgo handles manufacturing freight with sea, air, and road options. Full customs clearance. Get your shipment-specific quote.",
+        "title": "Manufacturing Freight UK | Machinery Shipping | Carrgo",
+        "description": "Manufacturing freight for raw materials, machinery and components by sea, air and road, with customs clearance and UK delivery.",
         "keywords": "manufacturing freight uk, raw materials shipping, machinery freight, factory logistics",
         "canonical": "https://www.carrgo.co.uk/industries/manufacturing",
         "h1": "Manufacturing Freight UK — Raw Materials &amp; Machinery Shipping",
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     },
     "/industries/retail": {
-        "title": "Retail Freight UK | Wholesale & Distribution Shipping | Carrgo",
-        "description": "Retailers — struggling with stock replenishment and wholesale distribution? Carrgo handles retail freight with pallet shipping, container loads, and express delivery. Seasonal surges handled. Get your quote.",
+        "title": "Retail Freight UK | Wholesale Shipping | Carrgo",
+        "description": "Retail freight for stock replenishment and wholesale distribution: pallet shipping, container loads and seasonal surge planning.",
         "keywords": "retail freight uk, wholesale shipping, distribution logistics, retail logistics",
         "canonical": "https://www.carrgo.co.uk/industries/retail",
         "h1": "Retail Freight UK — Wholesale &amp; Distribution Shipping",
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     },
     "/industries/automotive": {
-        "title": "Automotive Freight UK | Car Parts & Vehicle Shipping | Carrgo",
-        "description": "Automotive suppliers — need reliable parts shipping and vehicle logistics? Carrgo handles automotive freight including car parts, tyres, accessories, and vehicle components. Full customs clearance. Get your quote.",
+        "title": "Automotive Freight UK | Car Parts Shipping | Carrgo",
+        "description": "Automotive freight for car parts, tyres, accessories and vehicle components, with customs clearance and delivery across the UK.",
         "keywords": "automotive freight uk, car parts shipping, vehicle logistics, automotive logistics",
         "canonical": "https://www.carrgo.co.uk/industries/automotive",
         "h1": "Automotive Freight UK — Car Parts &amp; Vehicle Shipping",
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     },
     "/industries/construction": {
-        "title": "Construction Freight UK | Building Materials & Equipment | Carrgo",
-        "description": "Construction companies — need heavy materials and equipment shipped to site? Carrgo handles construction freight including building materials, machinery, and tools. Flatbed and heavy haul available. Get your quote.",
+        "title": "Construction Freight UK | Building Materials | Carrgo",
+        "description": "Construction freight for building materials, machinery and tools, including flatbed and heavy-haul options for site delivery.",
         "keywords": "construction freight uk, building materials shipping, construction logistics, heavy haul",
         "canonical": "https://www.carrgo.co.uk/industries/construction",
         "h1": "Construction Freight UK — Building Materials &amp; Equipment Shipping",
@@ -1186,7 +1205,7 @@ ROUTES = {
     },
     "/industries/electronics": {
         "title": "Electronics Freight UK | Tech & Gadget Shipping | Carrgo",
-        "description": "Electronics importers — need safe shipping for fragile tech products? Carrgo handles electronics freight with anti-static packaging, shock protection, and climate-controlled options. Insurance included. Get your quote.",
+        "description": "Electronics freight for fragile tech products, with protective packaging options, customs clearance and insured delivery choices.",
         "keywords": "electronics freight uk, tech shipping, gadget logistics, electronics logistics",
         "canonical": "https://www.carrgo.co.uk/industries/electronics",
         "h1": "Electronics Freight UK — Tech &amp; Gadget Shipping",
@@ -1194,15 +1213,15 @@ ROUTES = {
     },
     "/industries/medical": {
         "title": "Medical Freight UK | Pharma & Healthcare Shipping | Carrgo",
-        "description": "Healthcare suppliers — need temperature-controlled shipping for medical and pharmaceutical products? Carrgo handles medical freight with cold chain, GDP compliance, and secure handling. Get your quote.",
+        "description": "Medical and pharmaceutical freight with cold-chain options, GDP-aware handling, customs clearance and secure UK delivery.",
         "keywords": "medical freight uk, pharmaceutical shipping, healthcare logistics, cold chain logistics",
         "canonical": "https://www.carrgo.co.uk/industries/medical",
         "h1": "Medical Freight UK — Pharmaceutical &amp; Healthcare Shipping",
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     },
     "/industries/furniture": {
-        "title": "Furniture Freight UK | Flat-Pack & Upholstered Shipping | Carrgo",
-        "description": "Furniture importers — worried about damage to flat-pack and upholstered goods? Carrgo handles furniture freight with custom crating, protective wrapping, and white-glove delivery. Get your quote.",
+        "title": "Furniture Freight UK | Flat-Pack Shipping | Carrgo",
+        "description": "Furniture freight for flat-pack and upholstered goods, with protective wrapping, crating options and delivery across the UK.",
         "keywords": "furniture freight uk, flat pack shipping, upholstered furniture shipping, furniture logistics",
         "canonical": "https://www.carrgo.co.uk/industries/furniture",
         "h1": "Furniture Freight UK — Flat-Pack &amp; Upholstered Shipping",
@@ -1210,14 +1229,14 @@ ROUTES = {
     },
     "/resources/our-process": {
         "title": "Our Process | How Carrgo Works | Step-by-Step | Carrgo",
-        "description": "Wondering how freight forwarding works? Carrgo's 5-step process takes you from quote request to delivery. Transparent, tracked, and hassle-free. See how we work.",
+        "description": "How freight forwarding works with Carrgo: a 5-step process from quote request and booking to customs clearance and final delivery.",
         "keywords": "freight process, how freight forwarding works, shipping process steps, carrgo process",
         "canonical": "https://www.carrgo.co.uk/resources/our-process",
         "h1": "Our Process — How Carrgo Works Step-by-Step",
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     },
     "/resources/post-brexit-customs-guide": {
-        "title": "UK Import Customs Clearance Guide | Post-Brexit Rules | Carrgo",
+        "title": "UK Customs Clearance Guide | Post-Brexit | Carrgo",
         "description": "UK import customs clearance guide for 2026: EORI numbers, commodity codes, CDS declarations, rules of origin, duty, VAT and document checks.",
         "keywords": "uk import customs clearance guide, post brexit customs guide, uk import rules 2026, eori number, commodity code, customs declaration service, import duty vat",
         "canonical": "https://www.carrgo.co.uk/resources/post-brexit-customs-guide",
@@ -1294,15 +1313,19 @@ ROUTES = {
 """
     },
     "/tools/cost-calculator": {
-        "title": "Importer Cost Calculator | Port Delay Costs | Demurrage & Detention | Carrgo",
-        "description": "Calculate the real cost of port delays — demurrage, detention, storage & lost sales. Free importer cost calculator for UK container ports. No subscription required.",
+        "title": "Port Delay Cost Calculator | Demurrage | Carrgo",
+        "description": "Calculate the cost of port delays: demurrage, detention, storage and lost sales. Free importer cost calculator for UK container ports.",
         "keywords": "importer cost calculator, demurrage calculator, port delay costs, detention costs, container storage costs",
         "canonical": "https://www.carrgo.co.uk/tools/cost-calculator",
         "h1": "Importer Cost Calculator — Port Delay Cost Estimator",
+        "staticBody": """
+<h2>Importer readiness checks</h2>
+<p>Before booking, check whether your systems hold the customs data a quote needs: <a href="https://www.carrgo.co.uk/business-central-import-duty-landed-cost-readiness/">Business Central import duty and landed-cost readiness</a> | <a href="https://www.carrgo.co.uk/salesforce-freight-quote-readiness/">Salesforce freight quote readiness</a> | <a href="https://www.carrgo.co.uk/sap-business-one-import-duty-landed-cost-readiness/">SAP Business One import duty and landed-cost readiness</a> | <a href="https://www.carrgo.co.uk/shipstation-uk-customs-delay-check/">ShipStation UK customs-delay check</a> | <a href="https://www.carrgo.co.uk/squarespace-import-duties-ddp-tariff-uk-sellers/">Squarespace import duties and DDP guide for UK sellers</a>.</p>
+""",
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     },
     "/tools/port-comparison": {
-        "title": "Port Comparison Tool | UK & Ireland Port Health Scores | Carrgo",
+        "title": "Port Comparison Tool | UK & Ireland Ports | Carrgo",
         "description": "Compare health scores, wait times, forecasts and capacity across all 18 UK & Ireland ports. Free port comparison tool. No subscription required.",
         "keywords": "port comparison, uk port comparison, compare port health scores, port congestion comparison",
         "canonical": "https://www.carrgo.co.uk/tools/port-comparison",
@@ -1311,7 +1334,7 @@ ROUTES = {
     },
     "/ports/felixstowe": {
         "title": "Felixstowe Port Intelligence | Health Score, Forecasts & Delays | Carrgo",
-        "description": "Live Felixstowe port intelligence: health score, vessel queues, berth status, 24h/7d forecasts, and importer impact assessment. UK's busiest container port — track congestion in real time.",
+        "description": "Evidence-led Felixstowe port status page. Unverified waiting times, vessel queues, berth utilisation, scores and forecasts remain unknown.",
         "keywords": "felixstowe port intelligence, felixstowe port congestion, felixstowe delays, port health score felixstowe",
         "canonical": "https://www.carrgo.co.uk/ports/felixstowe",
         "h1": "Felixstowe Port Intelligence — Health Score &amp; Forecasts",
@@ -1319,7 +1342,7 @@ ROUTES = {
     },
     "/ports/southampton": {
         "title": "Southampton Port Intelligence | Health Score, Forecasts & Delays | Carrgo",
-        "description": "Live Southampton port intelligence: health score, vessel queues, berth status, 24h/7d forecasts, and importer impact assessment. Deep-water container port tracking.",
+        "description": "Evidence-led Southampton port status page. Unverified waiting times, vessel queues, berth utilisation, scores and forecasts remain unknown.",
         "keywords": "southampton port intelligence, southampton port congestion, southampton delays, port health score southampton",
         "canonical": "https://www.carrgo.co.uk/ports/southampton",
         "h1": "Southampton Port Intelligence — Health Score &amp; Forecasts",
@@ -1327,7 +1350,7 @@ ROUTES = {
     },
     "/ports/london-gateway": {
         "title": "London Gateway Port Intelligence | Health Score & Forecasts | Carrgo",
-        "description": "Live London Gateway port intelligence: health score, vessel queues, berth status, 24h/7d forecasts, and importer impact assessment. DP World automated port tracking.",
+        "description": "Evidence-led London Gateway port status page. Unverified waiting times, vessel queues, berth utilisation, scores and forecasts remain unknown.",
         "keywords": "london gateway port intelligence, london gateway port congestion, london gateway delays",
         "canonical": "https://www.carrgo.co.uk/ports/london-gateway",
         "h1": "London Gateway Port Intelligence — Health Score &amp; Forecasts",
@@ -1335,7 +1358,7 @@ ROUTES = {
     },
     "/ports/liverpool": {
         "title": "Liverpool Port Intelligence | Health Score, Forecasts & Delays | Carrgo",
-        "description": "Live Liverpool port intelligence: health score, vessel queues, berth status, 24h/7d forecasts, and importer impact assessment. Mersey container port tracking.",
+        "description": "Evidence-led Liverpool port status page. Unverified waiting times, vessel queues, berth utilisation, scores and forecasts remain unknown.",
         "keywords": "liverpool port intelligence, liverpool port congestion, liverpool delays, port health score liverpool",
         "canonical": "https://www.carrgo.co.uk/ports/liverpool",
         "h1": "Liverpool Port Intelligence — Health Score &amp; Forecasts",
@@ -1343,7 +1366,7 @@ ROUTES = {
     },
     "/ports/bristol": {
         "title": "Bristol Port Intelligence | Health Score, Forecasts & Delays | Carrgo",
-        "description": "Live Bristol port intelligence: health score, vessel queues, berth status, 24h/7d forecasts, and importer impact assessment. Avonmouth port tracking.",
+        "description": "Evidence-led Bristol port status page. Unverified waiting times, vessel queues, berth utilisation, scores and forecasts remain unknown.",
         "keywords": "bristol port intelligence, bristol port congestion, bristol delays, avonmouth port status",
         "canonical": "https://www.carrgo.co.uk/ports/bristol",
         "h1": "Bristol Port Intelligence — Health Score &amp; Forecasts",
@@ -1351,7 +1374,7 @@ ROUTES = {
     },
     "/ports/tilbury": {
         "title": "Tilbury Port Intelligence | Health Score, Forecasts & Delays | Carrgo",
-        "description": "Live Tilbury port intelligence: health score, vessel queues, berth status, 24h/7d forecasts, and importer impact assessment. Thames river port tracking.",
+        "description": "Evidence-led Tilbury port status page. Unverified waiting times, vessel queues, berth utilisation, scores and forecasts remain unknown.",
         "keywords": "tilbury port intelligence, tilbury port congestion, tilbury delays, thames port status",
         "canonical": "https://www.carrgo.co.uk/ports/tilbury",
         "h1": "Tilbury Port Intelligence — Health Score &amp; Forecasts",
@@ -1359,7 +1382,7 @@ ROUTES = {
     },
     "/ports/immingham": {
         "title": "Immingham Port Intelligence | Health Score, Forecasts & Delays | Carrgo",
-        "description": "Live Immingham port intelligence: health score, vessel queues, berth status, 24h/7d forecasts, and importer impact assessment. Humber estuary port tracking.",
+        "description": "Evidence-led Immingham port status page. Unverified waiting times, vessel queues, berth utilisation, scores and forecasts remain unknown.",
         "keywords": "immingham port intelligence, immingham port congestion, humber port delays, port health score immingham",
         "canonical": "https://www.carrgo.co.uk/ports/immingham",
         "h1": "Immingham Port Intelligence — Health Score &amp; Forecasts",
@@ -1367,7 +1390,7 @@ ROUTES = {
     },
     "/ports/grangemouth": {
         "title": "Grangemouth Port Intelligence | Health Score, Forecasts & Delays | Carrgo",
-        "description": "Live Grangemouth port intelligence: health score, vessel queues, berth status, 24h/7d forecasts, and importer impact assessment. Scotland's largest container port tracking.",
+        "description": "Evidence-led Grangemouth port status page. Unverified waiting times, vessel queues, berth utilisation, scores and forecasts remain unknown.",
         "keywords": "grangemouth port intelligence, grangemouth port congestion, scotland port delays, port health score grangemouth",
         "canonical": "https://www.carrgo.co.uk/ports/grangemouth",
         "h1": "Grangemouth Port Intelligence — Health Score &amp; Forecasts",
@@ -1375,7 +1398,7 @@ ROUTES = {
     },
     "/ports/holyhead": {
         "title": "Holyhead Port Intelligence | Health Score, Forecasts & Delays | Carrgo",
-        "description": "Live Holyhead port intelligence: health score, vessel queues, berth status, 24h/7d forecasts, and importer impact assessment. Irish Sea ferry & cargo port tracking.",
+        "description": "Evidence-led Holyhead port status page. Unverified waiting times, vessel queues, berth utilisation, scores and forecasts remain unknown.",
         "keywords": "holyhead port intelligence, holyhead port congestion, irish sea port delays, holyhead ferry status",
         "canonical": "https://www.carrgo.co.uk/ports/holyhead",
         "h1": "Holyhead Port Intelligence — Health Score &amp; Forecasts",
@@ -1383,7 +1406,7 @@ ROUTES = {
     },
     "/ports/belfast": {
         "title": "Belfast Port Intelligence | Health Score, Forecasts & Delays | Carrgo",
-        "description": "Live Belfast port intelligence: health score, vessel queues, berth status, 24h/7d forecasts, and importer impact assessment. Northern Ireland's largest port tracking.",
+        "description": "Evidence-led Belfast port status page. Unverified waiting times, vessel queues, berth utilisation, scores and forecasts remain unknown.",
         "keywords": "belfast port intelligence, belfast port congestion, northern ireland port delays, port health score belfast",
         "canonical": "https://www.carrgo.co.uk/ports/belfast",
         "h1": "Belfast Port Intelligence — Health Score &amp; Forecasts",
@@ -1391,7 +1414,7 @@ ROUTES = {
     },
     "/ports/larne": {
         "title": "Larne Port Intelligence | Health Score, Forecasts & Delays | Carrgo",
-        "description": "Live Larne port intelligence: health score, vessel queues, berth status, 24h/7d forecasts, and importer impact assessment. Larne Harbour ferry port tracking.",
+        "description": "Evidence-led Larne port status page. Unverified waiting times, vessel queues, berth utilisation, scores and forecasts remain unknown.",
         "keywords": "larne port intelligence, larne port congestion, larne harbour status, northern ireland ferry delays",
         "canonical": "https://www.carrgo.co.uk/ports/larne",
         "h1": "Larne Port Intelligence — Health Score &amp; Forecasts",
@@ -1399,7 +1422,7 @@ ROUTES = {
     },
     "/ports/londonderry": {
         "title": "Londonderry Port Intelligence | Health Score, Forecasts & Delays | Carrgo",
-        "description": "Live Londonderry port intelligence: health score, vessel queues, berth status, 24h/7d forecasts, and importer impact assessment. Foyle Port, Derry tracking.",
+        "description": "Evidence-led Londonderry port status page. Unverified waiting times, vessel queues, berth utilisation, scores and forecasts remain unknown.",
         "keywords": "londonderry port intelligence, derry port congestion, foyle port status, northern ireland port delays",
         "canonical": "https://www.carrgo.co.uk/ports/londonderry",
         "h1": "Londonderry Port Intelligence — Health Score &amp; Forecasts",
@@ -1407,7 +1430,7 @@ ROUTES = {
     },
     "/ports/dublin": {
         "title": "Dublin Port Intelligence | Health Score, Forecasts & Delays | Carrgo",
-        "description": "Live Dublin port intelligence: health score, vessel queues, berth status, 24h/7d forecasts, and importer impact assessment. Ireland's largest port tracking.",
+        "description": "Evidence-led Dublin port status page. Unverified waiting times, vessel queues, berth utilisation, scores and forecasts remain unknown.",
         "keywords": "dublin port intelligence, dublin port congestion, ireland port delays, port health score dublin",
         "canonical": "https://www.carrgo.co.uk/ports/dublin",
         "h1": "Dublin Port Intelligence — Health Score &amp; Forecasts",
@@ -1415,7 +1438,7 @@ ROUTES = {
     },
     "/ports/cork": {
         "title": "Cork Port Intelligence | Health Score, Forecasts & Delays | Carrgo",
-        "description": "Live Cork port intelligence: health score, vessel queues, berth status, 24h/7d forecasts, and importer impact assessment. Southern Ireland major port tracking.",
+        "description": "Evidence-led Cork port status page. Unverified waiting times, vessel queues, berth utilisation, scores and forecasts remain unknown.",
         "keywords": "cork port intelligence, cork port congestion, ireland port delays, ringaskiddy port status",
         "canonical": "https://www.carrgo.co.uk/ports/cork",
         "h1": "Cork Port Intelligence — Health Score &amp; Forecasts",
@@ -1423,7 +1446,7 @@ ROUTES = {
     },
     "/ports/rosslare-europort": {
         "title": "Rosslare Europort Intelligence | Health Score & Forecasts | Carrgo",
-        "description": "Live Rosslare Europort intelligence: health score, vessel queues, berth status, 24h/7d forecasts, and importer impact assessment. Wexford ferry & cargo port tracking.",
+        "description": "Evidence-led Rosslare Europort port status page. Unverified waiting times, vessel queues, berth utilisation, scores and forecasts remain unknown.",
         "keywords": "rosslare europort intelligence, rosslare port congestion, ireland ferry delays, brexit bypass routes",
         "canonical": "https://www.carrgo.co.uk/ports/rosslare-europort",
         "h1": "Rosslare Europort Intelligence — Health Score &amp; Forecasts",
@@ -1431,7 +1454,7 @@ ROUTES = {
     },
     "/ports/shannon-foynes": {
         "title": "Shannon Foynes Port Intelligence | Health Score & Forecasts | Carrgo",
-        "description": "Live Shannon Foynes port intelligence: health score, vessel queues, berth status, 24h/7d forecasts, and importer impact assessment. Limerick deepwater port tracking.",
+        "description": "Evidence-led Shannon Foynes port status page. Unverified waiting times, vessel queues, berth utilisation, scores and forecasts remain unknown.",
         "keywords": "shannon foynes port intelligence, limerick port congestion, ireland port delays, foynes port status",
         "canonical": "https://www.carrgo.co.uk/ports/shannon-foynes",
         "h1": "Shannon Foynes Port Intelligence — Health Score &amp; Forecasts",
@@ -1439,7 +1462,7 @@ ROUTES = {
     },
     "/ports/waterford": {
         "title": "Waterford Port Intelligence | Health Score, Forecasts & Delays | Carrgo",
-        "description": "Live Waterford port intelligence: health score, vessel queues, berth status, 24h/7d forecasts, and importer impact assessment. Southeast Ireland port tracking.",
+        "description": "Evidence-led Waterford port status page. Unverified waiting times, vessel queues, berth utilisation, scores and forecasts remain unknown.",
         "keywords": "waterford port intelligence, waterford port congestion, ireland port delays, belview port status",
         "canonical": "https://www.carrgo.co.uk/ports/waterford",
         "h1": "Waterford Port Intelligence — Health Score &amp; Forecasts",
@@ -1594,13 +1617,16 @@ ROUTES = {
     },
     "/sitemap": {
         "title": "Sitemap | Carrgo Freight Solutions | All Pages",
-        "description": "Full sitemap of Carrgo Freight Solutions website. Browse all services, routes, resources, and company pages. Find the freight forwarding information you need.",
+        "description": "Sitemap of Carrgo Freight Solutions: browse services, trade routes, ports, guides, resources and company pages.",
         "keywords": "carrgo sitemap, freight forwarder pages, website map carrgo",
         "canonical": "https://www.carrgo.co.uk/sitemap",
         "h1": "Sitemap — Carrgo Freight Solutions",
         "staticBody": """
 <h2>Key freight service pages</h2>
 <p><a href="https://www.carrgo.co.uk/cargo-shipping-company/">Cargo Shipping Company UK</a> helps UK importers and exporters compare cargo shippers, freight forwarding, customs clearance and delivery from one team.</p>
+<h2>Guides, Manchester and readiness pages</h2>
+<p><a href="https://www.carrgo.co.uk/guides/">UK import guides</a> | <a href="https://www.carrgo.co.uk/blog/sea-freight-costs-2026.html">Sea freight costs 2026</a> | <a href="https://www.carrgo.co.uk/blog/uk-customs-clearance-process-2026.html">UK customs clearance process 2026</a> | <a href="https://www.carrgo.co.uk/freight-forwarder-manchester/">Freight forwarder Manchester</a> | <a href="https://www.carrgo.co.uk/customs-clearance-manchester/">Customs clearance Manchester</a> | <a href="https://www.carrgo.co.uk/services/break-bulk-project-cargo/">Break-bulk and project cargo</a> | <a href="https://www.carrgo.co.uk/resources/china-uk-rates-july-2026/">China-UK shipping rates July 2026</a></p>
+<p><a href="https://www.carrgo.co.uk/business-central-import-duty-landed-cost-readiness/">Business Central import duty and landed-cost readiness</a> | <a href="https://www.carrgo.co.uk/salesforce-freight-quote-readiness/">Salesforce freight quote readiness</a> | <a href="https://www.carrgo.co.uk/sap-business-one-import-duty-landed-cost-readiness/">SAP Business One import duty and landed-cost readiness</a> | <a href="https://www.carrgo.co.uk/shipstation-uk-customs-delay-check/">ShipStation UK customs-delay check</a> | <a href="https://www.carrgo.co.uk/squarespace-import-duties-ddp-tariff-uk-sellers/">Squarespace import duties and DDP guide for UK sellers</a></p>
 """,
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     },
@@ -1987,6 +2013,8 @@ def build_html(route, meta, base_html, is_404=False):
     canonical = normalize_page_url(meta["canonical"])
     h1 = meta.get("h1", title.split("|")[0].strip())
     static_body = meta.get("staticBody", "")
+    if "<h2" not in static_body:
+        static_body = f"<h2>{h1}: what UK importers need to know</h2>\n<p>{description}</p>\n" + static_body
     og_image = meta.get("ogImage", "https://www.carrgo.co.uk/og-image.png")
     noindex = meta.get("noindex", False)
     structured_data = meta.get("structuredData", [])

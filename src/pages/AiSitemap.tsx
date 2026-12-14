@@ -13,6 +13,12 @@ const servicePages = [
   { path: '/services/door-to-door', title: 'Door-to-Door Freight', desc: 'Complete factory-to-warehouse forwarding with one quote and one invoice.', modified: '2025-01-15' },
   { path: '/services/amazon-fba-freight', title: 'Amazon FBA Freight', desc: 'FBA prep, labelling, and delivery to UK Amazon fulfilment centres including BHX4, EMA1, LBA1.', modified: '2025-01-15' },
   { path: '/services/warehousing', title: 'Warehousing', desc: 'Midlands storage with pick and pack, container devanning, bonded warehouse, and UK-wide distribution.', modified: '2025-01-15' },
+  { path: '/services/container-shipping', title: 'Container Shipping', desc: '20ft, 40ft and 40ft HC container shipping with FCL and LCL options and customs clearance.', modified: '2026-12-13' },
+  { path: '/services/logistics', title: 'Logistics', desc: 'End-to-end logistics, freight consolidation and multi-modal transport for UK businesses.', modified: '2026-12-13' },
+  { path: '/services/break-bulk-project-cargo/', title: 'Break-Bulk & Project Cargo', desc: 'Oversized and project cargo shipping to the UK that does not fit a standard container.', modified: '2026-12-13' },
+  { path: '/services/ddp-shipping-uk/', title: 'DDP Shipping UK', desc: 'Delivered Duty Paid shipping to the UK, importer of record and VAT responsibilities explained.', modified: '2026-12-13' },
+  { path: '/freight-forwarder-manchester', title: 'Freight Forwarder Manchester', desc: 'Sea, air and road freight with customs clearance for Manchester and North West businesses.', modified: '2026-12-13' },
+  { path: '/customs-clearance-manchester/', title: 'Customs Clearance Manchester', desc: 'UK customs declaration support for Manchester and North West importers and exporters.', modified: '2026-12-13' },
 ];
 
 const routePages = [
@@ -26,6 +32,12 @@ const routePages = [
   { path: '/routes/spain-to-uk', title: 'Spain to UK', desc: 'Road 4-9 days, Sea 7-12 days. Road freight and short sea from Barcelona, Madrid, Valencia.', modified: '2025-01-15' },
   { path: '/routes/belfast-northern-ireland', title: 'Belfast & Northern Ireland', desc: 'Sea 8-14 hrs, Road 1-2 days. Full GB-NI freight with Windsor Framework customs support.', modified: '2025-01-15' },
   { path: '/routes/dublin-ireland', title: 'Dublin & Ireland', desc: 'Sea 8-14 hrs, Road 1-2 days. GB-IE freight with Irish customs clearance via RoRo ferry.', modified: '2025-01-15' },
+  { path: '/routes/france-to-uk/', title: 'France to UK', desc: 'Road freight and customs clearance from France to the UK via Calais-Dover and the Channel Tunnel.', modified: '2026-12-13' },
+  { path: '/routes/belgium-to-uk/', title: 'Belgium to UK', desc: 'Freight from Belgium to the UK via Zeebrugge and Antwerp, with customs clearance.', modified: '2026-12-13' },
+  { path: '/routes/italy-to-uk/', title: 'Italy to UK', desc: 'Groupage and full-load road freight from Italy to the UK, with customs clearance.', modified: '2026-12-13' },
+  { path: '/routes/poland-to-uk/', title: 'Poland to UK', desc: 'Groupage road freight from Poland to the UK, including Amazon FBA deliveries.', modified: '2026-12-13' },
+  { path: '/routes/vietnam-to-uk/', title: 'Vietnam to UK', desc: 'Sea and air freight from Vietnam to the UK as a China alternative, with customs clearance.', modified: '2026-12-13' },
+  { path: '/routes/pakistan-to-uk/', title: 'Pakistan to UK', desc: 'Sea and air freight from Pakistan to the UK for textiles, garments and general cargo.', modified: '2026-12-13' },
 ];
 
 const resourcePages = [
@@ -43,6 +55,12 @@ const resourcePages = [
   { path: '/business-central-import-duty-landed-cost-readiness', title: 'Business Central Landed Cost Readiness', desc: 'Import duty and landed-cost readiness review for Dynamics 365 Business Central users.', modified: '2026-07-16' },
   { path: '/salesforce-freight-quote-readiness', title: 'Salesforce Freight Quote Readiness', desc: 'Readiness review scoring freight enquiries on nine fields for Salesforce teams.', modified: '2026-07-16' },
   { path: '/sap-business-one-import-duty-landed-cost-readiness', title: 'SAP Business One Landed Cost Readiness', desc: 'Import duty and landed-cost readiness review for SAP Business One users.', modified: '2026-07-16' },
+  { path: '/guides/', title: 'UK Import Guides', desc: 'EORI numbers, commodity codes, import VAT, customs clearance and WooCommerce importing guides.', modified: '2026-12-13' },
+  { path: '/blog/sea-freight-costs-2026.html', title: 'Sea Freight Costs 2026', desc: 'Ocean freight, surcharges, terminal handling, customs and inland delivery costs explained.', modified: '2026-12-13' },
+  { path: '/blog/uk-customs-clearance-process-2026.html', title: 'UK Customs Clearance Process 2026', desc: 'CDS declarations, documents, costs, timescales and common customs delays.', modified: '2026-12-13' },
+  { path: '/resources/china-uk-rates-july-2026/', title: 'China-UK Shipping Rates July 2026', desc: 'Dated July 2026 analysis of China-UK sea, rail and air freight costs and transit times.', modified: '2026-12-13' },
+  { path: '/resources/uk-port-congestion-report/', title: 'UK Port Congestion Report', desc: 'Dated evidence-led UK and Ireland port operating notices, latest report 30 October 2026.', modified: '2026-12-13' },
+  { path: '/resources/uk-port-congestion-report/archive/', title: 'Port Congestion Report Archive', desc: 'Archive of dated UK and Ireland port congestion reports.', modified: '2026-12-13' },
 ];
 
 const companyPages = [
@@ -50,6 +68,7 @@ const companyPages = [
   { path: '/about', title: 'About Carrgo', desc: 'Company story, mission, values, and team.', modified: '2025-01-15' },
   { path: '/contact', title: 'Contact Us', desc: 'Get in touch with Carrgo via email, phone, or contact form for quotes and enquiries.', modified: '2025-01-15' },
   { path: '/get-a-quote', title: 'Get a Quote', desc: 'Free all-inclusive shipment-specific freight quote after reviewing the supplied details. No obligation.', modified: '2025-01-15' },
+  { path: '/sitemap', title: 'Sitemap', desc: 'Browse Carrgo services, trade routes, ports, guides, resources and company pages.', modified: '2026-12-13' },
 ];
 
 const legalPages = [
@@ -91,6 +110,14 @@ const sitemapSchema = {
   ],
 };
 
+const staticPaths = new Set([
+  '/services/break-bulk-project-cargo/', '/services/ddp-shipping-uk/', '/customs-clearance-manchester/',
+  '/routes/france-to-uk/', '/routes/belgium-to-uk/', '/routes/italy-to-uk/', '/routes/poland-to-uk/',
+  '/routes/vietnam-to-uk/', '/routes/pakistan-to-uk/', '/guides/', '/blog/sea-freight-costs-2026.html',
+  '/blog/uk-customs-clearance-process-2026.html', '/resources/china-uk-rates-july-2026/',
+  '/resources/uk-port-congestion-report/', '/resources/uk-port-congestion-report/archive/',
+]);
+
 function PageTable({ pages }: { pages: typeof servicePages }) {
   return (
     <table className="w-full text-sm">
@@ -105,13 +132,23 @@ function PageTable({ pages }: { pages: typeof servicePages }) {
         {pages.map((page) => (
           <tr key={page.path} className="border-b border-gray-100 hover:bg-gray-50 transition-colors">
             <td className="py-2 px-3">
-              <Link
-                to={page.path}
-                className="text-brand-700 font-medium hover:underline inline-flex items-center gap-1"
-              >
-                {page.title}
-                <ExternalLink className="w-3 h-3 text-gray-400" aria-hidden="true" />
-              </Link>
+              {staticPaths.has(page.path) ? (
+                <a
+                  href={page.path}
+                  className="text-brand-700 font-medium hover:underline inline-flex items-center gap-1"
+                >
+                  {page.title}
+                  <ExternalLink className="w-3 h-3 text-gray-400" aria-hidden="true" />
+                </a>
+              ) : (
+                <Link
+                  to={page.path}
+                  className="text-brand-700 font-medium hover:underline inline-flex items-center gap-1"
+                >
+                  {page.title}
+                  <ExternalLink className="w-3 h-3 text-gray-400" aria-hidden="true" />
+                </Link>
+              )}
             </td>
             <td className="py-2 px-3 text-gray-600">{page.desc}</td>
             <td className="py-2 px-3 text-gray-500">
@@ -131,7 +168,7 @@ export default function AiSitemap() {
     <>
       <Seo
         title="Sitemap | Carrgo Freight Solutions"
-        description={`Complete sitemap of Carrgo Freight Solutions. Browse all ${totalPages} pages including services, trade routes, resources, and company information.`}
+        description="Sitemap of Carrgo Freight Solutions: browse services, trade routes, ports, guides, resources and company pages."
         ogUrl="https://www.carrgo.co.uk/sitemap"
         canonical="https://www.carrgo.co.uk/sitemap"
         structuredData={sitemapSchema}

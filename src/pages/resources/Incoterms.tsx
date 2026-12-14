@@ -137,7 +137,7 @@ export default function Incoterms() {
     <>
       <Seo
         title="Incoterms Guide | Carrgo Freight Solutions"
-        description="Complete guide to EXW, FCA, CPT, CIP, DAP, DPU, DDP, FAS, FOB, CFR, CIF. Understand who pays for what and where risk transfers."
+        description="Incoterms guide: EXW, FOB, CIF, DDP and all 2020 Incoterms explained, including who pays for transport, insurance and customs."
       />
 
       {/* Hero */}

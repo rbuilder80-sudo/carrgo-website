@@ -167,8 +167,8 @@ export default function Logistics() {
   return (
     <>
       <Seo
-        title="UK Logistics Provider | Freight & Supply Chain Services | Carrgo"
-        description="UK logistics provider offering end-to-end supply chain services. Freight forwarding, warehousing, distribution & customs. Tailored logistics for importers & exporters."
+        title="UK Logistics Provider | Freight Services | Carrgo"
+        description="End-to-end logistics for UK businesses: freight consolidation, multi-modal transport, customs clearance and final delivery in one plan."
         keywords="logistics provider uk, logistics company, logistics services, supply chain services, freight logistics, uk logistics, 3pl uk, warehousing uk, distribution services, supply chain management"
         ogUrl="https://www.carrgo.co.uk/services/logistics"
         canonical="https://www.carrgo.co.uk/services/logistics"

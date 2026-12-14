@@ -71,8 +71,8 @@ export default function Automotive() {
   return (
     <>
       <Seo
-        title="Automotive Freight Forwarding UK | Parts & Components | Carrgo"
-        description="Automotive freight forwarding UK — OEM parts, aftermarket components, tyres, and batteries. Just-in-time delivery, urgent air freight, and European road haulage."
+        title="Automotive Freight UK | Car Parts Shipping | Carrgo"
+        description="Automotive freight for car parts, tyres, accessories and vehicle components, with customs clearance and delivery across the UK."
         keywords="automotive freight forwarding, car parts shipping uk, oem logistics, aftermarket parts freight, just in time automotive, tyre shipping, battery transport"
         ogUrl="https://www.carrgo.co.uk/industries/automotive"
         canonical="https://www.carrgo.co.uk/industries/automotive"

@@ -78,8 +78,8 @@ export default function AmazonFba() {
   return (
     <>
       <Seo
-        title="Amazon FBA Freight UK | FBA Prep & Shipping to Amazon | Carrgo"
-        description="FBA freight forwarding for UK Amazon sellers — FBA prep, labelling, inspection & delivery to BHX4, EMA1, LBA1. Ship from China to Amazon FBA UK with customs clearance."
+        title="Amazon FBA Freight UK | Prep & Shipping | Carrgo"
+        description="Amazon FBA freight for UK sellers: FBA prep, labelling, palletisation and delivery to UK fulfilment centres including BHX4, EMA1 and LBA1."
         keywords="amazon fba freight, fba shipping uk, amazon freight forwarder, fba prep uk, ship to amazon uk, fba customs clearance"
         ogUrl="https://www.carrgo.co.uk/services/amazon-fba-freight/"
         canonical="https://www.carrgo.co.uk/services/amazon-fba-freight/"

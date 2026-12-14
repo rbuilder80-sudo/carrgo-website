@@ -138,7 +138,7 @@ export default function FreightFaqs() {
     <>
       <Seo
         title="Freight FAQs | Carrgo Freight Solutions"
-        description="Answers to common freight forwarding questions about sea freight, air freight, customs clearance, insurance and more."
+        description="Freight forwarding FAQs: shipping costs, transit times, customs, documentation, Incoterms and insurance for UK importers and exporters."
       />
 
       {/* Hero */}

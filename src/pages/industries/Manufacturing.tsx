@@ -71,8 +71,8 @@ export default function Manufacturing() {
   return (
     <>
       <Seo
-        title="Manufacturing Freight Forwarding UK | Raw Materials & Components | Carrgo"
-        description="Manufacturing freight forwarding UK — raw materials, components, machinery, and spare parts. Just-in-time delivery, sea, air, road & rail. Keep your production line moving."
+        title="Manufacturing Freight UK | Machinery Shipping | Carrgo"
+        description="Manufacturing freight for raw materials, machinery and components by sea, air and road, with customs clearance and UK delivery."
         keywords="manufacturing freight forwarding, raw materials shipping uk, component logistics, just in time delivery, factory supply chain, machinery transport uk"
         ogUrl="https://www.carrgo.co.uk/industries/manufacturing"
         canonical="https://www.carrgo.co.uk/industries/manufacturing"

@@ -75,8 +75,8 @@ export default function DoorToDoor() {
   return (
     <>
       <Seo
-        title="Door-to-Door Freight & Cargo UK | Factory to Warehouse | Carrgo"
-        description="Door-to-door cargo and freight for UK importers. Supplier collection, sea, air, road or rail freight, customs clearance and final delivery. Request a shipment-specific quote."
+        title="Door-to-Door Freight UK | Factory to Warehouse | Carrgo"
+        description="Door-to-door cargo for UK importers: supplier collection, sea, air, road or rail freight, customs clearance and final delivery."
         keywords="door to door freight, door to door cargo, door to door shipping uk, factory to warehouse, end to end logistics, door to door delivery, cargo shippers uk"
         ogUrl="https://www.carrgo.co.uk/services/door-to-door"
         canonical="https://www.carrgo.co.uk/services/door-to-door"

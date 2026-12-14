@@ -390,7 +390,23 @@ export default function ServicesHub() {
           </div>
         </section>
 
-        {/* ====== CTA SECTION ====== */}
+        {/* ====== MORE SERVICES ====== */}
+      <section className="py-16 bg-white">
+        <div className="container-carrgo">
+          <h2 className="text-3xl font-bold text-gray-900 mb-4">More cargo services</h2>
+          <p className="text-gray-600 mb-6">Container, project and delivered-duty options, plus Manchester customs support.</p>
+          <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <li><Link to="/services/container-shipping" className="font-semibold text-[#1557CC] hover:underline">Container shipping (FCL &amp; LCL) →</Link></li>
+            <li><Link to="/services/logistics" className="font-semibold text-[#1557CC] hover:underline">End-to-end logistics →</Link></li>
+            <li><a href="/services/break-bulk-project-cargo/" className="font-semibold text-[#1557CC] hover:underline">Break-bulk &amp; project cargo →</a></li>
+            <li><a href="/services/ddp-shipping-uk/" className="font-semibold text-[#1557CC] hover:underline">DDP shipping to the UK →</a></li>
+            <li><a href="/customs-clearance-manchester/" className="font-semibold text-[#1557CC] hover:underline">Customs clearance Manchester →</a></li>
+            <li><Link to="/freight-forwarder-manchester" className="font-semibold text-[#1557CC] hover:underline">Freight forwarder Manchester →</Link></li>
+          </ul>
+        </div>
+      </section>
+
+      {/* ====== CTA SECTION ====== */}
         <section className="py-16 lg:py-24 bg-gradient-to-br from-[#0f4db5] to-[#1A6DFF] text-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-3xl lg:text-4xl font-extrabold mb-4">

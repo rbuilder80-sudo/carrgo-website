@@ -78,7 +78,7 @@ export default function CustomsClearance() {
   ];
 
   return <>
-    <Seo title="Customs Clearance UK | Import & Export Support | Carrgo" description="UK customs-clearance support for imports and exports: document review, CDS declaration coordination, commodity-code checks, duty and VAT planning, and port release." keywords="customs clearance uk, customs declaration support, import customs clearance, export customs declaration, cds declaration, commodity code checks" ogUrl="https://www.carrgo.co.uk/services/customs-clearance/" canonical="https://www.carrgo.co.uk/services/customs-clearance/" structuredData={[serviceSchema, faqSchema]} />
+    <Seo title="Customs Clearance UK | Import & Export Support | Carrgo" description="UK customs-clearance support for imports and exports: document review, CDS declarations, commodity codes, duty and VAT, and port release." keywords="customs clearance uk, customs declaration support, import customs clearance, export customs declaration, cds declaration, commodity code checks" ogUrl="https://www.carrgo.co.uk/services/customs-clearance/" canonical="https://www.carrgo.co.uk/services/customs-clearance/" structuredData={[serviceSchema, faqSchema]} />
     <main id="main-content">
       <section aria-labelledby="customs-heading" className="bg-gradient-to-br from-[#EFF6FF] to-white py-16 lg:py-24">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">

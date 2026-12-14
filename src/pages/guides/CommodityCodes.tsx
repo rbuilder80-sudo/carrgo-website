@@ -20,8 +20,8 @@ export default function CommodityCodes() {
   return (
     <>
       <Seo
-        title="How to Find a Commodity Code for UK Imports | HS Code Guide | Carrgo"
-        description="Find the right commodity code or HS code for UK imports. Learn how codes affect duty, VAT, licences and customs delays, with Carrgo support for freight quotes."
+        title="Commodity Code Finder for UK Imports | HS Guide | Carrgo"
+        description="Find the right commodity code or HS code for UK imports, and how codes affect duty, VAT, licences and customs delays."
         keywords="commodity code, HS code UK, trade tariff, import classification, customs commodity code, UK import duty code"
         ogUrl="https://www.carrgo.co.uk/guides/commodity-codes"
         canonical="https://www.carrgo.co.uk/guides/commodity-codes"

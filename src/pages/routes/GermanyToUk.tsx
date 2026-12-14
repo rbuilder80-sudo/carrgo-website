@@ -44,7 +44,7 @@ export default function GermanyToUk() {
     <>
       <Seo
         title="Germany to UK Freight | Road, Sea & Air Shipping | Carrgo"
-        description="Germany to UK freight forwarding with daily road departures. FTL & LTL road freight 2-4 days, sea 5-8 days, air 1-2 days. Full post-Brexit customs clearance."
+        description="Shipping from Germany to the UK by road freight in 2-4 days or sea freight in 5-8 days, with customs clearance and UK delivery."
         keywords="germany to uk freight, german road freight uk, shipping from germany to uk, european haulage germany, freight forwarder germany uk"
         ogUrl="https://www.carrgo.co.uk/routes/germany-to-uk"
         canonical="https://www.carrgo.co.uk/routes/germany-to-uk"

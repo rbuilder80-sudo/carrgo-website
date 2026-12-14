@@ -42,7 +42,7 @@ export default function ContainerGuide() {
     <>
       <Seo
         title="Container Size Guide | Carrgo Freight Solutions"
-        description="20ft, 40ft, 40ft HC and 45ft HC container dimensions, capacity and weight limits. Compare sizes and choose the right container."
+        description="Container size guide: 20ft, 40ft and 40ft HC dimensions, capacities and weight limits, and how to choose between FCL and LCL."
       />
 
       {/* Hero */}

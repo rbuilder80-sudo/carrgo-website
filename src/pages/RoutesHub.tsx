@@ -199,7 +199,7 @@ export default function RoutesHub() {
     <>
       <Seo
         title="International Shipping UK | Global Freight Routes | Carrgo"
-        description="International shipping from the UK to 150+ countries. Sea, air, road & rail routes. China, USA, India, Germany, UAE, Turkey & more. Get route quotes."
+        description="Freight routes to the UK from China, Europe, the USA, India, Turkey, UAE, Spain and Ireland. Compare sea, air, road and rail options."
         keywords="international shipping uk, shipping from uk, global freight routes, uk shipping routes, freight routes, shipping routes from uk, uk to china shipping, uk to usa freight, uk to india cargo, uk to europe haulage"
         ogUrl="https://www.carrgo.co.uk/routes"
         canonical="https://www.carrgo.co.uk/routes"
@@ -377,7 +377,24 @@ export default function RoutesHub() {
           </div>
         </section>
 
-        {/* ====== CTA ====== */}
+        {/* ====== MORE ROUTES ====== */}
+      <section className="py-16 bg-white">
+        <div className="container-carrgo">
+          <h2 className="text-3xl font-bold text-gray-900 mb-4">More routes to the UK</h2>
+          <p className="text-gray-600 mb-6">European road freight and Asia sourcing routes, with customs clearance and UK delivery.</p>
+          <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <li><a href="/routes/france-to-uk/" className="font-semibold text-[#1557CC] hover:underline">France to UK →</a></li>
+            <li><a href="/routes/belgium-to-uk/" className="font-semibold text-[#1557CC] hover:underline">Belgium to UK →</a></li>
+            <li><a href="/routes/italy-to-uk/" className="font-semibold text-[#1557CC] hover:underline">Italy to UK →</a></li>
+            <li><a href="/routes/poland-to-uk/" className="font-semibold text-[#1557CC] hover:underline">Poland to UK →</a></li>
+            <li><a href="/routes/vietnam-to-uk/" className="font-semibold text-[#1557CC] hover:underline">Vietnam to UK →</a></li>
+            <li><a href="/routes/pakistan-to-uk/" className="font-semibold text-[#1557CC] hover:underline">Pakistan to UK →</a></li>
+            <li><a href="/resources/china-uk-rates-july-2026/" className="font-semibold text-[#1557CC] hover:underline">China-UK shipping rates July 2026 →</a></li>
+          </ul>
+        </div>
+      </section>
+
+      {/* ====== CTA ====== */}
         <section className="py-16 lg:py-24 bg-gradient-to-br from-[#0f4db5] to-[#1A6DFF] text-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-3xl lg:text-4xl font-extrabold mb-4">

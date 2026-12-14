@@ -86,7 +86,7 @@ export default function Industries() {
     <>
       <Seo
         title="Industries We Serve | Carrgo Freight Solutions"
-        description="Freight solutions for furniture, e-commerce, automotive, construction, electronics, fashion, food & beverage and pharmaceuticals."
+        description="Freight solutions by industry: furniture, ecommerce, automotive, construction, electronics, medical, retail and manufacturing."
       />
 
       {/* Hero */}

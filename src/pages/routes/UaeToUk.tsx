@@ -44,7 +44,7 @@ export default function UaeToUk() {
     <>
       <Seo
         title="UAE to UK Shipping | Sea & Air Freight from Dubai | Carrgo"
-        description="Ship goods from UAE (Dubai, Abu Dhabi) to UK — sea freight 18-24 days via Jebel Ali, air freight 2-3 days. Full customs clearance to Felixstowe & Southampton."
+        description="Shipping from the UAE to the UK: Dubai and Abu Dhabi sea freight in 18-24 days or air freight in 2-4 days, with customs clearance."
         keywords="uae to uk shipping, dubai to uk freight, jebel ali to felixstowe, shipping from uae to uk, abu dhabi to southampton, middle east freight uk"
         ogUrl="https://www.carrgo.co.uk/routes/uae-to-uk"
         canonical="https://www.carrgo.co.uk/routes/uae-to-uk"

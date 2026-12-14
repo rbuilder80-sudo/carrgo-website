@@ -70,8 +70,8 @@ export default function Construction() {
   return (
     <>
       <Seo
-        title="Construction Materials Freight Forwarding UK | Building Supplies | Carrgo"
-        description="Freight forwarding for construction materials — steel, tiles, ceramics, fixtures, tools. FCL, road and rail shipping to UK sites. Get a quote."
+        title="Construction Freight UK | Building Materials | Carrgo"
+        description="Construction freight for building materials, machinery and tools, including flatbed and heavy-haul options for site delivery."
         keywords="construction freight forwarding, building materials shipping, steel import UK, tile freight Turkey, construction cargo"
         ogUrl="https://www.carrgo.co.uk/industries/construction"
         canonical="https://www.carrgo.co.uk/industries/construction"

@@ -71,8 +71,8 @@ export default function Electronics() {
   return (
     <>
       <Seo
-        title="Electronics Freight Forwarding UK | Tech & Components | Carrgo"
-        description="Freight forwarding for electronics — consumer tech, PCBs, LEDs, batteries (UN 38.3). Air, sea, and rail shipping with anti-static packaging. Get a quote."
+        title="Electronics Freight UK | Tech & Components | Carrgo"
+        description="Electronics freight for fragile tech products, with protective packaging options, customs clearance and insured delivery choices."
         keywords="electronics freight forwarding, PCB shipping, lithium battery shipping, UN 38.3, tech cargo UK"
         ogUrl="https://www.carrgo.co.uk/industries/electronics"
         canonical="https://www.carrgo.co.uk/industries/electronics"

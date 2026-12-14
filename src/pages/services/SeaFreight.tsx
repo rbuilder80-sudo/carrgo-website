@@ -72,8 +72,8 @@ export default function SeaFreight() {
   return (
     <>
       <Seo
-        title="Sea Freight Services UK | FCL & LCL Container Shipping | Carrgo"
-        description="Sea freight services UK — FCL & LCL container shipping worldwide. Competitive container shipping quotes. 25-35 days China to UK. All-inclusive rates."
+        title="Sea Freight UK | Container Shipping | Carrgo"
+        description="Sea freight UK for FCL, LCL and bulk cargo from China, Europe and the USA, with customs clearance and delivery. Request a shipment-specific quote."
         keywords="sea freight uk, fcl lcl shipping, container shipping uk, sea freight from china to uk, irish sea freight, belfast port shipping, dublin port freight, shipping to northern ireland, shipping to ireland"
         ogUrl="https://www.carrgo.co.uk/services/sea-freight"
         canonical="https://www.carrgo.co.uk/services/sea-freight"

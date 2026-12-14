@@ -68,8 +68,8 @@ export default function NetherlandsToUk() {
   return (
     <>
       <Seo
-        title="Shipping from Netherlands to UK | Rotterdam Freight Forwarder | Carrgo"
-        description="Shipping from Netherlands to UK with daily road freight, Rotterdam sea freight, Amsterdam air cargo, customs clearance and UK delivery. Get a shipment-specific quote."
+        title="Netherlands to UK Shipping | Rotterdam Freight | Carrgo"
+        description="Shipping from the Netherlands to the UK: road freight, Rotterdam sea freight and Amsterdam air cargo, with customs clearance."
         keywords="shipping from netherlands to uk, netherlands to uk freight, rotterdam to uk freight, rotterdam to uk shipping, shipping from holland to uk, dutch road freight uk, freight forwarder netherlands uk"
         ogUrl="https://www.carrgo.co.uk/routes/netherlands-to-uk"
         canonical="https://www.carrgo.co.uk/routes/netherlands-to-uk"

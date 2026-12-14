@@ -1,7 +1,7 @@
 import { Ship, Mail, ArrowUp, Linkedin } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
-const services = [
+const services: { label: string; to: string; staticPage?: boolean }[] = [
   { label: 'Sea Freight', to: '/services/sea-freight' },
   { label: 'Air Freight', to: '/services/air-freight' },
   { label: 'Road Freight', to: '/services/road-freight' },
@@ -10,9 +10,13 @@ const services = [
   { label: 'Door-to-Door', to: '/services/door-to-door' },
   { label: 'Amazon FBA', to: '/services/amazon-fba-freight' },
   { label: 'Warehousing', to: '/services/warehousing' },
+  { label: 'Container Shipping', to: '/services/container-shipping' },
+  { label: 'Logistics', to: '/services/logistics' },
+  { label: 'Break-Bulk & Project Cargo', to: '/services/break-bulk-project-cargo/', staticPage: true },
+  { label: 'DDP Shipping UK', to: '/services/ddp-shipping-uk/', staticPage: true },
 ];
 
-const routes = [
+const routes: { label: string; to: string; staticPage?: boolean }[] = [
   { label: 'China to UK', to: '/routes/china-to-uk' },
   { label: 'Germany to UK', to: '/routes/germany-to-uk' },
   { label: 'Netherlands to UK', to: '/routes/netherlands-to-uk' },
@@ -23,6 +27,12 @@ const routes = [
   { label: 'Turkey to UK', to: '/routes/turkey-to-uk' },
   { label: 'UAE to UK', to: '/routes/uae-to-uk' },
   { label: 'Spain to UK', to: '/routes/spain-to-uk' },
+  { label: 'France to UK', to: '/routes/france-to-uk/', staticPage: true },
+  { label: 'Belgium to UK', to: '/routes/belgium-to-uk/', staticPage: true },
+  { label: 'Italy to UK', to: '/routes/italy-to-uk/', staticPage: true },
+  { label: 'Poland to UK', to: '/routes/poland-to-uk/', staticPage: true },
+  { label: 'Vietnam to UK', to: '/routes/vietnam-to-uk/', staticPage: true },
+  { label: 'Pakistan to UK', to: '/routes/pakistan-to-uk/', staticPage: true },
 ];
 
 const industries = [
@@ -36,10 +46,13 @@ const industries = [
   { label: 'Furniture', to: '/industries/furniture' },
 ];
 
-const company = [
+const company: { label: string; to: string; staticPage?: boolean }[] = [
   { label: 'About Us', to: '/about' },
   { label: 'Contact', to: '/contact' },
   { label: 'Get a Quote', to: '/get-a-quote' },
+  { label: 'Freight Forwarder Manchester', to: '/freight-forwarder-manchester' },
+  { label: 'Customs Clearance Manchester', to: '/customs-clearance-manchester/', staticPage: true },
+  { label: 'Sitemap', to: '/sitemap' },
 ];
 
 const legal = [
@@ -47,7 +60,7 @@ const legal = [
   { label: 'Terms of Service', to: '/terms' },
 ];
 
-const resources = [
+const resources: { label: string; to: string; staticPage?: boolean }[] = [
   { label: 'Port Intelligence', to: '/resources/port-congestion-tracker' },
   { label: 'Shipping Guides', to: '/resources/shipping-guides' },
   { label: 'Container Size Guide', to: '/resources/container-size-guide' },
@@ -56,6 +69,10 @@ const resources = [
   { label: 'Industries', to: '/resources/industries' },
   { label: 'Our Process', to: '/resources/our-process' },
   { label: 'Post-Brexit Guide', to: '/resources/post-brexit-customs-guide' },
+  { label: 'UK Import Guides', to: '/guides/', staticPage: true },
+  { label: 'Freight Blog', to: '/blog/', staticPage: true },
+  { label: 'UK Port Congestion Report', to: '/resources/uk-port-congestion-report/', staticPage: true },
+  { label: 'China-UK Rates July 2026', to: '/resources/china-uk-rates-july-2026/', staticPage: true },
 ];
 
 const portIntelligence = [
@@ -74,18 +91,23 @@ const portIntelligence = [
 ];
 
 /* ── Footer link with hover arrow reveal ── */
-function FooterLink({ to, children }: { to: string; children: React.ReactNode }) {
+function FooterLink({ to, children, staticPage }: { to: string; children: React.ReactNode; staticPage?: boolean }) {
+  const className = "group inline-flex items-center gap-1 text-sm text-gray-400 hover:text-white transition-colors";
+  const content = (
+    <>
+      <span className="w-0 group-hover:w-2 transition-all duration-200 overflow-hidden">
+        <span className="inline-block text-brand-400">›</span>
+      </span>
+      {children}
+    </>
+  );
   return (
     <li>
-      <Link
-        to={to}
-        className="group inline-flex items-center gap-1 text-sm text-gray-400 hover:text-white transition-colors"
-      >
-        <span className="w-0 group-hover:w-2 transition-all duration-200 overflow-hidden">
-          <span className="inline-block text-brand-400">›</span>
-        </span>
-        {children}
-      </Link>
+      {staticPage ? (
+        <a href={to} className={className}>{content}</a>
+      ) : (
+        <Link to={to} className={className}>{content}</Link>
+      )}
     </li>
   );
 }
@@ -149,7 +171,7 @@ export default function Footer() {
                   <ColumnHeader>Services</ColumnHeader>
                   <ul className="space-y-2.5">
                     {services.map((s) => (
-                      <FooterLink key={s.to} to={s.to}>{s.label}</FooterLink>
+                      <FooterLink key={s.to} to={s.to} staticPage={s.staticPage}>{s.label}</FooterLink>
                     ))}
                   </ul>
                 </nav>
@@ -158,7 +180,7 @@ export default function Footer() {
                   <ColumnHeader>Trade Routes</ColumnHeader>
                   <ul className="space-y-2.5">
                     {routes.map((r) => (
-                      <FooterLink key={r.to} to={r.to}>{r.label}</FooterLink>
+                      <FooterLink key={r.to} to={r.to} staticPage={r.staticPage}>{r.label}</FooterLink>
                     ))}
                   </ul>
                 </nav>
@@ -176,7 +198,7 @@ export default function Footer() {
                   <ColumnHeader>Resources</ColumnHeader>
                   <ul className="space-y-2.5">
                     {resources.map((r) => (
-                      <FooterLink key={r.to} to={r.to}>{r.label}</FooterLink>
+                      <FooterLink key={r.to} to={r.to} staticPage={r.staticPage}>{r.label}</FooterLink>
                     ))}
                   </ul>
                 </nav>
@@ -194,7 +216,7 @@ export default function Footer() {
                   <ColumnHeader>Company</ColumnHeader>
                   <ul className="space-y-2.5">
                     {company.map((c) => (
-                      <FooterLink key={c.to} to={c.to}>{c.label}</FooterLink>
+                      <FooterLink key={c.to} to={c.to} staticPage={c.staticPage}>{c.label}</FooterLink>
                     ))}
                   </ul>
                 </nav>

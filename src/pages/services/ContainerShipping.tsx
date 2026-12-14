@@ -179,8 +179,8 @@ export default function ContainerShipping() {
   return (
     <>
       <Seo
-        title="Container Shipping UK | FCL, LCL & Sea Freight Containers | Carrgo"
-        description="UK container shipping — 20ft, 40ft, FCL & LCL. Get container shipment-specific shipping quotes. Full load and part load sea freight to 150+ countries."
+        title="Container Shipping UK | FCL & LCL Freight | Carrgo"
+        description="Container shipping UK: 20ft, 40ft and 40ft HC containers with FCL and LCL options, customs clearance and delivery. Request a quote."
         keywords="container shipping uk, fcl shipping, lcl shipping, container shipping quote, sea freight containers, 20ft container, 40ft container, container freight uk, full container load, less than container load"
         ogUrl="https://www.carrgo.co.uk/services/container-shipping"
         canonical="https://www.carrgo.co.uk/services/container-shipping"

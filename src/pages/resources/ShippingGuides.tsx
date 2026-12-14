@@ -67,7 +67,7 @@ export default function ShippingGuides() {
     <>
       <Seo
         title="Shipping Guides | Carrgo Freight Solutions"
-        description="Comprehensive guides to sea, air, road and rail freight shipping. Learn about customs, packaging, Incoterms and cargo insurance."
+        description="Shipping guides for UK importers and exporters: paperwork, Incoterms, customs declarations, EORI, commodity codes and compliance."
       />
 
       {/* Hero */}
@@ -115,6 +115,25 @@ export default function ShippingGuides() {
               </article>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Import guides and readiness checks */}
+      <section aria-label="Import guides and readiness checks" className="py-16 lg:py-20 bg-white">
+        <div className="container-carrgo">
+          <h2 className="text-3xl font-bold text-gray-900 mb-4">Import guides and readiness checks</h2>
+          <p className="text-gray-600 mb-6">Plain-English import guidance and platform checks for the customs data a freight quote needs.</p>
+          <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <li><a href="/guides/" className="font-semibold text-brand-700 hover:underline">UK import guides hub →</a></li>
+            <li><a href="/blog/uk-customs-clearance-process-2026.html" className="font-semibold text-brand-700 hover:underline">UK customs clearance process 2026 →</a></li>
+            <li><a href="/blog/sea-freight-costs-2026.html" className="font-semibold text-brand-700 hover:underline">Sea freight costs 2026 →</a></li>
+            <li><Link to="/business-central-import-duty-landed-cost-readiness" className="font-semibold text-brand-700 hover:underline">Business Central landed-cost readiness →</Link></li>
+            <li><Link to="/sap-business-one-import-duty-landed-cost-readiness" className="font-semibold text-brand-700 hover:underline">SAP Business One landed-cost readiness →</Link></li>
+            <li><Link to="/salesforce-freight-quote-readiness" className="font-semibold text-brand-700 hover:underline">Salesforce freight quote readiness →</Link></li>
+            <li><Link to="/shipstation-uk-customs-delay-check" className="font-semibold text-brand-700 hover:underline">ShipStation UK customs-delay check →</Link></li>
+            <li><Link to="/squarespace-import-duties-ddp-tariff-uk-sellers" className="font-semibold text-brand-700 hover:underline">Squarespace import duties and DDP →</Link></li>
+            <li><a href="/customs-clearance-manchester/" className="font-semibold text-brand-700 hover:underline">Customs clearance Manchester →</a></li>
+          </ul>
         </div>
       </section>
 

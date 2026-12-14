@@ -98,7 +98,7 @@ export default function FreightForwarderManchester() {
     <>
       <Seo
         title="Freight Forwarder Manchester | Cargo Services | Carrgo"
-        description="Freight forwarder for Manchester and North West businesses. Sea, air and road cargo with customs clearance, tracking and door-to-door delivery. Request a shipment-specific quote."
+        description="Freight forwarder for Manchester and North West businesses: sea, air and road cargo, customs clearance, tracking and door-to-door delivery."
         keywords="freight forwarder manchester, freight forwarder near me, manchester freight forwarder, cargo services manchester, shipping company manchester, customs clearance manchester, manchester air freight, north west freight forwarder"
         ogUrl="https://www.carrgo.co.uk/freight-forwarder-manchester"
         canonical="https://www.carrgo.co.uk/freight-forwarder-manchester"

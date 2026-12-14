@@ -71,8 +71,8 @@ export default function Ecommerce() {
   return (
     <>
       <Seo
-        title="Ecommerce Freight Forwarding UK | Amazon FBA & Online Retail | Carrgo"
-        description="Ecommerce freight forwarding UK — Amazon FBA prep, multi-channel fulfilment, and online retail shipping. FBA delivery to BHX4, EMA1, LBA1. Sea, air & rail from China."
+        title="Ecommerce Freight UK | Amazon FBA Shipping | Carrgo"
+        description="Ecommerce freight for UK sellers: Amazon FBA prep, labelling and delivery to UK fulfilment centres, plus direct-to-consumer stock imports."
         keywords="ecommerce freight forwarding, amazon fba freight, fba prep uk, ship to amazon uk, china to amazon fba, ecommerce shipping uk, online retail logistics"
         ogUrl="https://www.carrgo.co.uk/industries/ecommerce"
         canonical="https://www.carrgo.co.uk/industries/ecommerce"

@@ -71,8 +71,8 @@ export default function Retail() {
   return (
     <>
       <Seo
-        title="Retail Freight Forwarding UK | Seasonal Stock & Wholesale Imports | Carrgo"
-        description="Retail freight forwarding UK — seasonal stock, wholesale imports, and store replenishment. Sea, air & road freight for fashion, homeware, and toys. Split shipments available."
+        title="Retail Freight UK | Wholesale Shipping | Carrgo"
+        description="Retail freight for stock replenishment and wholesale distribution: pallet shipping, container loads and seasonal surge planning."
         keywords="retail freight forwarding, seasonal stock shipping, wholesale imports uk, fashion logistics, store replenishment, christmas stock freight"
         ogUrl="https://www.carrgo.co.uk/industries/retail"
         canonical="https://www.carrgo.co.uk/industries/retail"
