@@ -314,14 +314,14 @@ ROUTES = {
         ]
     },
     "/routes": {
-        "title": "International Freight Routes to the UK | Carrgo",
-        "description": "Freight routes to the UK from China, Europe, the USA, India, Turkey, UAE, Spain and Ireland. Compare sea, air, road and rail options.",
+        "title": "International Freight Routes to and from the UK | Carrgo",
+        "description": "Freight routes to and from the UK, including China, Europe, the USA, India, Turkey, UAE, Spain, Ireland, France and Belgium. Compare sea, air, road and rail options.",
         "keywords": "freight routes uk, shipping routes to uk, international freight routes, uk import routes, cargo routes uk",
         "canonical": "https://www.carrgo.co.uk/routes",
-        "h1": "Freight Routes to the UK",
+        "h1": "Freight Routes to and from the UK",
         "staticBody": """
-<h2>All freight routes to the UK</h2>
-<p><a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK</a> | <a href="https://www.carrgo.co.uk/routes/france-to-uk/">France to UK</a> | <a href="https://www.carrgo.co.uk/routes/belgium-to-uk/">Belgium to UK</a> | <a href="https://www.carrgo.co.uk/routes/germany-to-uk/">Germany to UK</a> | <a href="https://www.carrgo.co.uk/routes/netherlands-to-uk/">Netherlands to UK</a> | <a href="https://www.carrgo.co.uk/routes/italy-to-uk/">Italy to UK</a> | <a href="https://www.carrgo.co.uk/routes/poland-to-uk/">Poland to UK</a> | <a href="https://www.carrgo.co.uk/routes/spain-to-uk/">Spain to UK</a> | <a href="https://www.carrgo.co.uk/routes/turkey-to-uk/">Turkey to UK</a> | <a href="https://www.carrgo.co.uk/routes/india-to-uk/">India to UK</a> | <a href="https://www.carrgo.co.uk/routes/pakistan-to-uk/">Pakistan to UK</a> | <a href="https://www.carrgo.co.uk/routes/vietnam-to-uk/">Vietnam to UK</a> | <a href="https://www.carrgo.co.uk/routes/uae-to-uk/">UAE to UK</a> | <a href="https://www.carrgo.co.uk/routes/usa-to-uk/">USA to UK</a> | <a href="https://www.carrgo.co.uk/routes/belfast-northern-ireland/">Belfast and Northern Ireland</a> | <a href="https://www.carrgo.co.uk/routes/dublin-ireland/">Dublin and Ireland</a></p>
+<h2>All freight routes to and from the UK</h2>
+<p><a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK</a> | <a href="https://www.carrgo.co.uk/routes/france-to-uk/">France to UK</a> | <a href="https://www.carrgo.co.uk/routes/belgium-to-uk/">Belgium to UK</a> | <a href="https://www.carrgo.co.uk/routes/germany-to-uk/">Germany to UK</a> | <a href="https://www.carrgo.co.uk/routes/netherlands-to-uk/">Netherlands to UK</a> | <a href="https://www.carrgo.co.uk/routes/italy-to-uk/">Italy to UK</a> | <a href="https://www.carrgo.co.uk/routes/poland-to-uk/">Poland to UK</a> | <a href="https://www.carrgo.co.uk/routes/spain-to-uk/">Spain to UK</a> | <a href="https://www.carrgo.co.uk/routes/turkey-to-uk/">Turkey to UK</a> | <a href="https://www.carrgo.co.uk/routes/india-to-uk/">India to UK</a> | <a href="https://www.carrgo.co.uk/routes/pakistan-to-uk/">Pakistan to UK</a> | <a href="https://www.carrgo.co.uk/routes/vietnam-to-uk/">Vietnam to UK</a> | <a href="https://www.carrgo.co.uk/routes/uae-to-uk/">UAE to UK</a> | <a href="https://www.carrgo.co.uk/routes/usa-to-uk/">USA to UK</a> | <a href="https://www.carrgo.co.uk/routes/belfast-northern-ireland/">Belfast and Northern Ireland</a> | <a href="https://www.carrgo.co.uk/routes/dublin-ireland/">Dublin and Ireland</a> | <a href="https://www.carrgo.co.uk/routes/switzerland-to-uk/">Switzerland to UK</a> | <a href="https://www.carrgo.co.uk/routes/uk-to-france/">UK to France</a> | <a href="https://www.carrgo.co.uk/routes/uk-to-belgium/">UK to Belgium</a></p>
 <p>For dated China-UK rate context, see the <a href="https://www.carrgo.co.uk/resources/china-uk-rates-july-2026/">China-UK shipping rates July 2026 analysis</a>.</p>
 """,
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
