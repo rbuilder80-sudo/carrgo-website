@@ -380,7 +380,7 @@ export default function RoutesHub() {
         {/* ====== MORE ROUTES ====== */}
       <section className="py-16 bg-white">
         <div className="container-carrgo">
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">More routes to the UK</h2>
+          <h2 className="text-3xl font-bold text-gray-900 mb-4">More freight routes to and from the UK</h2>
           <p className="text-gray-600 mb-6">European road freight and Asia sourcing routes, with customs clearance and UK delivery.</p>
           <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             <li><a href="/routes/france-to-uk/" className="font-semibold text-[#1557CC] hover:underline">France to UK →</a></li>
@@ -389,6 +389,9 @@ export default function RoutesHub() {
             <li><a href="/routes/poland-to-uk/" className="font-semibold text-[#1557CC] hover:underline">Poland to UK →</a></li>
             <li><a href="/routes/vietnam-to-uk/" className="font-semibold text-[#1557CC] hover:underline">Vietnam to UK →</a></li>
             <li><a href="/routes/pakistan-to-uk/" className="font-semibold text-[#1557CC] hover:underline">Pakistan to UK →</a></li>
+            <li><a href="/routes/switzerland-to-uk/" className="font-semibold text-[#1557CC] hover:underline">Switzerland to UK →</a></li>
+            <li><a href="/routes/uk-to-france/" className="font-semibold text-[#1557CC] hover:underline">UK to France →</a></li>
+            <li><a href="/routes/uk-to-belgium/" className="font-semibold text-[#1557CC] hover:underline">UK to Belgium →</a></li>
             <li><a href="/resources/china-uk-rates-july-2026/" className="font-semibold text-[#1557CC] hover:underline">China-UK shipping rates July 2026 →</a></li>
           </ul>
         </div>
