@@ -701,7 +701,16 @@ ROUTES = {
         "keywords": "shipping from china to uk, china to uk freight, sea freight china to uk, import from china",
         "canonical": "https://www.carrgo.co.uk/routes/china-to-uk",
         "h1": "Shipping from China to UK — Sea, Air &amp; Rail Freight",
-        "ogImage": "https://www.carrgo.co.uk/og-image.png"
+        "ogImage": "https://www.carrgo.co.uk/og-image.png",
+        "staticBody": """
+<h2>Sea, air and rail options from China</h2>
+<p>Sea freight suits volume cargo, as a full container (FCL) or shared container space (LCL) for smaller orders. Air freight suits urgent, high-value or time-sensitive stock. Rail freight via the China-Europe corridor is a middle option where the route and cargo suit it. The right choice depends on cargo size, weight, value, deadline and current carrier charges, so Carrgo compares the options on a shipment-specific quote rather than publishing fixed price bands.</p>
+<h2>What a China to UK quote needs</h2>
+<p>Send the supplier collection point or origin port, the UK delivery postcode, a cargo description with the commodity code if known, weight and dimensions or pallet count, the Incoterm agreed with your supplier (for example EXW, FOB, DAP or DDP) and the cargo-ready date. With those details the quote can itemise collection, international freight, UK customs clearance, duty and import VAT handling, and final delivery, and state what is excluded.</p>
+<h2>Customs and delivery in the UK</h2>
+<p>Importing into Great Britain needs a GB EORI number, and Northern Ireland uses an XI EORI. Carrgo can coordinate UK import declarations and final delivery to a warehouse, shop, site or fulfilment centre, including Amazon FBA delivery where required. See <a href="https://www.carrgo.co.uk/services/customs-clearance/">UK customs clearance</a>, <a href="https://www.carrgo.co.uk/services/ddp-shipping-uk/">DDP shipping to the UK</a> and <a href="https://www.carrgo.co.uk/routes/vietnam-to-uk/">Vietnam to UK shipping</a> if you are comparing sourcing countries.</p>
+<p><a href="https://www.carrgo.co.uk/get-a-quote/">Request a China to UK freight quote</a> with your route, goods, weight or volume and timing.</p>
+"""
     ,
         "structuredData": [
             {
@@ -1250,7 +1259,7 @@ ROUTES = {
 <li>Commercial invoice and packing list</li>
 <li>Customs value, duty, VAT and origin evidence</li>
 </ul>
-<p><a href="https://www.carrgo.co.uk/get-a-quote">Get customs clearance help</a></p>
+<p><a href="https://www.carrgo.co.uk/get-a-quote/">Get customs clearance help</a></p>
 """,
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     ,
@@ -1495,7 +1504,14 @@ ROUTES = {
         "keywords": "contact carrgo, freight quote uk, bolton freight contact, manchester shipping company",
         "canonical": "https://www.carrgo.co.uk/contact",
         "h1": "Contact Carrgo — Freight Forwarding Support",
-        "ogImage": "https://www.carrgo.co.uk/og-image.png"
+        "ogImage": "https://www.carrgo.co.uk/og-image.png",
+        "staticBody": """
+<h2>How to contact Carrgo</h2>
+<p>Email <a href="mailto:support@carrgo.co.uk">support@carrgo.co.uk</a> or use the <a href="https://www.carrgo.co.uk/get-a-quote/">online quote form</a>. Carrgo is a UK freight forwarder for commercial importers and exporters, coordinating sea, air, road and rail freight with customs clearance and final delivery.</p>
+<h2>What to include in your message</h2>
+<p>For a shipment-specific quote, include the origin and destination, a description of the goods, approximate weight and dimensions or pallet count, the Incoterm if agreed, and your cargo-ready date. For customs questions, include the commodity code if known and whether the goods are for Great Britain or Northern Ireland. That detail lets Carrgo itemise freight, customs scope and delivery charges instead of estimating from a headline rate.</p>
+<p>Compare <a href="https://www.carrgo.co.uk/services/">freight services</a>, <a href="https://www.carrgo.co.uk/routes/">shipping routes to and from the UK</a> and <a href="https://www.carrgo.co.uk/services/customs-clearance/">UK customs clearance</a> before you get in touch.</p>
+"""
     },
     "/get-a-quote": {
         "title": "Get a Freight Quote UK | Import & Export Shipping | Carrgo",
@@ -1503,7 +1519,20 @@ ROUTES = {
         "keywords": "freight quote uk, shipping quote, get a freight quote, import quote uk, export quote",
         "canonical": "https://www.carrgo.co.uk/get-a-quote",
         "h1": "Get a Freight Quote — UK Import &amp; Export Shipping",
-        "ogImage": "https://www.carrgo.co.uk/og-image.png"
+        "ogImage": "https://www.carrgo.co.uk/og-image.png",
+        "staticBody": """
+<h2>Request a shipment-specific freight quote</h2>
+<p>Carrgo quotes per shipment because freight rates and transit times change with carrier capacity. A complete quote itemises collection, international freight, UK customs clearance, duty and import VAT handling where in scope, and final delivery, and states the exclusions and quote validity before you commit.</p>
+<h2>Details that make the quote accurate</h2>
+<ul>
+<li>Origin: supplier collection point or port, and the country of origin</li>
+<li>Destination: UK delivery postcode, warehouse, shop, site or fulfilment centre</li>
+<li>Cargo: description, commodity code if known, weight, dimensions, pallet or carton count</li>
+<li>Terms: Incoterm agreed with the supplier (EXW, FOB, DAP or DDP) and who is importer of record</li>
+<li>Timing: cargo-ready date and any delivery deadline</li>
+</ul>
+<p>Not sure of the dimensions or equipment type yet? Say so in the form and Carrgo will quote on the information available, then confirm before booking. Compare <a href="https://www.carrgo.co.uk/services/sea-freight/">sea freight</a>, <a href="https://www.carrgo.co.uk/services/air-freight/">air freight</a>, <a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK shipping</a> and <a href="https://www.carrgo.co.uk/services/ddp-shipping-uk/">DDP versus DAP</a>, or email <a href="mailto:support@carrgo.co.uk">support@carrgo.co.uk</a>.</p>
+"""
     },
     "/squarespace-import-duties-ddp-tariff-uk-sellers": {
         "title": "Squarespace Import Duties & DDP for UK Sellers | Carrgo",
@@ -1974,10 +2003,77 @@ def update_sitemap_with_indexable_pages(gh_pages_dir):
     print(f"Updated sitemap with {len(existing_entries)} indexable URLs")
 
 
+
+OG_IMAGE_URL = "https://www.carrgo.co.uk/og-image.png"
+OG_IMAGE_TAGS = (
+    f'<meta property="og:image" content="{OG_IMAGE_URL}" />'
+    '<meta property="og:image:width" content="1200" />'
+    '<meta property="og:image:height" content="630" />'
+    '<meta property="og:image:type" content="image/png" />'
+    f'<meta name="twitter:card" content="summary_large_image" />'
+    f'<meta name="twitter:image" content="{OG_IMAGE_URL}" />'
+)
+
+
+def fix_preserved_static_pages(gh_pages_dir):
+    """Pin-suitable og:image + trailing-slash canonicals on preserved static pages.
+
+    Vite copies public/ port, route and service pages into dist/ unchanged and
+    ROUTES generation only overwrites its own routes, so pages such as
+    /routes/vietnam-to-uk/ and /services/ddp-shipping-uk/ keep whatever head
+    they were authored with: often no twitter:image, no og:image dimensions
+    (Pinterest and social crawlers then guess or skip the image) and, on older
+    pages, a canonical without the trailing slash GitHub Pages serves.
+    """
+    fixed = 0
+    for html_path in gh_pages_dir.rglob("*.html"):
+        if html_path.name == "404.html":
+            continue
+        page = html_path.read_text(encoding="utf-8")
+        if re.search(r'<meta http-equiv="refresh"|<h1>Redirecting</h1>', page, re.IGNORECASE):
+            continue
+        updated = page
+
+        # Canonical and og:url: trailing-slash form GitHub Pages serves.
+        def _slash(match):
+            return match.group(1) + normalize_page_url(match.group(2)) + match.group(3)
+        updated = re.sub(r'(<link rel="canonical" href=")([^"]+)(")', _slash, updated, flags=re.IGNORECASE)
+        updated = re.sub(r'(<meta property="og:url" content=")([^"]+)(")', _slash, updated, flags=re.IGNORECASE)
+
+        # og:image: point at the 1200x630 share image; add dimensions/twitter
+        # image when missing so the page is pin-suitable.
+        if 'property="og:image"' in updated:
+            updated = re.sub(r'<meta property="og:image" content="[^"]*"\s*/?>',
+                             f'<meta property="og:image" content="{OG_IMAGE_URL}" />', updated, count=1)
+            if 'property="og:image:width"' not in updated:
+                updated = updated.replace(
+                    f'<meta property="og:image" content="{OG_IMAGE_URL}" />',
+                    f'<meta property="og:image" content="{OG_IMAGE_URL}" />'
+                    '<meta property="og:image:width" content="1200" />'
+                    '<meta property="og:image:height" content="630" />'
+                    '<meta property="og:image:type" content="image/png" />', 1)
+        elif "</head>" in updated:
+            updated = updated.replace("</head>", OG_IMAGE_TAGS + "</head>", 1)
+        if 'name="twitter:image"' not in updated and 'property="og:image"' in updated:
+            updated = re.sub(r'(<meta property="og:image:type" content="image/png" />)',
+                             r'\1' + f'<meta name="twitter:image" content="{OG_IMAGE_URL}" />',
+                             updated, count=1)
+
+        # Internal absolute links: trailing slash, matching canonicals.
+        def _link(match):
+            return match.group(1) + normalize_page_url(match.group(2)) + match.group(3)
+        updated = re.sub(r'(href=")(https://www\.carrgo\.co\.uk/[^"#?]+)(")', _link, updated)
+
+        if updated != page:
+            html_path.write_text(updated, encoding="utf-8")
+            fixed += 1
+    print(f"Fixed og:image/canonical on {fixed} preserved static pages")
+
+
 def build_redirect_html(source_route, target_route, target_meta):
     """Create a GitHub Pages-compatible redirect page for legacy URLs."""
 
-    target_url = f"https://www.carrgo.co.uk{target_route}"
+    target_url = normalize_page_url(f"https://www.carrgo.co.uk{target_route}")
     title = f"Redirecting to {target_meta.get('h1', 'Carrgo Freight Solutions')}"
     description = target_meta.get("description", "Carrgo Freight Solutions")
 
@@ -2190,12 +2286,17 @@ def build_html(route, meta, base_html, is_404=False):
 <meta property="og:type" content="website" />
 <meta property="og:url" content="{canonical}" />
 <meta property="og:image" content="{og_image}" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:alt" content="{title}" />
 <meta property="og:locale" content="en_GB" />
 <meta property="og:site_name" content="Carrgo Freight Solutions" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="{title}" />
 <meta name="twitter:description" content="{description}" />
 <meta name="twitter:image" content="{og_image}" />
+<meta name="twitter:image:alt" content="{title}" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
@@ -2223,9 +2324,9 @@ def build_html(route, meta, base_html, is_404=False):
 <p>{description}</p>
 {static_body}
 <p><strong>Carrgo</strong> is the trading name of CARRGO FREIGHT LTD (company 17480219), registered at 66 Paul Street, London, England, EC2A 4NA.</p>
-<p><a href="https://www.carrgo.co.uk/get-a-quote">Request a shipment-specific quote</a> | <a href="https://www.carrgo.co.uk/contact">Contact us</a></p>
+<p><a href="https://www.carrgo.co.uk/get-a-quote/">Request a shipment-specific quote</a> | <a href="https://www.carrgo.co.uk/contact/">Contact us</a></p>
 <p><strong>Who we help:</strong> UK importers, exporters, procurement managers, logistics managers, manufacturers, ecommerce businesses, Amazon FBA sellers, wholesalers, retailers, and customs-clearance customers.</p>
-<p><strong>Services:</strong> <a href="https://www.carrgo.co.uk/services/sea-freight">Sea Freight</a> | <a href="https://www.carrgo.co.uk/services/air-freight">Air Freight</a> | <a href="https://www.carrgo.co.uk/services/road-freight">Road Freight</a> | <a href="https://www.carrgo.co.uk/services/customs-clearance">Customs Clearance</a> | <a href="https://www.carrgo.co.uk/resources/port-congestion-tracker">Port Tracker</a></p>
+<p><strong>Services:</strong> <a href="https://www.carrgo.co.uk/services/sea-freight/">Sea Freight</a> | <a href="https://www.carrgo.co.uk/services/air-freight/">Air Freight</a> | <a href="https://www.carrgo.co.uk/services/road-freight/">Road Freight</a> | <a href="https://www.carrgo.co.uk/services/customs-clearance/">Customs Clearance</a> | <a href="https://www.carrgo.co.uk/resources/port-congestion-tracker/">Port Tracker</a></p>
 </div>
 </noscript>
 '''
@@ -2317,7 +2418,7 @@ def main():
         print(f"Generated redirect: {output} -> {target_route}")
     
     # Generate 404.html with a JavaScript redirect map for unmatched legacy paths.
-    redirect_map_json = json.dumps(STATIC_REDIRECTS, indent=4)
+    redirect_map_json = json.dumps({k: (v if v.endswith("/") or "." in v.rsplit("/", 1)[-1] else v + "/") for k, v in STATIC_REDIRECTS.items()}, indent=4)
     not_found_html = f'''<!doctype html>
 <html lang="en">
 <head>
@@ -2336,7 +2437,7 @@ def main():
   <main style="font-family: Arial, sans-serif; max-width: 680px; margin: 80px auto; padding: 0 20px; line-height: 1.5;">
     <h1>Page not found</h1>
     <p>The page you requested has moved. Use the links below to continue.</p>
-    <p><a href="/get-a-quote">Get a quote</a> · <a href="/services">Services</a> · <a href="/contact">Contact Carrgo</a></p>
+    <p><a href="/get-a-quote/">Get a quote</a> · <a href="/services/">Services</a> · <a href="/contact/">Contact Carrgo</a></p>
   </main>
 </body>
 </html>
@@ -2350,6 +2451,8 @@ def main():
     (gh_pages_dir / "CNAME").write_text("www.carrgo.co.uk\n", encoding="utf-8")
     print(f"Updated: {gh_pages_dir / 'CNAME'} -> www.carrgo.co.uk")
     
+    fix_preserved_static_pages(gh_pages_dir)
+
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
     sync_app_asset_references(gh_pages_dir, base_html)
