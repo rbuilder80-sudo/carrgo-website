@@ -50,6 +50,25 @@ Allow: /
 User-agent: Amazonbot
 Allow: /
 
+# Anthropic search / user fetchers (added 13 Dec 2026 for AI-search visibility)
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+
 # Sitemap
 Sitemap: https://www.carrgo.co.uk/sitemap.xml
 Sitemap: https://www.carrgo.co.uk/news-sitemap.xml
