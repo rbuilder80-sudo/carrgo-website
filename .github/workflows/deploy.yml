@@ -1,5 +1,10 @@
 name: Build and Deploy to GitHub Pages
-# Trigger production publishing after workflow re-enable
+
+# GitHub Pages for this repo is configured as "Deploy from a branch:
+# gh-pages", so this workflow must publish the build onto that branch.
+# Uploading a Pages artifact instead meant the next gh-pages push
+# (weekly port-congestion report) rebuilt the site from the stale
+# gh-pages tree and static pages only in dist/ returned 404.
 
 on:
   push:
@@ -7,9 +12,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
   group: "pages"
@@ -36,24 +39,33 @@ jobs:
       - name: Build
         run: npm run build
 
-      - name: Add CNAME for custom domain
-        run: echo "carrgo.co.uk" > dist/CNAME
+      - name: Verify static pages are in the build
+        run: |
+          test -f dist/routes/france-to-uk/index.html
+          test -f dist/routes/poland-to-uk/index.html
+          test -f dist/routes/vietnam-to-uk/index.html
+          test -f dist/services/ddp-shipping-uk/index.html
+          grep -q "routes/france-to-uk/" dist/sitemap.xml
+          grep -q "routes/poland-to-uk/" dist/sitemap.xml
+          grep -q "routes/vietnam-to-uk/" dist/sitemap.xml
+          grep -q "services/ddp-shipping-uk/" dist/sitemap.xml
 
-      - name: Add SPA 404 fallback
-        run: cp dist/index.html dist/404.html
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+      - name: Checkout gh-pages branch
+        uses: actions/checkout@v4
         with:
-          path: dist/
+          ref: gh-pages
+          path: gh-pages-site
 
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    needs: build
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Publish build onto gh-pages branch
+        run: |
+          python3 scripts/publish-gh-pages.py dist gh-pages-site
+          cd gh-pages-site
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "gh-pages already up to date"
+          else
+            git commit -m "Publish build from main ${GITHUB_SHA::7}"
+            git push origin gh-pages
+          fi
