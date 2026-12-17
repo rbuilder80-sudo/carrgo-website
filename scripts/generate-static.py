@@ -697,7 +697,7 @@ ROUTES = {
     },
     "/routes/china-to-uk": {
         "title": "Shipping from China to UK | DDP Door-to-Door & Customs | Carrgo",
-        "description": "Compare sea, air and rail freight from China to the UK, including supplier collection, customs clearance and final delivery.",
+        "description": "DDP door-to-door shipping from China to the UK by sea, air and rail, with supplier collection and customs clearance. Felixstowe, Southampton and London Gateway, FCL and LCL, quote in 1 working day.",
         "keywords": "shipping from china to uk, china to uk freight, sea freight china to uk, import from china",
         "canonical": "https://www.carrgo.co.uk/routes/china-to-uk",
         "h1": "Shipping from China to UK — Sea, Air &amp; Rail Freight",
@@ -724,14 +724,14 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "Compare sea, air and rail freight from China to the UK, including supplier collection, customs clearance and final delivery.",
+                "description": "DDP door-to-door shipping from China to the UK by sea, air and rail, with supplier collection and customs clearance. Felixstowe, Southampton and London Gateway, FCL and LCL, quote in 1 working day.",
                 "url": "https://www.carrgo.co.uk/routes/china-to-uk"
             }
         ]
     },
     "/routes/germany-to-uk": {
-        "title": "Shipping from Germany to UK | Road & Sea Freight | Carrgo",
-        "description": "Shipping from Germany to the UK by road freight in 2-4 days or sea freight in 5-8 days, with customs clearance and UK delivery.",
+        "title": "Shipping from Germany to UK | DDP Door-to-Door & Customs | Carrgo",
+        "description": "DDP door-to-door shipping from Germany to the UK: road freight in 2-4 days, sea from Hamburg/Bremerhaven to Dover/Felixstowe in 5-8 days, customs clearance included. Quote in 1 working day.",
         "keywords": "shipping from germany to uk, germany to uk freight, road freight germany uk",
         "canonical": "https://www.carrgo.co.uk/routes/germany-to-uk",
         "h1": "Shipping from Germany to UK — Road &amp; Sea Freight",
@@ -749,7 +749,7 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "Shipping from Germany to the UK by road freight in 2-4 days or sea freight in 5-8 days, with customs clearance and UK delivery.",
+                "description": "DDP door-to-door shipping from Germany to the UK: road freight in 2-4 days, sea from Hamburg/Bremerhaven to Dover/Felixstowe in 5-8 days, customs clearance included. Quote in 1 working day.",
                 "url": "https://www.carrgo.co.uk/routes/germany-to-uk"
             }
         ]
@@ -846,8 +846,8 @@ ROUTES = {
         ]
     },
     "/routes/usa-to-uk": {
-        "title": "USA to UK Freight Forwarder | Sea & Air Cargo | Carrgo",
-        "description": "USA to UK freight forwarding: sea freight from New York, Savannah, Houston and LA, air freight in 1-3 days, customs and UK delivery.",
+        "title": "Shipping from USA to UK | DDP Door-to-Door & Customs | Carrgo",
+        "description": "DDP door-to-door shipping from the USA to the UK: sea freight from New York, Savannah, Houston and LA to Felixstowe/Southampton, air in 1-3 days, customs clearance included.",
         "keywords": "usa to uk freight forwarder, sea freight usa to uk, usa to uk shipping, shipping from usa to uk, cargo from usa to uk, air freight usa to uk, us freight forwarder uk, new york to felixstowe, los angeles to southampton, transatlantic freight",
         "canonical": "https://www.carrgo.co.uk/routes/usa-to-uk",
         "h1": "USA to UK Freight Forwarder for Sea &amp; Air Cargo",
@@ -1322,7 +1322,7 @@ ROUTES = {
 """
     },
     "/tools/cost-calculator": {
-        "title": "Port Delay Cost Calculator | Demurrage | Carrgo",
+        "title": "Free Port Delay Cost Calculator | Demurrage & Detention | Carrgo",
         "description": "Calculate the cost of port delays: demurrage, detention, storage and lost sales. Free importer cost calculator for UK container ports.",
         "keywords": "importer cost calculator, demurrage calculator, port delay costs, detention costs, container storage costs",
         "canonical": "https://www.carrgo.co.uk/tools/cost-calculator",
