@@ -48,8 +48,8 @@ export default function UsaToUk() {
   return (
     <>
       <Seo
-        title="USA to UK Freight Forwarder | Sea & Air Cargo | Carrgo"
-        description="USA to UK freight forwarding: sea freight from New York, Savannah, Houston and LA, air freight in 1-3 days, customs and UK delivery."
+        title="Shipping from USA to UK | DDP Door-to-Door & Customs | Carrgo"
+        description="DDP door-to-door shipping from the USA to the UK: sea freight from New York, Savannah, Houston and LA to Felixstowe/Southampton, air in 1-3 days, customs clearance included."
         keywords="usa to uk freight forwarder, sea freight usa to uk, usa to uk shipping, shipping from usa to uk, cargo from usa to uk, air freight usa to uk, us freight forwarder uk, new york to felixstowe, los angeles to southampton, transatlantic freight"
         ogUrl="https://www.carrgo.co.uk/routes/usa-to-uk"
         canonical="https://www.carrgo.co.uk/routes/usa-to-uk"
