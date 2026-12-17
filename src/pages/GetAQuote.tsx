@@ -146,7 +146,7 @@ export default function GetAQuote() {
     <>
       <Seo
         title="Freight Quote UK: What to Send for an Itemised Price"
-        description="Request a shipment-specific UK freight quote for sea, air, road or rail. Tell Carrgo the route, goods, weight or volume and timing."
+        description="Send origin, destination, weight, dimensions and Incoterms for an itemised freight quote: freight, customs and destination charges. Updated 17 Dec 2026."
         keywords="freight quote uk, shipping quote uk, freight forwarding quote, sea freight quote, air freight quote, customs clearance quote, freight cost estimate, cheap freight uk"
         ogUrl="https://www.carrgo.co.uk/get-a-quote"
         canonical="https://www.carrgo.co.uk/get-a-quote"
