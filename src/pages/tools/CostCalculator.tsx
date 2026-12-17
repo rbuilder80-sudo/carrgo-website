@@ -93,7 +93,7 @@ export default function CostCalculator() {
   return (
     <>
       <Seo
-        title="Importer Cost Calculator | Port Delay Costs | Carrgo"
+        title="Free Port Delay Cost Calculator | Demurrage & Detention | Carrgo"
         description="Calculate the cost of port delays: demurrage, detention, storage and lost sales. Free importer cost calculator for UK container ports."
         keywords="importer cost calculator, demurrage calculator, port delay costs, container detention cost, storage cost calculator, uk port costs"
         canonical="https://www.carrgo.co.uk/tools/cost-calculator"
