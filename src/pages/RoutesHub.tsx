@@ -279,7 +279,7 @@ export default function RoutesHub() {
                   <div className="flex items-center gap-3 mb-3">
                     <span className="text-3xl">{route.flag}</span>
                     <div>
-                      <h3 className="text-lg font-bold text-[#111827]">{route.country} to UK</h3>
+                      <h3 className="text-lg font-bold text-[#111827]">Shipping from {route.country} to UK</h3>
                       <div className="flex items-center gap-2 mt-1">
                         {route.modes.map((Mode, j) => (
                           <span key={j} className="bg-[#EFF6FF] rounded p-1" title={Mode.name}>
