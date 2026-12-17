@@ -304,7 +304,7 @@ export default function RoutesHub() {
                     to={route.link}
                     className="inline-flex items-center gap-1 text-[#1A6DFF] font-semibold hover:underline mt-auto"
                   >
-                    View Route <ChevronRight className="w-4 h-4" aria-hidden="true" />
+                    Shipping from {route.country} to UK <ChevronRight className="w-4 h-4" aria-hidden="true" />
                   </Link>
                 </div>
               ))}
