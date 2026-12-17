@@ -2070,6 +2070,74 @@ def fix_preserved_static_pages(gh_pages_dir):
     print(f"Fixed og:image/canonical on {fixed} preserved static pages")
 
 
+
+def _remove_generic_sections(html_text):
+    generic=["Questions answered","Related routes","Get a quote","Ready to ship"]
+    for title in generic:
+        while True:
+            m=re.search(r"<h2[^>]*>\s*"+re.escape(title)+r"[^<]*</h2>",html_text,re.I)
+            if not m: break
+            start=html_text.rfind("<section",0,m.start())
+            if start==-1 or m.start()-start>500:
+                # remove heading and following block until next h2
+                nxt=html_text.find("<h2",m.end())
+                if nxt==-1: break
+                html_text=html_text[:m.start()]+html_text[nxt:]
+            else:
+                depth=0; pos=start; end=None
+                for mm in re.finditer(r"</?section\b[^>]*>",html_text[start:],re.I):
+                    tag=mm.group(0)
+                    if tag.startswith("</"):
+                        depth-=1
+                        if depth==0:
+                            end=start+mm.end(); break
+                    else:
+                        depth+=1
+                if end is None: break
+                html_text=html_text[:start]+html_text[end:]
+    return html_text
+
+def apply_cannibalisation_passages(output_dir):
+    base=Path(__file__).resolve().parent.parent/"data"/"cannibalisation-passages"
+    routes={"routes/china-to-uk":"china-to-uk.html","routes/vietnam-to-uk":"vietnam-to-uk.html","routes/france-to-uk":"france-to-uk.html","routes/germany-to-uk":"germany-to-uk.html","routes/usa-to-uk":"usa-to-uk.html"}
+    for slug,fname in routes.items():
+        page=output_dir/slug/"index.html"
+        if not page.exists():
+            print("cannibalisation passage: missing",page); continue
+        html_text=page.read_text(errors="ignore")
+        if "data-cannibalisation-passage" in html_text: continue
+        passage=(base/fname).read_text().strip()
+        passage=f"<div data-cannibalisation-passage=\"{slug}\">{passage}</div>"
+        html_text=_remove_generic_sections(html_text)
+        if "</table>" in html_text:
+            html_text=html_text.replace("</table>","</table>"+passage,1)
+        elif "</main>" in html_text:
+            html_text=html_text.replace("</main>",passage+"</main>",1)
+        else:
+            html_text=html_text.replace("</body>",passage+"</body>",1)
+        page.write_text(html_text); print("cannibalisation passage applied",slug)
+    bridges={
+        "services/customs-clearance": ("customs", [("china","China"),("vietnam","Vietnam"),("france","France"),("germany","Germany"),("usa","USA")], "customs-docs", "Customs documents for a {} to UK shipment"),
+        "services/ddp-shipping-uk": ("ddp", [("china","China"),("vietnam","Vietnam"),("france","France"),("germany","Germany"),("usa","USA")], "ddp-dap", "DDP or DAP from {}: who is importer of record"),
+        "resources/port-congestion-tracker": ("arrival", [("china","China"),("vietnam","Vietnam"),("germany","Germany"),("usa","USA")], "arrival-checks", "UK arrival checks for {} to UK freight"),
+        "get-a-quote": ("quote", [("china","China"),("vietnam","Vietnam"),("france","France"),("germany","Germany"),("usa","USA")], "cost-drivers", "What drives the cost of shipping from {} to the UK"),
+        "routes": ("hub", [("china","China"),("vietnam","Vietnam"),("france","France"),("germany","Germany"),("usa","USA")], "cost-drivers", "What drives the cost of shipping from {} to the UK"),
+    }
+    for slug,(key,items,anchor,label) in bridges.items():
+        page=output_dir/slug/"index.html"
+        if not page.exists():
+            print("bridge links: missing",page); continue
+        html_text=page.read_text(errors="ignore")
+        marker=f"data-bridge-links=\"{key}\""
+        if marker in html_text: continue
+        links="".join(f"<li><a href=\"/routes/{r}-to-uk/#{r}-{anchor}\">{label.format(name)}</a></li>" for r,name in items)
+        block=f"<section {marker}><h2>Route guides</h2><ul>{links}</ul></section>"
+        if "</main>" in html_text:
+            html_text=html_text.replace("</main>",block+"</main>",1)
+        else:
+            html_text=html_text.replace("</body>",block+"</body>",1)
+        page.write_text(html_text); print("bridge links applied",slug)
+
 def build_redirect_html(source_route, target_route, target_meta):
     """Create a GitHub Pages-compatible redirect page for legacy URLs."""
 
@@ -2452,6 +2520,7 @@ def main():
     print(f"Updated: {gh_pages_dir / 'CNAME'} -> www.carrgo.co.uk")
     
     fix_preserved_static_pages(gh_pages_dir)
+    apply_cannibalisation_passages(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
