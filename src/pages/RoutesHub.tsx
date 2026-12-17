@@ -347,7 +347,8 @@ export default function RoutesHub() {
           </div>
         </section>
 
-        {/* ====== HOW ROUTE SHIPPING WORKS ====== */}
+        <section className="py-10 bg-white"><div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><h2 className="text-2xl font-bold mb-3">UK-India CETA</h2><p>Shipping between the UK and India? Read our <a href="/guides/uk-india-ceta-tariffs-2027/" className="font-medium underline">UK-India CETA tariffs 2027</a> guide, or see <a href="/routes/uk-to-india/" className="font-medium underline">UK to India shipping</a>.</p></div></section>
+{/* ====== HOW ROUTE SHIPPING WORKS ====== */}
         <section aria-labelledby="process-heading" className="py-16 md:py-24 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">

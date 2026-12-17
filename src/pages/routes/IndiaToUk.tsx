@@ -125,7 +125,7 @@ export default function IndiaToUk() {
                   UK–India Trade Agreement Now in Force
                 </h2>
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  The UK–India Free Trade Agreement entered into force on <strong>15 July 2026</strong>. Eligible goods imported from India can now benefit from <strong>reduced or zero tariffs</strong> — but only if the shipment meets the rules of origin and the documentation supports the claim at clearance.
+                  The UK–India Free Trade Agreement entered into force on <strong>15 July 2026</strong>. Eligible goods imported from India can now benefit from <strong>reduced or zero tariffs</strong> — but only if the shipment meets the rules of origin and the documentation supports the claim at clearance. See our <a href="/guides/uk-india-ceta-tariffs-2027/" className="underline font-medium">UK-India CETA tariffs 2027</a> guide.
                 </p>
                 <div className="bg-white rounded-xl border border-amber-200 p-5 mb-4">
                   <h3 className="font-semibold text-gray-900 mb-3 flex items-center gap-2">
