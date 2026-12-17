@@ -43,8 +43,8 @@ export default function GermanyToUk() {
   return (
     <>
       <Seo
-        title="Germany to UK Freight | Road, Sea & Air Shipping | Carrgo"
-        description="Shipping from Germany to the UK by road freight in 2-4 days or sea freight in 5-8 days, with customs clearance and UK delivery."
+        title="Shipping from Germany to UK | DDP Door-to-Door & Customs | Carrgo"
+        description="DDP door-to-door shipping from Germany to the UK: road freight in 2-4 days, sea from Hamburg/Bremerhaven to Dover/Felixstowe in 5-8 days, customs clearance included. Quote in 1 working day."
         keywords="germany to uk freight, german road freight uk, shipping from germany to uk, european haulage germany, freight forwarder germany uk"
         ogUrl="https://www.carrgo.co.uk/routes/germany-to-uk"
         canonical="https://www.carrgo.co.uk/routes/germany-to-uk"
