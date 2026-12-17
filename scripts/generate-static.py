@@ -1514,7 +1514,7 @@ ROUTES = {
 """
     },
     "/get-a-quote": {
-        "title": "Get a Freight Quote UK | Import & Export Shipping | Carrgo",
+        "title": "Freight Quote UK: What to Send for an Itemised Price",
         "description": "Request a shipment-specific UK freight quote for sea, air, road or rail. Supply the route, goods, weight or volume and timing.",
         "keywords": "freight quote uk, shipping quote, get a freight quote, import quote uk, export quote",
         "canonical": "https://www.carrgo.co.uk/get-a-quote",
