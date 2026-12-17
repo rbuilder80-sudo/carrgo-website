@@ -43,8 +43,8 @@ export default function ChinaToUk() {
   return (
     <>
       <Seo
-        title="Shipping from China to UK | Sea, Air & Rail Freight | Carrgo"
-        description="Compare sea, air and rail freight from China to the UK, including supplier collection, customs clearance and final delivery."
+        title="Shipping from China to UK | DDP Door-to-Door & Customs | Carrgo"
+        description="DDP door-to-door shipping from China to the UK by sea, air and rail, with supplier collection and customs clearance. Felixstowe, Southampton and London Gateway, FCL and LCL, quote in 1 working day."
         keywords="shipping from china to uk, china to uk freight, sea freight china to uk, fcl shipping from china, lcl china to uk, rail freight china to uk, new silk road shipping, yiwu to london, china to ireland shipping, china to northern ireland freight, china to dublin, china to belfast"
         ogUrl="https://www.carrgo.co.uk/routes/china-to-uk"
         canonical="https://www.carrgo.co.uk/routes/china-to-uk"
