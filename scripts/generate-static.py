@@ -696,7 +696,7 @@ ROUTES = {
         ]
     },
     "/routes/china-to-uk": {
-        "title": "Shipping from China to UK | Sea, Air & Rail Freight | Carrgo",
+        "title": "Shipping from China to UK | DDP Door-to-Door & Customs | Carrgo",
         "description": "Compare sea, air and rail freight from China to the UK, including supplier collection, customs clearance and final delivery.",
         "keywords": "shipping from china to uk, china to uk freight, sea freight china to uk, import from china",
         "canonical": "https://www.carrgo.co.uk/routes/china-to-uk",
