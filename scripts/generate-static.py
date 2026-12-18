@@ -1095,7 +1095,7 @@ ROUTES = {
         "description": "Port congestion tracker for 17 UK and Ireland ports, checked 18 Dec 2026: primary-source operating notices for Felixstowe, Southampton and London Gateway.",
         "keywords": "uk port congestion evidence, port operating notices, felixstowe port status, southampton port status, liverpool port notices, dublin port notices",
         "canonical": "https://www.carrgo.co.uk/resources/port-congestion-tracker/",
-        "h1": "UK &amp; Ireland Port Congestion Tracker",
+        "h1": "UK &amp; Ireland Port Congestion Tracker", "staticBody": """<p>Felixstowe snapshot (18 Dec 2026): 4 inbound / 47 events in the latest.json source used by the congestion report.</p><h2>Plan your shipment</h2><ul><li><a href="https://www.carrgo.co.uk/resources/uk-port-congestion-report/">UK port congestion report — 18 Dec 2026</a></li><li><a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/pakistan-to-uk/">Pakistan to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/india-to-uk/">India to UK freight</a></li><li><a href="https://www.carrgo.co.uk/resources/post-brexit-customs-guide/">UK customs clearance guide</a></li><li><a href="https://www.carrgo.co.uk/get-a-quote/">Get a freight quote</a></li></ul>""",
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     ,
         "structuredData": [
@@ -1259,7 +1259,7 @@ ROUTES = {
 <li>Commercial invoice and packing list</li>
 <li>Customs value, duty, VAT and origin evidence</li>
 </ul>
-<p><a href="https://www.carrgo.co.uk/get-a-quote/">Get customs clearance help</a></p>
+<h2>Plan the route alongside customs</h2><ul><li><a href="https://www.carrgo.co.uk/resources/port-congestion-tracker/">UK port congestion tracker</a></li><li><a href="https://www.carrgo.co.uk/resources/uk-port-congestion-report/">UK port congestion report — 18 Dec 2026</a></li><li><a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/pakistan-to-uk/">Pakistan to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/india-to-uk/">India to UK freight</a></li><li><a href="https://www.carrgo.co.uk/quote/">Get a freight quote</a></li></ul><p><a href="https://www.carrgo.co.uk/get-a-quote/">Get customs clearance help</a></p>
 """,
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     ,
