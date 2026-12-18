@@ -411,7 +411,7 @@ export default function PostBrexit() {
         </div>
       </section>
 
-      {/* CTA */}
+      <section><h2>Plan the route alongside customs</h2><ul><li><Link to="/resources/port-congestion-tracker">UK port congestion tracker</Link></li><li><Link to="/resources/uk-port-congestion-report">UK port congestion report — 18 Dec 2026</Link></li><li><Link to="/routes/china-to-uk">China to UK freight</Link></li><li><Link to="/routes/pakistan-to-uk">Pakistan to UK freight</Link></li><li><Link to="/routes/india-to-uk">India to UK freight</Link></li><li><Link to="/quote">Get a freight quote</Link></li></ul></section>{/* CTA */}
       <section aria-label="Get a quote" className="py-16 lg:py-20 bg-gray-50">
         <div className="container-carrgo">
           <div className="max-w-3xl mx-auto text-center">
