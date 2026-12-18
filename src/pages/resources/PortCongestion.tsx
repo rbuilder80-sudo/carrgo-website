@@ -146,7 +146,7 @@ export default function PortCongestion() {
     <>
       <Seo
         title="UK & Ireland Port Congestion Evidence | Carrgo"
-        description="Dated primary-source port operating notices for 17 UK and Ireland ports. Unverified waiting times, scores and forecasts are shown as unknown."
+        description="VesselAPI vessel-movement counts checked 18 December 2026 for 17 UK and Ireland ports. Unverified waiting times, scores and forecasts are shown as unknown."
         canonical="https://www.carrgo.co.uk/resources/port-congestion-tracker/"
         ogUrl="https://www.carrgo.co.uk/resources/port-congestion-tracker/"
         ogImage="https://www.carrgo.co.uk/og-image.png"

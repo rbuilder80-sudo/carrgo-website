@@ -1092,7 +1092,7 @@ ROUTES = {
     },
     "/resources/port-congestion-tracker": {
         "title": "UK & Ireland Port Congestion Evidence | Carrgo",
-        "description": "Dated primary-source port operating notices for 17 UK and Ireland ports. Unverified waiting times, scores and forecasts are shown as unknown.",
+        "description": "VesselAPI vessel-movement counts checked 18 December 2026 for 17 UK and Ireland ports. Unverified waiting times, scores and forecasts are shown as unknown.",
         "keywords": "uk port congestion evidence, port operating notices, felixstowe port status, southampton port status, liverpool port notices, dublin port notices",
         "canonical": "https://www.carrgo.co.uk/resources/port-congestion-tracker/",
         "h1": "UK &amp; Ireland Port Congestion Tracker",
@@ -1103,7 +1103,7 @@ ROUTES = {
                 "@context": "https://schema.org",
                 "@type": "WebPage",
                 "name": "UK & Ireland Port Congestion Evidence",
-                "description": "Dated primary-source port operating notices with unverified numerical congestion metrics shown as unknown.",
+                "description": "VesselAPI vessel-movement counts checked 18 December 2026 for 17 UK and Ireland ports. Unverified waiting times, scores and forecasts are shown as unknown.",
                 "url": "https://www.carrgo.co.uk/resources/port-congestion-tracker/",
                 "provider": {
                     "@type": "Organization",
