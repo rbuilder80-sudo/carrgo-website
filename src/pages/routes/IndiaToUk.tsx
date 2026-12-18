@@ -43,8 +43,8 @@ export default function IndiaToUk() {
   return (
     <>
       <Seo
-        title="India to UK Shipping | Sea & Air Freight | Carrgo"
-        description="India to UK shipping by sea freight in 20-28 days or air freight in 3-5 days from Mumbai, Chennai and Delhi, with customs clearance."
+        title="India to UK Shipping | Sea, Air & Customs Quote | Carrgo"
+        description="India to UK shipping from Nhava Sheva, Mundra and Chennai to Felixstowe, Southampton and London Gateway, with customs clearance. Get an itemised quote."
         keywords="shipping from india to uk, india to uk freight, sea freight india to uk, nhava sheva to felixstowe, mundra to southampton, air cargo india uk, uk india trade agreement, uk india fta, rules of origin india uk"
         ogUrl="https://www.carrgo.co.uk/routes/india-to-uk"
         canonical="https://www.carrgo.co.uk/routes/india-to-uk"

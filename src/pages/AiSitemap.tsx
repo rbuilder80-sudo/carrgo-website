@@ -59,7 +59,7 @@ const resourcePages = [
   { path: '/blog/sea-freight-costs-2026.html', title: 'Sea Freight Costs 2026', desc: 'Ocean freight, surcharges, terminal handling, customs and inland delivery costs explained.', modified: '2026-12-13' },
   { path: '/blog/uk-customs-clearance-process-2026.html', title: 'UK Customs Clearance Process 2026', desc: 'CDS declarations, documents, costs, timescales and common customs delays.', modified: '2026-12-13' },
   { path: '/resources/china-uk-rates-july-2026/', title: 'China-UK Shipping Rates July 2026', desc: 'Dated July 2026 analysis of China-UK sea, rail and air freight costs and transit times.', modified: '2026-12-13' },
-  { path: '/resources/uk-port-congestion-report/', title: 'UK Port Congestion Report', desc: 'Dated evidence-led UK and Ireland port operating notices, latest report 30 October 2026.', modified: '2026-12-13' },
+  { path: '/resources/uk-port-congestion-report/', title: 'UK Port Congestion Report', desc: 'UK port congestion at 17 ports, checked 18 Dec 2026 — Southampton, Immingham and Dublin vessel counts with primary-source evidence.', modified: '2026-12-13' },
   { path: '/resources/uk-port-congestion-report/archive/', title: 'Port Congestion Report Archive', desc: 'Archive of dated UK and Ireland port congestion reports.', modified: '2026-12-13' },
 ];
 

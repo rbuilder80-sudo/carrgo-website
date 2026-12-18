@@ -23,8 +23,8 @@ def normalize_page_url(url):
 # === Route metadata: pain-point-focused SEO for every page ===
 ROUTES = {
     "/": {
-        "title": "Cargo Services UK | Sea & Air Freight Quotes | Carrgo",
-        "description": "UK cargo services for businesses. Compare sea and door-to-door air freight, with collection, customs clearance and delivery. Request a freight quote.",
+        "title": "UK Freight Forwarder | Sea, Air & Customs Quotes | Carrgo",
+        "description": "UK freight forwarder for sea, air and door-to-door imports via Felixstowe, Southampton and London Gateway — itemised quote with customs and delivery.",
         "keywords": "cargo services uk, freight forwarder uk, freight forwarding company uk, shipping and cargo services, cargo transportation, cargo logistics, cargo freight forwarding, cargo forwarder, cargo shippers, cargo shipping company, freight forwarder near me, shipping company uk, logistics company, freight company, customs clearance agents uk, import shipping uk, export shipping uk, freight quote uk, manchester freight",
         "canonical": "https://www.carrgo.co.uk/",
         "h1": "UK Cargo Services, Shipping and Freight Forwarding",
@@ -446,8 +446,8 @@ ROUTES = {
         ]
     },
     "/services/customs-clearance": {
-        "title": "Customs Clearance UK | Import & Export Support | Carrgo",
-        "description": "UK customs-clearance support for imports and exports: document review, CDS declarations, commodity codes, duty and VAT, and port release.",
+        "title": "UK Customs Clearance | Import & Export Quote | Carrgo",
+        "description": "UK customs clearance at Felixstowe, Southampton, London Gateway and UK airports: CDS declarations, duty and VAT handled. Request an itemised quote.",
         "keywords": "customs clearance uk, customs declaration support, import customs clearance, export customs declaration, cds declaration, commodity code checks",
         "canonical": "https://www.carrgo.co.uk/services/customs-clearance",
         "h1": "UK Customs Clearance for Imports and Exports",
@@ -571,8 +571,8 @@ ROUTES = {
         ]
     },
     "/services/amazon-fba-freight": {
-        "title": "Amazon FBA Freight UK | FBA Prep & Delivery | Carrgo",
-        "description": "Amazon FBA freight for UK sellers: FBA prep, labelling, palletisation and delivery to UK fulfilment centres including BHX4, EMA1 and LBA1.",
+        "title": "Amazon FBA Freight UK | Prep, Customs & Delivery | Carrgo",
+        "description": "Amazon FBA freight to BHX4, EMA1, LBA1 and other UK fulfilment centres, with prep, labelling, customs and booked delivery. Request an itemised quote.",
         "keywords": "amazon fba freight uk, fba prep services, fba delivery, amazon fulfilment shipping",
         "canonical": "https://www.carrgo.co.uk/services/amazon-fba-freight",
         "h1": "Amazon FBA Freight UK — Prep &amp; Delivery to Fulfilment Centres",
@@ -696,8 +696,8 @@ ROUTES = {
         ]
     },
     "/routes/china-to-uk": {
-        "title": "Shipping from China to UK | DDP Door-to-Door & Customs | Carrgo",
-        "description": "DDP door-to-door shipping from China to the UK by sea, air and rail, with supplier collection and customs clearance. Felixstowe, Southampton and London Gateway, FCL and LCL, quote in 1 working day.",
+        "title": "China to UK Shipping | DDP Door-to-Door Quote | Carrgo",
+        "description": "China to UK shipping by sea, air and rail to Felixstowe, Southampton and London Gateway, with DDP customs and door delivery. Request an itemised quote.",
         "keywords": "shipping from china to uk, china to uk freight, sea freight china to uk, import from china",
         "canonical": "https://www.carrgo.co.uk/routes/china-to-uk",
         "h1": "Shipping from China to UK — Sea, Air &amp; Rail Freight",
@@ -821,8 +821,8 @@ ROUTES = {
         ]
     },
     "/routes/india-to-uk": {
-        "title": "Shipping from India to UK | Sea & Air Freight | Carrgo",
-        "description": "India to UK shipping by sea freight in 20-28 days or air freight in 3-5 days from Mumbai, Chennai and Delhi, with customs clearance.",
+        "title": "India to UK Shipping | Sea, Air & Customs Quote | Carrgo",
+        "description": "India to UK shipping from Nhava Sheva, Mundra and Chennai to Felixstowe, Southampton and London Gateway, with customs clearance. Get an itemised quote.",
         "keywords": "shipping from india to uk, india to uk freight, sea freight india to uk, import from india",
         "canonical": "https://www.carrgo.co.uk/routes/india-to-uk",
         "h1": "Shipping from India to UK — Sea &amp; Air Freight",
@@ -1091,8 +1091,8 @@ ROUTES = {
         ]
     },
     "/resources/port-congestion-tracker": {
-        "title": "UK & Ireland Port Congestion Evidence | Carrgo",
-        "description": "VesselAPI vessel-movement counts checked 18 December 2026 for 17 UK and Ireland ports. Unverified waiting times, scores and forecasts are shown as unknown.",
+        "title": "UK Port Congestion Tracker | Updated 18 Dec 2026 | Carrgo",
+        "description": "Port congestion tracker for 17 UK and Ireland ports, checked 18 Dec 2026: primary-source operating notices for Felixstowe, Southampton and London Gateway.",
         "keywords": "uk port congestion evidence, port operating notices, felixstowe port status, southampton port status, liverpool port notices, dublin port notices",
         "canonical": "https://www.carrgo.co.uk/resources/port-congestion-tracker/",
         "h1": "UK &amp; Ireland Port Congestion Tracker",
@@ -2116,6 +2116,20 @@ def apply_cannibalisation_passages(output_dir):
         else:
             html_text=html_text.replace("</body>",passage+"</body>",1)
         page.write_text(html_text); print("cannibalisation passage applied",slug)
+    exact_block=('<section data-exact-anchor-links="owner-routes"><h2>Plan your shipment around UK port conditions</h2>'
+        '<p>Compare routes and clearance before you book: <a href="/routes/china-to-uk/">China to UK shipping</a>, '
+        '<a href="/routes/pakistan-to-uk/">Pakistan to UK shipping</a>, <a href="/routes/india-to-uk/">India to UK shipping</a> and '
+        '<a href="/services/customs-clearance/">UK customs clearance</a>. Each route page lets you request an itemised quote '
+        'with customs and delivery itemised separately.</p></section>')
+    for rel in ("index.html","resources/uk-port-congestion-report/index.html","resources/port-congestion-tracker/index.html"):
+        page=output_dir/rel
+        if not page.exists(): continue
+        html_text=page.read_text(encoding="utf-8",errors="ignore")
+        if "Pakistan to UK shipping</a>" in html_text: continue
+        if "</main>" in html_text: html_text=html_text.replace("</main>",exact_block+"</main>",1)
+        elif "</body>" in html_text: html_text=html_text.replace("</body>",exact_block+"</body>",1)
+        else: continue
+        page.write_text(html_text,encoding="utf-8"); print("exact-anchor links applied",rel)
     bridges={
         "services/customs-clearance": ("customs", [("china","China"),("vietnam","Vietnam"),("france","France"),("germany","Germany"),("usa","USA")], "customs-docs", "Customs documents for a {} to UK shipment"),
         "services/ddp-shipping-uk": ("ddp", [("china","China"),("vietnam","Vietnam"),("france","France"),("germany","Germany"),("usa","USA")], "ddp-dap", "DDP or DAP from {}: who is importer of record"),

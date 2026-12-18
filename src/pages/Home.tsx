@@ -23,7 +23,7 @@ const faqData = [
 
 /* ── Data ── */
 const services = [
-  { icon: Ship, title: 'Sea Freight', desc: 'FCL & LCL container shipping worldwide to UK ports', href: '/services/sea-freight' },
+  { icon: Ship, title: 'UK Freight Forwarder | Sea, Air & Customs Quotes | Carrgo', desc: 'FCL & LCL container shipping worldwide to UK ports', href: '/services/sea-freight' },
   { icon: Plane, title: 'Door-to-Door Air Freight', desc: 'Express & economy air cargo with customs and final delivery', href: '/services/air-freight' },
   { icon: Truck, title: 'Road Freight', desc: 'FTL & LTL European haulage to and from the UK', href: '/services/road-freight' },
   { icon: TrainFront, title: 'Rail Freight', desc: 'China to UK via New Silk Road — 14-20 days', href: '/services/rail-freight-china-uk' },
@@ -132,8 +132,8 @@ export default function Home() {
       <meta itemProp="name" content="Freight Forwarder UK &amp; Ireland | Sea, Air, Road &amp; Rail Shipping | Carrgo" />
       <meta itemProp="description" content="Carrgo coordinates UK and Ireland sea freight, air cargo, road haulage, rail freight and customs support." />
       <Seo
-        title="Cargo Services UK | Sea & Air Freight Quotes | Carrgo"
-        description="UK cargo services for businesses. Compare sea and door-to-door air freight, with collection, customs clearance and delivery. Request a freight quote."
+        title="UK Freight Forwarder | Sea, Air & Customs Quotes | Carrgo"
+        description="UK freight forwarder for sea, air and door-to-door imports via Felixstowe, Southampton and London Gateway — itemised quote with customs and delivery."
         keywords="cargo services uk, freight forwarder uk, freight forwarding company uk, shipping and cargo services, cargo transportation, cargo logistics, cargo freight forwarding, cargo forwarder, shipping company uk, logistics company, freight company, freight forwarding services, sea freight services uk, air freight quotes, customs clearance agents uk, container shipping uk, shipping from china to uk, freight quote uk, freight forwarder northern ireland, belfast port freight, dublin port customs clearance, amazon fba freight uk, door to door freight"
         ogUrl="https://www.carrgo.co.uk/"
         canonical="https://www.carrgo.co.uk/"
@@ -689,6 +689,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-    </main>
+    <section className="py-10"><div className="container mx-auto px-4"><h2 className="text-2xl font-bold mb-3">Plan your shipment around UK port conditions</h2><p>Compare routes and clearance before you book: <a href="/routes/china-to-uk/">China to UK shipping</a>, <a href="/routes/pakistan-to-uk/">Pakistan to UK shipping</a>, <a href="/routes/india-to-uk/">India to UK shipping</a> and <a href="/services/customs-clearance/">UK customs clearance</a>. Each route page lets you request an itemised quote with customs and delivery itemised separately.</p></div></section></main>
   );
 }

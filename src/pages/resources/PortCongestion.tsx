@@ -145,8 +145,8 @@ export default function PortCongestion() {
   return (
     <>
       <Seo
-        title="UK & Ireland Port Congestion Evidence | Carrgo"
-        description="VesselAPI vessel-movement counts checked 18 December 2026 for 17 UK and Ireland ports. Unverified waiting times, scores and forecasts are shown as unknown."
+        title="UK Port Congestion Tracker | Updated 18 Dec 2026 | Carrgo"
+        description="Port congestion tracker for 17 UK and Ireland ports, checked 18 Dec 2026: primary-source operating notices for Felixstowe, Southampton and London Gateway."
         canonical="https://www.carrgo.co.uk/resources/port-congestion-tracker/"
         ogUrl="https://www.carrgo.co.uk/resources/port-congestion-tracker/"
         ogImage="https://www.carrgo.co.uk/og-image.png"
@@ -274,6 +274,6 @@ export default function PortCongestion() {
         </summary>
         <div className="p-3"><QuickQuote id="port-quote-mobile" /></div>
       </details>
-    </>
+    <section className="py-10"><div className="container mx-auto px-4"><h2 className="text-2xl font-bold mb-3">Plan your shipment around UK port conditions</h2><p>Compare routes and clearance before you book: <a href="/routes/china-to-uk/">China to UK shipping</a>, <a href="/routes/pakistan-to-uk/">Pakistan to UK shipping</a>, <a href="/routes/india-to-uk/">India to UK shipping</a> and <a href="/services/customs-clearance/">UK customs clearance</a>. Each route page lets you request an itemised quote with customs and delivery itemised separately.</p></div></section></>
   );
 }
