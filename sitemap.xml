@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.carrgo.co.uk/</loc><lastmod>2026-10-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.carrgo.co.uk/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/about/</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/blog/</loc><lastmod>2026-09-29</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/blog/accurate-freight-shipping-quote-guide/</loc><lastmod>2026-09-29</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -23,7 +23,7 @@
   <url><loc>https://www.carrgo.co.uk/get-a-quote/</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/guides/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/guides/commodity-codes/</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.carrgo.co.uk/guides/customs-clearance/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.carrgo.co.uk/guides/customs-clearance/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/guides/eori-number/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/guides/import-vat/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/guides/uk-india-ceta-tariffs-2027/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -75,14 +75,14 @@
   <url><loc>https://www.carrgo.co.uk/routes/</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/routes/belfast-northern-ireland/</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/routes/belgium-to-uk/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.carrgo.co.uk/routes/china-to-uk/</loc><lastmod>2026-10-12</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.carrgo.co.uk/routes/china-to-uk/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/routes/dublin-ireland/</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/routes/france-to-uk/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/routes/germany-to-uk/</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.carrgo.co.uk/routes/india-to-uk/</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.carrgo.co.uk/routes/india-to-uk/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/routes/italy-to-uk/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/routes/netherlands-to-uk/</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.carrgo.co.uk/routes/pakistan-to-uk/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.carrgo.co.uk/routes/pakistan-to-uk/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/routes/poland-to-uk/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/routes/spain-to-uk/</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/routes/switzerland-to-uk/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -90,18 +90,18 @@
   <url><loc>https://www.carrgo.co.uk/routes/uae-to-uk/</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/routes/uk-to-belgium/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/routes/uk-to-france/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.carrgo.co.uk/routes/uk-to-india/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.carrgo.co.uk/routes/uk-to-pakistan/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.carrgo.co.uk/routes/uk-to-india/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.carrgo.co.uk/routes/uk-to-pakistan/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/routes/usa-to-uk/</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/routes/vietnam-to-uk/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/salesforce-freight-quote-readiness/</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/sap-business-one-import-duty-landed-cost-readiness/</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/services/</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/services/air-freight/</loc><lastmod>2026-10-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.carrgo.co.uk/services/amazon-fba-freight/</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.carrgo.co.uk/services/amazon-fba-freight/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/services/break-bulk-project-cargo/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/services/container-shipping/</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.carrgo.co.uk/services/customs-clearance/</loc><lastmod>2026-10-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.carrgo.co.uk/services/customs-clearance/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/services/ddp-shipping-uk/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/services/door-to-door/</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/services/logistics/</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
