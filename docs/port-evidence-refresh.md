@@ -12,6 +12,14 @@ Weekly fits the VesselAPI free quota: each refresh uses 34 calls
 - **Workflow:** `.github/workflows/port-evidence-refresh.yml`
 - **Schedule:** 06:00 UTC, every Monday, plus manual runs via
   Actions → "Refresh port evidence" → Run workflow.
+- **Quota guard:** if `latest.json` was checked under 5 days ago, the
+  generator makes **zero** VesselAPI calls and exits successfully
+  without writing anything. The manual Fri 18 Dec 2026 refresh
+  therefore replaces Mon 21 Dec 2026 (that scheduled run is a
+  quota-free no-op), and the next real refresh is Mon 28 Dec 2026.
+  Without this, 18 + 21 + 28 Dec + 4 + 11 Jan would be 5 x 34 = 170
+  calls, over the 150 free quota. `--force` bypasses the guard for
+  manual use only; the workflow never passes it.
   - 06:00 UTC is 06:00 London time in winter (GMT). During BST
     (summer) it runs at 07:00 London time.
 - **Generator:** `scripts/refresh-port-evidence.mjs` (Node, no extra
@@ -63,10 +71,10 @@ the same rules:
 node scripts/validate-port-evidence.mjs public/data/port-evidence/latest.json
 
 # Dry run with deterministic stub counts (writes nothing)
-node scripts/refresh-port-evidence.mjs --mock --dry-run
+node scripts/refresh-port-evidence.mjs --mock --dry-run --force
 
 # Full mock run into a throwaway directory, then validate it
-node scripts/refresh-port-evidence.mjs --mock --out /tmp/port-evidence-test
+node scripts/refresh-port-evidence.mjs --mock --force --out /tmp/port-evidence-test
 node scripts/validate-port-evidence.mjs /tmp/port-evidence-test/latest.json
 ```
 

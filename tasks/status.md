@@ -1,2 +1,2 @@
-last-poll: 2026-12-12T09:11:59Z
-last-action: moved port-evidence refresh to weekly Mondays 06:00 UTC to fit VesselAPI free quota; docs updated to match
+last-poll: 2026-12-18T09:43:49Z
+last-action: quota guard added (zero VesselAPI calls if latest.json under 5 days old) so the 18 Dec 2026 manual refresh replaces 21 Dec; next real refresh 28 Dec 2026; heartbeat threshold widened to 11 days

@@ -61,7 +61,7 @@ function check(name, ok, detail) {
   const poll = pollM ? pollM[1] : null;
   const ageSec = poll ? Math.round((Date.now() - new Date(poll)) / 1000) : null;
   check('heartbeat present', poll !== null, 'last-poll=' + (poll || 'NONE'));
-  check('heartbeat fresh (<8d, weekly Monday refresh)', ageSec !== null && ageSec < 8 * 24 * 3600, 'age=' + (ageSec === null ? 'n/a' : ageSec + 's'));
+  check('heartbeat fresh (<11d, weekly refresh; 18-28 Dec 2026 gap)', ageSec !== null && ageSec < 11 * 24 * 3600, 'age=' + (ageSec === null ? 'n/a' : ageSec + 's'));
   const treeHeaders = { Accept: 'application/vnd.github+json' };
   if (process.env.GITHUB_TOKEN) treeHeaders.Authorization = 'Bearer ' + process.env.GITHUB_TOKEN;
   const tree = await fetch(`https://api.github.com/repos/rbuilder80-sudo/carrgo-website/git/trees/main?recursive=1`, { headers: treeHeaders }).then(r => r.json());

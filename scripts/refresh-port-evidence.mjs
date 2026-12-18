@@ -30,7 +30,15 @@
  *   --mock     use deterministic stub counts instead of the network (for
  *              testing the output schema without a key or API access)
  *   --dry-run  print a summary and write no files
+ *   --force    bypass the quota guard (manual use only; the workflow
+ *              never passes this)
  *   --out      output directory (default public/data/port-evidence)
+ *
+ * QUOTA GUARD: if the existing latest.json was checked under 5 days ago,
+ * exit 0 having made ZERO VesselAPI calls. Each refresh costs 34 calls
+ * against the 150/month free quota, so an extra run (e.g. Fri 18 Dec
+ * 2026 replacing Mon 21 Dec) must not be followed by the scheduled
+ * Monday run spending quota again, and a retry must not double-spend.
  *
  * The API key comes from the environment only (repo secret VESSELAPI_KEY
  * in GitHub Actions). It is never written to any file or log.
@@ -305,12 +313,6 @@ async function main() {
     ? path.resolve(args[outIndex + 1])
     : path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'public', 'data', 'port-evidence');
 
-  const apiKey = process.env.VESSELAPI_KEY;
-  if (!mock && !apiKey) {
-    console.error('ERROR: VESSELAPI_KEY is not set. Set the repo secret VESSELAPI_KEY (or use --mock to test without a key).');
-    process.exit(1);
-  }
-
   const now = new Date();
   const checkedOn = londonDate(now);
   const checkedAt = now.toISOString();
@@ -325,6 +327,25 @@ async function main() {
     } catch {
       console.error('WARNING: previous latest.json could not be parsed; continuing without a comparison.');
     }
+  }
+
+  // Quota guard: a refresh under 5 days old means this run (scheduled
+  // Monday or a retry) must make zero VesselAPI calls and succeed as a
+  // no-op, so the 150/month free quota is never double-spent.
+  const force = args.includes('--force');
+  const previousCheckedAt = previous?.checkedAt ? Date.parse(previous.checkedAt) : NaN;
+  if (!force && Number.isFinite(previousCheckedAt)) {
+    const ageMs = now.getTime() - previousCheckedAt;
+    if (ageMs >= 0 && ageMs < 5 * 24 * 60 * 60 * 1000) {
+      console.log(`Quota guard: latest.json checked ${previous.checkedAt} is under 5 days old; making zero VesselAPI calls and leaving data unchanged. Next real refresh is the first scheduled run at least 5 days after that check.`);
+      return;
+    }
+  }
+
+  const apiKey = process.env.VESSELAPI_KEY;
+  if (!mock && !apiKey) {
+    console.error('ERROR: VESSELAPI_KEY is not set. Set the repo secret VESSELAPI_KEY (or use --mock to test without a key).');
+    process.exit(1);
   }
 
   const observations = mock
