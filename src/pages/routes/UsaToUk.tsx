@@ -299,7 +299,7 @@ export default function UsaToUk() {
         {/* ====== SHIPPING OPTIONS ====== */}
         <section className="py-16 bg-gray-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="text-3xl font-bold text-center text-gray-900 mb-4">What are the shipping options from USA to UK?</h2>
+            <h2 className="text-3xl font-bold text-center text-gray-900 mb-4">What are the Shipping Options from USA to UK (indicative transit and price ranges checked 19 December 2026)?</h2>
             <p className="text-center text-gray-600 mb-10">Sea and air freight covering both US coasts</p>
             <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
               {[
