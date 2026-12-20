@@ -315,7 +315,7 @@ ROUTES = {
     },
     "/routes": {
         "title": "International Freight Routes to and from the UK | Carrgo",
-        "description": "Freight routes to and from the UK, including China, Europe, the USA, India, Turkey, UAE, Spain, Ireland, France and Belgium. Compare sea, air, road and rail options.",
+        "description": "Freight routes to and from the UK: China, Europe, USA, India, Turkey, UAE, Spain, Ireland, France and Belgium. Compare sea, air, road and rail.",
         "keywords": "freight routes uk, shipping routes to uk, international freight routes, uk import routes, cargo routes uk",
         "canonical": "https://www.carrgo.co.uk/routes",
         "h1": "Freight Routes to and from the UK",
@@ -731,7 +731,7 @@ ROUTES = {
     },
     "/routes/germany-to-uk": {
         "title": "Shipping from Germany to UK | DDP Door-to-Door & Customs | Carrgo",
-        "description": "DDP door-to-door shipping from Germany to the UK: road freight in 2-4 days, sea from Hamburg/Bremerhaven to Dover/Felixstowe in 5-8 days, customs clearance included. Quote in 1 working day.",
+        "description": "DDP shipping Germany to UK: road 2-4 days, sea Hamburg/Bremerhaven to Dover/Felixstowe 5-8 days, customs included. Quote in 1 working day.",
         "keywords": "shipping from germany to uk, germany to uk freight, road freight germany uk",
         "canonical": "https://www.carrgo.co.uk/routes/germany-to-uk",
         "h1": "Shipping from Germany to UK — Road &amp; Sea Freight",
@@ -749,7 +749,7 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "DDP door-to-door shipping from Germany to the UK: road freight in 2-4 days, sea from Hamburg/Bremerhaven to Dover/Felixstowe in 5-8 days, customs clearance included. Quote in 1 working day.",
+                "description": "DDP shipping Germany to UK: road 2-4 days, sea Hamburg/Bremerhaven to Dover/Felixstowe 5-8 days, customs included. Quote in 1 working day.",
                 "url": "https://www.carrgo.co.uk/routes/germany-to-uk"
             }
         ]
@@ -847,7 +847,7 @@ ROUTES = {
     },
     "/routes/usa-to-uk": {
         "title": "Shipping from USA to UK | DDP Door-to-Door & Customs | Carrgo",
-        "description": "DDP door-to-door shipping from the USA to the UK: sea freight from New York, Savannah, Houston and LA to Felixstowe/Southampton, air in 1-3 days, customs clearance included.",
+        "description": "DDP shipping USA to UK: sea from New York, Savannah, Houston and LA to Felixstowe/Southampton, air 1-3 days, customs clearance included.",
         "keywords": "usa to uk freight forwarder, sea freight usa to uk, usa to uk shipping, shipping from usa to uk, cargo from usa to uk, air freight usa to uk, us freight forwarder uk, new york to felixstowe, los angeles to southampton, transatlantic freight",
         "canonical": "https://www.carrgo.co.uk/routes/usa-to-uk",
         "h1": "USA to UK Freight Forwarder for Sea &amp; Air Cargo",
