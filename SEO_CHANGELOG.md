@@ -117,3 +117,10 @@
 - Added build checks for real sitemap output files, self-canonicals and indexability, plus eight isolated delivery-response checks that send no live enquiries.
 - Validated TypeScript, the production client build, static generation, SEO guards, sitemap checks and the air-selected quote journey in Chrome. Existing quick-form lint findings and the unrelated missing SaaS regression suite predate these changes.
 - Ranking, CTR and qualified-enquiry impact require post-publication measurement; no increase or delivery deadline is guaranteed.
+
+
+## 2026-12-21 — Approved fixes release
+- Duplicate congestion titles split (evergreen vs dated edition); archive schema + CTA.
+- Internal-link bridges: customs guide→service/routes, congestion/tracker/homepage→China/Pakistan/Germany/USA/Vietnam/France routes (docs/seo-007-tribunal-2026-12-21.md).
+- Corrected 17-port inbound dataset/visual/methodology at /news/uk-ireland-port-inbound-data-2026-12-18/ (inbound≠congestion, Dublin IE, denominators; ledger not published).
+- Noscript enrichment for thin JS-shell pages in generator; IndexNow key verified live, changed URLs submitted.

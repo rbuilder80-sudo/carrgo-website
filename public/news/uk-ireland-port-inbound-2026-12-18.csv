@@ -1,0 +1,18 @@
+port,country,inbound_vessels_observed,tracked_vessels_denominator,observed_share_pct,checked_at_utc,source,coverage,note
+Belfast,GB,,,,2026-12-18T10:07:00Z,Carrgo VesselAPI refresh,not_in_18dec_extract,No value in 18 Dec extract — do not impute zero; capture in 28 Dec full refresh
+Bristol,GB,,,,2026-12-18T10:07:00Z,Carrgo VesselAPI refresh,not_in_18dec_extract,No value in 18 Dec extract — do not impute zero; capture in 28 Dec full refresh
+Cork,IE,,,,2026-12-18T10:07:00Z,Carrgo VesselAPI refresh,not_in_18dec_extract,No value in 18 Dec extract — do not impute zero; capture in 28 Dec full refresh
+Dublin,IE,16,,,2026-12-18T10:07:00Z,"Carrgo VesselAPI refresh (third-party, not official port statistic)",observed,"Dated snapshot, not live queue/congestion ranking"
+Felixstowe,GB,4,47,8.5,2026-12-18T10:07:00Z,"Carrgo VesselAPI refresh (third-party, not official port statistic)",observed,"Dated snapshot, not live queue/congestion ranking"
+Grangemouth,GB,,,,2026-12-18T10:07:00Z,Carrgo VesselAPI refresh,not_in_18dec_extract,No value in 18 Dec extract — do not impute zero; capture in 28 Dec full refresh
+Holyhead,GB,,,,2026-12-18T10:07:00Z,Carrgo VesselAPI refresh,not_in_18dec_extract,No value in 18 Dec extract — do not impute zero; capture in 28 Dec full refresh
+Immingham,GB,16,,,2026-12-18T10:07:00Z,"Carrgo VesselAPI refresh (third-party, not official port statistic)",observed,"Dated snapshot, not live queue/congestion ranking"
+Larne,GB,,,,2026-12-18T10:07:00Z,Carrgo VesselAPI refresh,not_in_18dec_extract,No value in 18 Dec extract — do not impute zero; capture in 28 Dec full refresh
+Liverpool,GB,9,50,18.0,2026-12-18T10:07:00Z,"Carrgo VesselAPI refresh (third-party, not official port statistic)",observed,"Dated snapshot, not live queue/congestion ranking"
+London Gateway,GB,,,,2026-12-18T10:07:00Z,Carrgo VesselAPI refresh,not_in_18dec_extract,No value in 18 Dec extract — do not impute zero; capture in 28 Dec full refresh
+Londonderry,GB,,,,2026-12-18T10:07:00Z,Carrgo VesselAPI refresh,not_in_18dec_extract,No value in 18 Dec extract — do not impute zero; capture in 28 Dec full refresh
+Rosslare Europort,IE,,,,2026-12-18T10:07:00Z,Carrgo VesselAPI refresh,not_in_18dec_extract,No value in 18 Dec extract — do not impute zero; capture in 28 Dec full refresh
+Shannon Foynes,IE,,,,2026-12-18T10:07:00Z,Carrgo VesselAPI refresh,not_in_18dec_extract,No value in 18 Dec extract — do not impute zero; capture in 28 Dec full refresh
+Southampton,GB,23,,,2026-12-18T10:07:00Z,"Carrgo VesselAPI refresh (third-party, not official port statistic)",observed,"Dated snapshot, not live queue/congestion ranking"
+Tilbury,GB,,,,2026-12-18T10:07:00Z,Carrgo VesselAPI refresh,not_in_18dec_extract,No value in 18 Dec extract — do not impute zero; capture in 28 Dec full refresh
+Waterford,IE,,,,2026-12-18T10:07:00Z,Carrgo VesselAPI refresh,not_in_18dec_extract,No value in 18 Dec extract — do not impute zero; capture in 28 Dec full refresh

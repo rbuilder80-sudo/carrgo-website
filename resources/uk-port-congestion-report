@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>UK Port Congestion: 17 Ports Checked 18 Dec 2026 | Carrgo</title>
+<title>UK Port Congestion Report | Carrgo</title>
 <meta name="description" content="Check before you book: UK port congestion at 17 ports on 18 Dec 2026 — Southampton 23 vessels inbound, Immingham and Dublin 16 each, three ports with none.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://www.carrgo.co.uk/resources/uk-port-congestion-report/">
-<meta property="og:title" content="UK Port Congestion: 17 Ports Checked 18 Dec 2026 | Carrgo">
+<meta property="og:title" content="UK Port Congestion Report | Carrgo">
 <meta property="og:description" content="Check before you book: UK port congestion at 17 ports on 18 Dec 2026 — Southampton 23 vessels inbound, Immingham and Dublin 16 each, three ports with none.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://www.carrgo.co.uk/resources/uk-port-congestion-report/">
 <meta property="og:image" content="https://www.carrgo.co.uk/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="UK Port Congestion: 17 Ports Checked 18 Dec 2026 | Carrgo">
+<meta name="twitter:title" content="UK Port Congestion Report | Carrgo">
 <meta name="twitter:description" content="Check before you book: UK port congestion at 17 ports on 18 Dec 2026 — Southampton 23 vessels inbound, Immingham and Dublin 16 each, three ports with none.">
 <meta name="twitter:image" content="https://www.carrgo.co.uk/og-image.png">
 <link rel="icon" href="/favicon-32x32.png">
@@ -53,7 +53,7 @@
 <h2>Method and sources</h2>
 <p>Snapshot source: VesselAPI vessel-movement counts, checked 18 December 2026. The underlying data file is published at <a href="/data/port-evidence/latest.json">/data/port-evidence/latest.json</a>, with the dated record at <a href="/data/port-evidence/2026-12-18.json">/data/port-evidence/2026-12-18.json</a>. A vessel inbound is not a queue or delay measure: it may berth and discharge normally. Congestion, waiting time and berth utilisation remain unknown for every port in this edition.</p>
 <p>For shipment-specific advice, check with the terminal or your forwarder before booking. <a href="/get-a-quote/">Request a freight quote</a>.</p>
-<section><h2>Plan your shipment around UK port conditions</h2><p>Compare routes and clearance before you book: <a href="/routes/china-to-uk/">China to UK shipping</a>, <a href="/routes/pakistan-to-uk/">Pakistan to UK shipping</a>, <a href="/routes/india-to-uk/">India to UK shipping</a> and <a href="/services/customs-clearance/">UK customs clearance</a>. Each route page lets you request an itemised quote with customs and delivery itemised separately.</p></section></main>
+<section><h2>Plan your shipment around UK port conditions</h2><p>Compare routes and clearance before you book: <a href="/routes/china-to-uk/">China to UK shipping</a>, <a href="/routes/pakistan-to-uk/">Pakistan to UK shipping</a>, <a href="/routes/india-to-uk/">India to UK shipping</a> and <a href="/services/customs-clearance/">UK customs clearance</a>. Each route page lets you request an itemised quote with customs and delivery itemised separately.</p></section><p><a href="/news/uk-ireland-port-inbound-data-2026-12-18/">Corrected 17-port inbound dataset (18 Dec 2026) — CSV, chart, methodology and limitations</a></p></main>
 <footer><p>Carrgo Freight Solutions · <a href="mailto:info@carrgo.co.uk">info@carrgo.co.uk</a></p></footer>
 </body>
 </html>

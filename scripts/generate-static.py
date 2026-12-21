@@ -34,6 +34,7 @@ ROUTES = {
 <p>Use Carrgo when you are comparing cargo shippers, cargo freight forwarding, a cargo shipping company, cargo transportation or a cargo forwarder for UK imports and exports.</p>
 <p><a href="https://www.carrgo.co.uk/cargo-shipping-company/">Compare cargo shipping company services</a> before you request a quote.</p>
 <p>Compare <a href="https://www.carrgo.co.uk/services/air-freight/">door-to-door air freight</a>, <a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK shipping</a> and <a href="https://www.carrgo.co.uk/routes/turkey-to-uk/">Turkey to UK freight</a> for your route and delivery requirements.</p>
+<p data-bridge-release="2026-12-21">Shipping from Europe or further afield? Compare <a href="/routes/germany-to-uk/">Germany to UK road and sea freight</a>, <a href="/routes/usa-to-uk/">USA to UK shipping</a>, <a href="/routes/vietnam-to-uk/">Vietnam to UK freight</a> and <a href="/routes/france-to-uk/">France to UK freight</a> for your origin, then check <a href="/services/customs-clearance/">UK customs clearance</a> before you book — port conditions, transit and clearance are planned together in one itemised quote.</p>
 <p>New to importing? Start with the <a href="https://www.carrgo.co.uk/guides/">UK import guides</a>. North West businesses can see <a href="https://www.carrgo.co.uk/freight-forwarder-manchester/">freight forwarder Manchester</a> and <a href="https://www.carrgo.co.uk/customs-clearance-manchester/">customs clearance Manchester</a>, or browse the <a href="https://www.carrgo.co.uk/sitemap/">full sitemap</a>.</p>
 """,
         "ogImage": "https://www.carrgo.co.uk/og-image.png",
@@ -1095,7 +1096,7 @@ ROUTES = {
         "description": "Port congestion tracker for 17 UK and Ireland ports, checked 18 Dec 2026: primary-source operating notices for Felixstowe, Southampton and London Gateway.",
         "keywords": "uk port congestion evidence, port operating notices, felixstowe port status, southampton port status, liverpool port notices, dublin port notices",
         "canonical": "https://www.carrgo.co.uk/resources/port-congestion-tracker/",
-        "h1": "UK &amp; Ireland Port Congestion Tracker", "staticBody": """<p>Felixstowe snapshot (18 Dec 2026): 4 inbound / 47 events in the latest.json source used by the congestion report.</p><h2>Plan your shipment</h2><ul><li><a href="https://www.carrgo.co.uk/resources/uk-port-congestion-report/">UK port congestion report — 18 Dec 2026</a></li><li><a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/pakistan-to-uk/">Pakistan to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/india-to-uk/">India to UK freight</a></li><li><a href="https://www.carrgo.co.uk/resources/post-brexit-customs-guide/">UK customs clearance guide</a></li><li><a href="https://www.carrgo.co.uk/get-a-quote/">Get a freight quote</a></li></ul>""",
+        "h1": "UK &amp; Ireland Port Congestion Tracker", "staticBody": """<p>Felixstowe snapshot (18 Dec 2026): 4 inbound / 47 events in the latest.json source used by the congestion report.</p><h2>Plan your shipment</h2><ul><li><a href="https://www.carrgo.co.uk/resources/uk-port-congestion-report/">UK port congestion report — 18 Dec 2026</a></li><li><a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/pakistan-to-uk/">Pakistan to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/india-to-uk/">India to UK freight</a></li><li><a href="https://www.carrgo.co.uk/resources/post-brexit-customs-guide/">UK customs clearance guide</a></li><li><a href="https://www.carrgo.co.uk/routes/germany-to-uk/">Germany to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/usa-to-uk/">USA to UK shipping</a></li><li><a href="https://www.carrgo.co.uk/routes/vietnam-to-uk/">Vietnam to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/france-to-uk/">France to UK freight</a></li><li><a href="https://www.carrgo.co.uk/get-a-quote/">Get a freight quote</a></li></ul><p>Port conditions affect each origin differently: European road freight can reroute between crossings, while deep-sea arrivals from China, Pakistan, Vietnam and the USA are tied to the discharge port. Check the dated evidence above, then plan the route and customs together.</p>""",
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     ,
         "structuredData": [
@@ -1259,7 +1260,9 @@ ROUTES = {
 <li>Commercial invoice and packing list</li>
 <li>Customs value, duty, VAT and origin evidence</li>
 </ul>
-<h2>Plan the route alongside customs</h2><ul><li><a href="https://www.carrgo.co.uk/resources/port-congestion-tracker/">UK port congestion tracker</a></li><li><a href="https://www.carrgo.co.uk/resources/uk-port-congestion-report/">UK port congestion report — 18 Dec 2026</a></li><li><a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/pakistan-to-uk/">Pakistan to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/india-to-uk/">India to UK freight</a></li><li><a href="https://www.carrgo.co.uk/quote/">Get a freight quote</a></li></ul><p><a href="https://www.carrgo.co.uk/get-a-quote/">Get customs clearance help</a></p>
+<h2>Plan the route alongside customs</h2><ul><li><a href="https://www.carrgo.co.uk/resources/port-congestion-tracker/">UK port congestion tracker</a></li><li><a href="https://www.carrgo.co.uk/resources/uk-port-congestion-report/">UK port congestion report — 18 Dec 2026</a></li><li><a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/pakistan-to-uk/">Pakistan to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/india-to-uk/">India to UK freight</a></li><li><a href="https://www.carrgo.co.uk/quote/">Get a freight quote</a></li></ul><p>Need the declaration handled for you? See <a href="https://www.carrgo.co.uk/services/customs-clearance/">UK customs clearance service</a> for scope and documents.</p>
+<p data-bridge-release="2026-12-21">Shipping from Europe or further afield? Compare <a href="https://www.carrgo.co.uk/routes/germany-to-uk/">Germany to UK road and sea freight</a>, <a href="https://www.carrgo.co.uk/routes/usa-to-uk/">USA to UK shipping</a>, <a href="https://www.carrgo.co.uk/routes/vietnam-to-uk/">Vietnam to UK freight</a> and <a href="https://www.carrgo.co.uk/routes/france-to-uk/">France to UK freight</a> alongside the route above, then check <a href="https://www.carrgo.co.uk/services/customs-clearance/">UK customs clearance</a> before you book — port conditions, transit and clearance are planned together in one itemised quote.</p>
+<p><a href="https://www.carrgo.co.uk/get-a-quote/">Get customs clearance help</a></p>
 """,
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     ,
@@ -2119,6 +2122,8 @@ def apply_cannibalisation_passages(output_dir):
     exact_block=('<section data-exact-anchor-links="owner-routes"><h2>Plan your shipment around UK port conditions</h2>'
         '<p>Compare routes and clearance before you book: <a href="/routes/china-to-uk/">China to UK shipping</a>, '
         '<a href="/routes/pakistan-to-uk/">Pakistan to UK shipping</a>, <a href="/routes/india-to-uk/">India to UK shipping</a> and '
+        '<a href="/routes/germany-to-uk/">Germany to UK freight</a>, <a href="/routes/usa-to-uk/">USA to UK shipping</a>, '
+        '<a href="/routes/vietnam-to-uk/">Vietnam to UK freight</a>, <a href="/routes/france-to-uk/">France to UK freight</a> and '
         '<a href="/services/customs-clearance/">UK customs clearance</a>. Each route page lets you request an itemised quote '
         'with customs and delivery itemised separately.</p></section>')
     for rel in ("index.html","resources/uk-port-congestion-report/index.html","resources/port-congestion-tracker/index.html"):
@@ -2193,6 +2198,18 @@ def build_html(route, meta, base_html, is_404=False):
     static_body = meta.get("staticBody", "")
     if "<h2" not in static_body:
         static_body = f"<h2>{h1}: what UK importers need to know</h2>\n<p>{description}</p>\n" + static_body
+    if "data-bridge-release" not in static_body and route not in ("/",):
+        static_body += (
+            '<h2>Plan your shipment with Carrgo</h2>'
+            '<p>Carrgo coordinates collection, freight booking, UK customs clearance and final delivery '
+            'for commercial importers, with each cost itemised in the quote before you commit. '
+            'Compare <a href="/routes/china-to-uk/">China to UK shipping</a>, '
+            '<a href="/routes/germany-to-uk/">Germany to UK freight</a> and '
+            '<a href="/routes/usa-to-uk/">USA to UK shipping</a>, check dated '
+            '<a href="/resources/port-congestion-tracker/">UK port conditions</a>, or '
+            '<a href="/get-a-quote/">request an itemised freight quote</a> with your origin, '
+            'destination, cargo weight and dimensions.</p>'
+        )
     og_image = meta.get("ogImage", "https://www.carrgo.co.uk/og-image.png")
     noindex = meta.get("noindex", False)
     structured_data = meta.get("structuredData", [])

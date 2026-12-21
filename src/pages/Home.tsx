@@ -689,6 +689,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-    <section className="py-10"><div className="container mx-auto px-4"><h2 className="text-2xl font-bold mb-3">Plan your shipment around UK port conditions</h2><p>Compare routes and clearance before you book: <a href="/routes/china-to-uk/">China to UK shipping</a>, <a href="/routes/pakistan-to-uk/">Pakistan to UK shipping</a>, <a href="/routes/india-to-uk/">India to UK shipping</a> and <a href="/services/customs-clearance/">UK customs clearance</a>. Each route page lets you request an itemised quote with customs and delivery itemised separately.</p></div></section></main>
+    <section className="py-10"><div className="container mx-auto px-4"><h2 className="text-2xl font-bold mb-3">Plan your shipment around UK port conditions</h2><p>Compare routes and clearance before you book: <a href="/routes/china-to-uk/">China to UK shipping</a>, <a href="/routes/pakistan-to-uk/">Pakistan to UK shipping</a>, <a href="/routes/india-to-uk/">India to UK shipping</a> , <a href="/routes/germany-to-uk/">Germany to UK freight</a>, <a href="/routes/usa-to-uk/">USA to UK shipping</a>, <a href="/routes/vietnam-to-uk/">Vietnam to UK freight</a>, <a href="/routes/france-to-uk/">France to UK freight</a> and <a href="/services/customs-clearance/">UK customs clearance</a>. Each route page lets you request an itemised quote with customs and delivery itemised separately.</p></div></section></main>
   );
 }
