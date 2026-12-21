@@ -39,6 +39,7 @@
   <url><loc>https://www.carrgo.co.uk/news/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/news/methodology-sources-corrections/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/news/uk-freight-update-2026-12-21/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.carrgo.co.uk/news/uk-ireland-port-inbound-data-2026-12-18/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/ports/belfast/</loc><lastmod>2026-09-14</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/ports/bristol/</loc><lastmod>2026-09-14</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/ports/cork/</loc><lastmod>2026-09-14</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -121,5 +122,4 @@
   <url><loc>https://www.carrgo.co.uk/tools/uk-import-cost-tracker/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.carrgo.co.uk/tools/woocommerce-uk-import-readiness-plugin/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://www.carrgo.co.uk/resources/uk-port-congestion-report/2026-12-16/</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.carrgo.co.uk/news/uk-ireland-port-inbound-data-2026-12-18/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-</urlset>
+  </urlset>
