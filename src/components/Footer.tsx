@@ -61,6 +61,8 @@ const legal = [
 ];
 
 const resources: { label: string; to: string; staticPage?: boolean }[] = [
+  { label: 'Freight News', to: '/news/', staticPage: true },
+  { label: 'Press & Citations', to: '/press/', staticPage: true },
   { label: 'Port Intelligence', to: '/resources/port-congestion-tracker' },
   { label: 'Shipping Guides', to: '/resources/shipping-guides' },
   { label: 'Container Size Guide', to: '/resources/container-size-guide' },
