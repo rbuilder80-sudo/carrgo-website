@@ -1246,8 +1246,8 @@ ROUTES = {
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     },
     "/resources/post-brexit-customs-guide": {
-        "title": "UK Customs Clearance Guide | Post-Brexit | Carrgo",
-        "description": "UK import customs clearance guide for 2026: EORI numbers, commodity codes, CDS declarations, rules of origin, duty, VAT and document checks.",
+        "title": "Post-Brexit Customs Changes for UK Importers | Carrgo",
+        "description": "What changed for UK importers after Brexit: EORI, CDS declarations, rules of origin, duty and VAT checks, and where delays still happen.",
         "keywords": "uk import customs clearance guide, post brexit customs guide, uk import rules 2026, eori number, commodity code, customs declaration service, import duty vat",
         "canonical": "https://www.carrgo.co.uk/resources/post-brexit-customs-guide",
         "h1": "UK Import Customs Clearance Guide — Post-Brexit Rules",
@@ -2416,8 +2416,10 @@ def build_html(route, meta, base_html, is_404=False):
         html = html.replace('src="./assets/', f'src="{prefix}assets/')
         html = html.replace('href="./assets/', f'href="{prefix}assets/')
     
-    # Add noscript static content for SEO
-    noscript = f'''<noscript>
+    # Prerender-lite (22 Dec 2026): static content inside #root so non-rendering
+    # crawlers index it; React createRoot clears the container on mount, and
+    # no-JS visitors still see the content. Do NOT wrap in <noscript> only.
+    noscript = f'''<div id="root">
 <div style="max-width:800px;margin:40px auto;padding:20px;font-family:system-ui,sans-serif;line-height:1.6">
 <h1>{h1}</h1>
 <p>{description}</p>
@@ -2427,10 +2429,10 @@ def build_html(route, meta, base_html, is_404=False):
 <p><strong>Who we help:</strong> UK importers, exporters, procurement managers, logistics managers, manufacturers, ecommerce businesses, Amazon FBA sellers, wholesalers, retailers, and customs-clearance customers.</p>
 <p><strong>Services:</strong> <a href="https://www.carrgo.co.uk/services/sea-freight/">Sea Freight</a> | <a href="https://www.carrgo.co.uk/services/air-freight/">Air Freight</a> | <a href="https://www.carrgo.co.uk/services/road-freight/">Road Freight</a> | <a href="https://www.carrgo.co.uk/services/customs-clearance/">Customs Clearance</a> | <a href="https://www.carrgo.co.uk/resources/port-congestion-tracker/">Port Tracker</a></p>
 </div>
-</noscript>
+</div>
 '''
     
-    html = html.replace('<div id="root"></div>', noscript + '<div id="root"></div>')
+    html = html.replace('<div id="root"></div>', noscript)
     
     return html
 

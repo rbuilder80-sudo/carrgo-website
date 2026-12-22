@@ -74,8 +74,8 @@ export default function PostBrexit() {
   return (
     <>
       <Seo
-        title="UK Customs Clearance Guide | Post-Brexit | Carrgo"
-        description="UK import customs clearance guide for 2026: EORI numbers, commodity codes, CDS declarations, rules of origin, duty, VAT and document checks."
+        title="Post-Brexit Customs Changes for UK Importers | Carrgo"
+        description="What changed for UK importers after Brexit: EORI, CDS declarations, rules of origin, duty and VAT checks, and where delays still happen."
         keywords="uk import customs clearance guide, post brexit customs guide, uk import rules 2026, eori number, commodity code, customs declaration service, import duty vat"
         ogUrl="https://www.carrgo.co.uk/resources/post-brexit-customs-guide"
         canonical="https://www.carrgo.co.uk/resources/post-brexit-customs-guide"
