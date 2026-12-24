@@ -2158,6 +2158,39 @@ def apply_cannibalisation_passages(output_dir):
             html_text=html_text.replace("</body>",block+"</body>",1)
         page.write_text(html_text); print("bridge links applied",slug)
 
+    # Bridges A/C/D + P1 dated-report/archive fixes (approved 24 Dec 2026, idempotent)
+    _a='<section aria-labelledby="customs-by-route"><h2 id="customs-by-route">Customs readiness by shipping route</h2><p>The clearance process above applies to every import; what changes by origin is mode, collection and document readiness. See route-specific guidance for <a href="/routes/china-to-uk/">shipping from China to the UK</a>, <a href="/routes/vietnam-to-uk/">shipping from Vietnam to the UK</a>, <a href="/routes/france-to-uk/">shipping from France to the UK</a>, <a href="/routes/germany-to-uk/">shipping from Germany to the UK</a> and <a href="/routes/usa-to-uk/">shipping from the USA to the UK</a>, or compare all origins on the <a href="/routes/">freight routes hub</a>.</p></section>'
+    _c='<section aria-labelledby="congestion-route-planning"><h2 id="congestion-route-planning">Using dated port evidence in route planning</h2><p>Check the date shown above before using this evidence to plan a shipment; unknown does not mean normal operations. Route pages explain arrival-port checks for <a href="/routes/china-to-uk/">China to UK</a>, <a href="/routes/vietnam-to-uk/">Vietnam to UK</a>, <a href="/routes/france-to-uk/">France to UK</a>, <a href="/routes/germany-to-uk/">Germany to UK</a> and <a href="/routes/usa-to-uk/">USA to UK</a> freight. Confirm the arrival port and delivery plan in a <a href="/get-a-quote/">shipment-specific quote</a>.</p></section>'
+    _d='<section aria-labelledby="report-route-planning"><h2 id="report-route-planning">Planning a shipment from this dated report</h2><p>This report is a dated snapshot for the edition shown above. For arrival-port and delivery planning by origin, see <a href="/routes/china-to-uk/">China to UK</a>, <a href="/routes/vietnam-to-uk/">Vietnam to UK</a>, <a href="/routes/france-to-uk/">France to UK</a>, <a href="/routes/germany-to-uk/">Germany to UK</a> and <a href="/routes/usa-to-uk/">USA to UK</a>, and check the <a href="/resources/port-congestion-tracker/">dated port evidence tracker</a> for methodology and limitations.</p></section>'
+    _orphans=["2026-09-11","2026-09-18","2026-09-25","2026-10-09","2026-10-16","2026-10-23","2026-10-30"]
+    _arch='<section aria-labelledby="archive-earlier-editions"><h2 id="archive-earlier-editions">Earlier dated editions</h2><ul>'+''.join(f'<li><a href="/resources/uk-port-congestion-report/{d}/">UK port congestion report — {d} edition</a></li>' for d in _orphans)+'</ul></section>'
+    for _rel,_block,_marker,_anchor in [
+        ("guides/customs-clearance/index.html",_a,"customs-by-route","<h2>Related Guides</h2>"),
+        ("resources/port-congestion-tracker/index.html",_c,"congestion-route-planning",'<p><a href="/data/port-evidence/2026-10-30.json">'),
+        ("resources/uk-port-congestion-report/index.html",_d,"report-route-planning",None),
+        ("resources/uk-port-congestion-report/archive/index.html",_arch,"archive-earlier-editions",None),
+    ]:
+        _page=output_dir/_rel
+        if not _page.exists(): continue
+        _html=_page.read_text(encoding="utf-8",errors="ignore")
+        if _rel.endswith("uk-port-congestion-report/index.html"):
+            _html=_html.replace("UK Port Congestion Report — Live Weekly Data | Carrgo","UK Port Congestion Report — Weekly Data, 23 Dec 2026 | Carrgo")
+            _html=_html.replace("Live congestion data for 17 UK and Ireland ports on 2026-12-23.","Dated weekly snapshot for 17 UK and Ireland ports on 2026-12-23, checked that date; not live conditions.")
+            _html=_html.replace("<h2>Live data and related tools</h2>","<h2>Dated data and related tools</h2>")
+            _html=_html.replace("For live figures that update continuously:","For the dated evidence tracker and methodology:")
+            _html=_html.replace(">Live port congestion tracker</a>",">Dated port evidence tracker</a>")
+            if "Methodology:" not in _html:
+                _html=_html.replace("Average health score:</strong> 77.4 / 100","Average health score:</strong> 77.4 / 100. Methodology: 0-100 composite of vessels waiting, berth utilisation and average waiting time for the 2026-12-23 edition; dated snapshot, not live conditions (see How the health score is calculated below).")
+        if _rel.endswith("archive/index.html"):
+            _html=_html.replace("<h2>Live data and tools</h2>","<h2>Dated data and tools</h2>").replace(">Live tracker</a>",">Dated tracker</a>")
+            if all(d in _html for d in _orphans): _marker=None
+        if _marker and _marker not in _html:
+            if _anchor and _anchor in _html: _html=_html.replace(_anchor,_block+_anchor,1)
+            elif "</main>" in _html: _html=_html.replace("</main>",_block+"</main>",1)
+            elif "</body>" in _html: _html=_html.replace("</body>",_block+"</body>",1)
+        _page.write_text(_html,encoding="utf-8"); print("bridges/P1 applied",_rel)
+
+
 def build_redirect_html(source_route, target_route, target_meta):
     """Create a GitHub Pages-compatible redirect page for legacy URLs."""
 
