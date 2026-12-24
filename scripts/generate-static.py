@@ -35,6 +35,7 @@ ROUTES = {
 <p><a href="https://www.carrgo.co.uk/cargo-shipping-company/">Compare cargo shipping company services</a> before you request a quote.</p>
 <p>Compare <a href="https://www.carrgo.co.uk/services/air-freight/">door-to-door air freight</a>, <a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK shipping</a> and <a href="https://www.carrgo.co.uk/routes/turkey-to-uk/">Turkey to UK freight</a> for your route and delivery requirements.</p>
 <p data-bridge-release="2026-12-21">Shipping from Europe or further afield? Compare <a href="/routes/germany-to-uk/">Germany to UK road and sea freight</a>, <a href="/routes/usa-to-uk/">USA to UK shipping</a>, <a href="/routes/vietnam-to-uk/">Vietnam to UK freight</a> and <a href="/routes/france-to-uk/">France to UK freight</a> for your origin, then check <a href="/services/customs-clearance/">UK customs clearance</a> before you book — port conditions, transit and clearance are planned together in one itemised quote.</p>
+<p>Browse all <a href="https://www.carrgo.co.uk/services/">freight services</a>, or read <a href="https://www.carrgo.co.uk/news/">Carrgo Freight News</a> for dated UK port, customs and freight updates with sources and methodology.</p>
 <p>New to importing? Start with the <a href="https://www.carrgo.co.uk/guides/">UK import guides</a>. North West businesses can see <a href="https://www.carrgo.co.uk/freight-forwarder-manchester/">freight forwarder Manchester</a> and <a href="https://www.carrgo.co.uk/customs-clearance-manchester/">customs clearance Manchester</a>, or browse the <a href="https://www.carrgo.co.uk/sitemap/">full sitemap</a>.</p>
 """,
         "ogImage": "https://www.carrgo.co.uk/og-image.png",
@@ -1515,6 +1516,23 @@ ROUTES = {
 <h2>What to include in your message</h2>
 <p>For a shipment-specific quote, include the origin and destination, a description of the goods, approximate weight and dimensions or pallet count, the Incoterm if agreed, and your cargo-ready date. For customs questions, include the commodity code if known and whether the goods are for Great Britain or Northern Ireland. That detail lets Carrgo itemise freight, customs scope and delivery charges instead of estimating from a headline rate.</p>
 <p>Compare <a href="https://www.carrgo.co.uk/services/">freight services</a>, <a href="https://www.carrgo.co.uk/routes/">shipping routes to and from the UK</a> and <a href="https://www.carrgo.co.uk/services/customs-clearance/">UK customs clearance</a> before you get in touch.</p>
+<h2>Quote form</h2>
+<p>Send the basics below, or email <a href="mailto:support@carrgo.co.uk">support@carrgo.co.uk</a>. Carrgo will ask for any extra shipment details after your enquiry arrives.</p>
+<form data-static-quote-form action="https://formsubmit.co/support@carrgo.co.uk" method="POST">
+<input type="hidden" name="_subject" value="New Freight Quote Enquiry - Carrgo Website">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="source_page" value="/contact/">
+<p><label>Origin <input name="origin" required placeholder="City, country or supplier"></label></p>
+<p><label>Destination <input name="destination" required placeholder="UK address, city or port"></label></p>
+<p><label>Goods <input name="goods" required placeholder="Furniture, cartons, machinery"></label></p>
+<p><label>Approximate weight / volume <input name="weight_volume" required placeholder="600 kg / 4 CBM"></label></p>
+<p><label>Dimensions <input name="dimensions" placeholder="Pallet/carton size or I am not sure"></label></p>
+<p><label>Name <input name="name" required autocomplete="name"></label></p>
+<p><label>Email <input name="email" type="email" required autocomplete="email"></label></p>
+<p><label>Phone <input name="phone" type="tel" autocomplete="tel"></label></p>
+<p><button type="submit">Request a freight quote</button></p>
+</form>
 """
     },
     "/get-a-quote": {
@@ -1536,6 +1554,23 @@ ROUTES = {
 <li>Timing: cargo-ready date and any delivery deadline</li>
 </ul>
 <p>Not sure of the dimensions or equipment type yet? Say so in the form and Carrgo will quote on the information available, then confirm before booking. Compare <a href="https://www.carrgo.co.uk/services/sea-freight/">sea freight</a>, <a href="https://www.carrgo.co.uk/services/air-freight/">air freight</a>, <a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK shipping</a> and <a href="https://www.carrgo.co.uk/services/ddp-shipping-uk/">DDP versus DAP</a>, or email <a href="mailto:support@carrgo.co.uk">support@carrgo.co.uk</a>.</p>
+<h2>Quote form</h2>
+<p>Send the basics below, or email <a href="mailto:support@carrgo.co.uk">support@carrgo.co.uk</a>. Carrgo will ask for any extra shipment details after your enquiry arrives.</p>
+<form data-static-quote-form action="https://formsubmit.co/support@carrgo.co.uk" method="POST">
+<input type="hidden" name="_subject" value="New Freight Quote Enquiry - Carrgo Website">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="source_page" value="/get-a-quote/">
+<p><label>Origin <input name="origin" required placeholder="City, country or supplier"></label></p>
+<p><label>Destination <input name="destination" required placeholder="UK address, city or port"></label></p>
+<p><label>Goods <input name="goods" required placeholder="Furniture, cartons, machinery"></label></p>
+<p><label>Approximate weight / volume <input name="weight_volume" required placeholder="600 kg / 4 CBM"></label></p>
+<p><label>Dimensions <input name="dimensions" placeholder="Pallet/carton size or I am not sure"></label></p>
+<p><label>Name <input name="name" required autocomplete="name"></label></p>
+<p><label>Email <input name="email" type="email" required autocomplete="email"></label></p>
+<p><label>Phone <input name="phone" type="tel" autocomplete="tel"></label></p>
+<p><button type="submit">Request a freight quote</button></p>
+</form>
 """
     },
     "/squarespace-import-duties-ddp-tariff-uk-sellers": {
@@ -2189,6 +2224,92 @@ def apply_cannibalisation_passages(output_dir):
             elif "</main>" in _html: _html=_html.replace("</main>",_block+"</main>",1)
             elif "</body>" in _html: _html=_html.replace("</body>",_block+"</body>",1)
         _page.write_text(_html,encoding="utf-8"); print("bridges/P1 applied",_rel)
+
+
+    # Approved 24 Dec 2026 items 2+4 (idempotent): stale 16 Dec edition
+    # noindex/canonical, authority-page quote links, blog bridges, and
+    # Organization/Breadcrumb schema completion (WebSite home-only).
+    _org = {"@context": "https://schema.org", "@type": "Organization",
+            "name": "Carrgo Freight Solutions", "url": "https://www.carrgo.co.uk/",
+            "logo": "https://www.carrgo.co.uk/logo-192x192.png",
+            "email": "support@carrgo.co.uk"}
+    _quote_cta = ('<section data-quote-cta="authority"><h2>Planning a shipment?</h2>'
+        '<p>Reading Carrgo\'s dated port and customs updates is free. If you are moving cargo, '
+        '<a href="/get-a-quote/">request a shipment-specific freight quote</a> with the origin, '
+        'destination, goods and approximate weight or volume, or <a href="/contact/">contact Carrgo</a> '
+        'about customs and shipment planning.</p></section>')
+    _blog_bridge = ('<section data-blog-bridge="1"><h2>Plan your shipment</h2>'
+        '<p>Compare <a href="/routes/china-to-uk/">China to UK shipping</a>, check '
+        '<a href="/services/customs-clearance/">UK customs clearance</a> and the dated '
+        '<a href="/resources/port-congestion-tracker/">UK port evidence tracker</a>, then '
+        '<a href="/get-a-quote/">request a shipment-specific quote</a> or '
+        '<a href="/contact/">contact Carrgo</a> with your route, goods, weight or volume and timing.</p></section>')
+    for _page in sorted(output_dir.rglob("*.html")):
+        if _page.name == "404.html":
+            continue
+        _rel = _page.relative_to(output_dir).as_posix()
+        _html = _page.read_text(encoding="utf-8", errors="ignore")
+        _orig = _html
+        if re.search(r'<meta http-equiv="refresh"|<h1>Redirecting</h1>|Redirecting to', _html, re.I):
+            continue
+        # Item 2: stale 16 Dec score edition -> noindex + canonical to main report
+        if _rel == "resources/uk-port-congestion-report/2026-12-16/index.html":
+            _html = re.sub(r'<meta name="robots" content="[^"]*"\s*/?>',
+                           '<meta name="robots" content="noindex, follow" />', _html, count=1, flags=re.I)
+            if 'name="robots"' not in _html:
+                _html = _html.replace("</head>", '<meta name="robots" content="noindex, follow" /></head>', 1)
+            _html = re.sub(r'(<link rel="canonical" href=")[^"]+(")',
+                           r'\g<1>https://www.carrgo.co.uk/resources/uk-port-congestion-report/\g<2>', _html, count=1)
+            _html = re.sub(r'(<meta property="og:url" content=")[^"]+(")',
+                           r'\g<1>https://www.carrgo.co.uk/resources/uk-port-congestion-report/\g<2>', _html, count=1)
+            if "data-stale-edition-note" not in _html:
+                _note = ('<p data-stale-edition-note="2026-12-16"><strong>Superseded edition:</strong> '
+                         'this 16 December 2026 score edition is kept as a record only and is not the current '
+                         'methodology. See the <a href="/resources/uk-port-congestion-report/">current UK port '
+                         'congestion report</a> and the <a href="/resources/port-congestion-tracker/">dated port '
+                         'evidence tracker</a> for the latest dated evidence and limitations.</p>')
+                _html = _html.replace("</main>", _note + "</main>", 1) if "</main>" in _html else _html.replace("</body>", _note + "</body>", 1)
+        _robots = re.search(r'<meta name="robots" content="([^"]*)"', _html, re.I)
+        if _robots and "noindex" in _robots.group(1).lower():
+            if _html != _orig:
+                _page.write_text(_html, encoding="utf-8"); print("approved234 applied", _rel)
+            continue
+        # Item 4a: authority pages get a quote link
+        if _rel in ("news/index.html", "news/methodology-sources-corrections/index.html",
+                    "news/uk-freight-update-2026-12-21/index.html", "press/index.html"):
+            if "data-quote-cta" not in _html and "/get-a-quote/" not in _html:
+                _html = _html.replace("</main>", _quote_cta + "</main>", 1) if "</main>" in _html else _html.replace("</body>", _quote_cta + "</body>", 1)
+        # Item 4b: blog isolation bridges (contact + route/service/tracker/quote)
+        if _rel.startswith("blog/") and _rel != "blog/index.html" and "data-blog-bridge" not in _html:
+            _html = _html.replace("</main>", _blog_bridge + "</main>", 1) if "</main>" in _html else _html.replace("</body>", _blog_bridge + "</body>", 1)
+        # Item 4c: schema completion
+        if _rel != "index.html":
+            def _drop_website(m):
+                try:
+                    _d = json.loads(m.group(1))
+                except Exception:
+                    return m.group(0)
+                return "" if isinstance(_d, dict) and _d.get("@type") == "WebSite" else m.group(0)
+            _html = re.sub(r'<script type="application/ld\+json">(.*?)</script>', _drop_website, _html, flags=re.S)
+        _add = ""
+        if '"Organization"' not in _html:
+            _add += '<script type="application/ld+json">' + json.dumps(_org, ensure_ascii=False) + '</script>'
+        if '"BreadcrumbList"' not in _html and _rel != "index.html":
+            _parts = [p for p in _rel.replace("/index.html", "").replace(".html", "").split("/") if p]
+            _items = [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.carrgo.co.uk/"}]
+            _cum = ""
+            for _i, _part in enumerate(_parts, start=2):
+                _cum += "/" + _part
+                _items.append({"@type": "ListItem", "position": _i,
+                               "name": _part.replace("-", " ").title(),
+                               "item": normalize_page_url("https://www.carrgo.co.uk" + _cum)})
+            _add += '<script type="application/ld+json">' + json.dumps(
+                {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": _items},
+                ensure_ascii=False) + '</script>'
+        if _add and "</head>" in _html:
+            _html = _html.replace("</head>", _add + "</head>", 1)
+        if _html != _orig:
+            _page.write_text(_html, encoding="utf-8"); print("approved234 applied", _rel)
 
 
 def build_redirect_html(source_route, target_route, target_meta):
