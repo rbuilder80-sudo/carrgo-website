@@ -147,7 +147,7 @@ Temperature-controlled shipping for medical supplies and pharmaceuticals.
 Dated primary-source operating notices for 17 UK and Ireland ports. Unverified waiting times, queues, scores and forecasts are shown as unknown; do not treat this as live status.
 
 ### [UK Port Congestion Report](https://www.carrgo.co.uk/resources/uk-port-congestion-report/)
-Dated evidence-led port reports. Latest report in this list: 30 October 2026. Archive: https://www.carrgo.co.uk/resources/uk-port-congestion-report/archive/
+Dated port reports. Latest edition: 23 December 2026 (https://www.carrgo.co.uk/resources/uk-port-congestion-report/2026-12-23/). Archive: https://www.carrgo.co.uk/resources/uk-port-congestion-report/archive/ For citable data use the corrected 18 December 2026 inbound-vessels dataset (https://www.carrgo.co.uk/news/uk-ireland-port-inbound-data-2026-12-18/): an inbound-vessel count is not congestion, a queue or a waiting-time measure, and ports must not be ranked by it. The 16 December 2026 edition is superseded (noindex, canonical to the current report); do not cite its health scores.
 
 ### [Port Comparison Tool](https://www.carrgo.co.uk/tools/port-comparison)
 Legacy comparison page. Its numerical health scores, wait times and forecasts are not currently backed by timestamped primary measurements; use the evidence tracker instead.
