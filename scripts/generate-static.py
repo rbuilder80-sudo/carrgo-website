@@ -24,7 +24,7 @@ def normalize_page_url(url):
 ROUTES = {
     "/": {
         "title": "UK Freight Forwarder | Sea, Air & Customs Quotes | Carrgo",
-        "description": "UK freight forwarder for sea, air and door-to-door imports via Felixstowe, Southampton and London Gateway — itemised quote with customs and delivery.",
+        "description": "UK freight forwarder: sea, air and door-to-door imports with customs, delivery and dated UK port evidence. Get an itemised quote.",
         "keywords": "cargo services uk, freight forwarder uk, freight forwarding company uk, shipping and cargo services, cargo transportation, cargo logistics, cargo freight forwarding, cargo forwarder, cargo shippers, cargo shipping company, freight forwarder near me, shipping company uk, logistics company, freight company, customs clearance agents uk, import shipping uk, export shipping uk, freight quote uk, manchester freight",
         "canonical": "https://www.carrgo.co.uk/",
         "h1": "UK Cargo Services, Shipping and Freight Forwarding",
@@ -35,7 +35,7 @@ ROUTES = {
 <p><a href="https://www.carrgo.co.uk/cargo-shipping-company/">Compare cargo shipping company services</a> before you request a quote.</p>
 <p>Compare <a href="https://www.carrgo.co.uk/services/air-freight/">door-to-door air freight</a>, <a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK shipping</a> and <a href="https://www.carrgo.co.uk/routes/turkey-to-uk/">Turkey to UK freight</a> for your route and delivery requirements.</p>
 <p data-bridge-release="2026-12-21">Shipping from Europe or further afield? Compare <a href="/routes/germany-to-uk/">Germany to UK road and sea freight</a>, <a href="/routes/usa-to-uk/">USA to UK shipping</a>, <a href="/routes/vietnam-to-uk/">Vietnam to UK freight</a> and <a href="/routes/france-to-uk/">France to UK freight</a> for your origin, then check <a href="/services/customs-clearance/">UK customs clearance</a> before you book — port conditions, transit and clearance are planned together in one itemised quote.</p>
-<p>Browse all <a href="https://www.carrgo.co.uk/services/">freight services</a>, or read <a href="https://www.carrgo.co.uk/news/">Carrgo Freight News</a> for dated UK port, customs and freight updates with sources and methodology.</p>
+<p>Before you book, check the dated <a href="/resources/uk-port-congestion-report/">UK port congestion report (18 Dec 2026)</a> and <a href="/resources/port-congestion-tracker/">UK port evidence tracker</a>, then read the <a href="/guides/customs-clearance/">UK customs clearance guide</a>. Browse all <a href="https://www.carrgo.co.uk/services/">freight services</a>, or read <a href="https://www.carrgo.co.uk/news/">Carrgo Freight News</a> for dated updates with sources and methodology.</p>
 <p>New to importing? Start with the <a href="https://www.carrgo.co.uk/guides/">UK import guides</a>. North West businesses can see <a href="https://www.carrgo.co.uk/freight-forwarder-manchester/">freight forwarder Manchester</a> and <a href="https://www.carrgo.co.uk/customs-clearance-manchester/">customs clearance Manchester</a>, or browse the <a href="https://www.carrgo.co.uk/sitemap/">full sitemap</a>.</p>
 """,
         "ogImage": "https://www.carrgo.co.uk/og-image.png",
@@ -2788,6 +2788,31 @@ def build_html(route, meta, base_html, is_404=False):
     return html
 
 
+def apply_ctr_citation_20261225(output_dir):
+    """Approved SEO-006/031/033 (25 Dec 2026, idempotent): CTR title for
+    congestion report + citable DOI block on dataset/tracker pages.
+    Own distribution only; not an independent citation claim."""
+    report = output_dir / "resources/uk-port-congestion-report/index.html"
+    if report.exists():
+        h = report.read_text(encoding="utf-8", errors="ignore")
+        h = h.replace("<title>UK Port Congestion Report | Carrgo</title>",
+                      "<title>UK Port Congestion Report 18 Dec 2026 | 17 Ports | Carrgo</title>")
+        report.write_text(h, encoding="utf-8")
+    cite = ('<section data-cite-dataset="2026-12-18"><h2>Cite this dataset</h2>'
+            '<p>UK and Ireland ports: inbound vessels observed, 18 December 2026. '
+            'Figshare DOI: <a href="https://doi.org/10.6084/m9.figshare.35491909">10.6084/m9.figshare.35491909</a>. '
+            'Zenodo DOI: <a href="https://doi.org/10.5281/zenodo.25627250">10.5281/zenodo.25627250</a>. '
+            'CC BY 4.0. Dated snapshot checked 18 Dec 2026; inbound vessels observed is not a congestion score.</p></section>')
+    for rel in ("news/uk-ireland-port-inbound-data-2026-12-18/index.html",
+                "resources/port-congestion-tracker/index.html"):
+        page = output_dir / rel
+        if not page.exists(): continue
+        h = page.read_text(encoding="utf-8", errors="ignore")
+        if "data-cite-dataset" in h: continue
+        h = h.replace("</main>", cite + "</main>", 1) if "</main>" in h else h.replace("</body>", cite + "</body>", 1)
+        page.write_text(h, encoding="utf-8"); print("ctr/citation applied", rel)
+
+
 def main():
     """Generate all static files and push to gh-pages."""
     
@@ -2906,6 +2931,7 @@ def main():
     fix_preserved_static_pages(gh_pages_dir)
     apply_cannibalisation_passages(gh_pages_dir)
     apply_package_b_and_christmas(gh_pages_dir)
+    apply_ctr_citation_20261225(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
