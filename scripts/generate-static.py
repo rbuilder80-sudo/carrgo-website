@@ -2314,6 +2314,182 @@ def apply_cannibalisation_passages(output_dir):
             _page.write_text(_html, encoding="utf-8"); print("approved234 applied", _rel)
 
 
+def apply_package_b_and_christmas(output_dir):
+    """Approved 25 Dec 2026 (idempotent): congestion trust labelling
+    (Package B) + Christmas/New Year terminal explainer box.
+
+    Scores in the 23 Dec 2026 edition are Carrgo estimates pending
+    vessel-data verification scheduled for 28 Dec 2026 and must not be
+    cited yet. The suggested citation uses the page canonical exactly
+    (https://www.carrgo.co.uk/resources/uk-port-congestion-report/).
+    """
+    christmas = (
+        '<section data-christmas-terminal-update="2026-12-25" '
+        'aria-labelledby="christmas-terminal-update">'
+        '<h2 id="christmas-terminal-update">Christmas and New Year terminal '
+        'closures &mdash; checked 25 December 2026</h2>'
+        '<p><strong>Developing &mdash; check with your terminal and carrier '
+        'before travelling or booking:</strong> holiday opening times can '
+        'change, and landside and shipside hours differ by terminal. This is '
+        'a dated summary of carrier notices, not a statement of live '
+        'conditions and not a congestion score.</p><ul>'
+        '<li><strong>CMA CGM UK</strong> (notice dated 25 November 2026, '
+        'checked 25 December 2026): most UK and Ireland ports and terminals '
+        'close early on Christmas Eve (24 December) and New Year&rsquo;s Eve '
+        '(31 December), with closing times varying by location; terminals '
+        'are closed on 25 and 26 December and on 1 January, reopening at '
+        'the times in CMA CGM&rsquo;s table. '
+        '<a href="https://www.cma-cgm.com/local/united-kingdom/news/329/'
+        'port-amp-terminal-opening-times-christmas-and-new-year-2026-" '
+        'rel="noopener">CMA CGM: Port &amp; Terminal Opening Times &ndash; '
+        'Christmas and New Year 2026</a>.</li>'
+        '<li><strong>Maersk</strong> (advisory dated 14 December 2026, '
+        'checked 25 December 2026): London Gateway, Tilbury and Southampton '
+        'were closed for Maersk dry empty-container returns, with empty '
+        'storage at southern ports and depots almost exhausted. Reefer '
+        'returns were stated to be unaffected at Southampton Port, London '
+        'Gateway Pentalver and Felixstowe Pentalver; limited dry acceptance '
+        'by size and type was listed at some alternative locations, and '
+        'hauliers were encouraged to send dry empties to Liverpool where '
+        'possible. No reopening date was stated in that notice. '
+        '<a href="https://www.maersk.com/news/articles/2026/12/14/'
+        'empty-container-storage-capacity" rel="noopener">Maersk: Empty '
+        'Container Storage Capacity, 14 December 2026</a>.</li></ul>'
+        '<p><strong>What to check before dispatch:</strong> confirm the '
+        'collection or delivery booking and terminal hours, the agreed '
+        'empty-return depot and whether it accepts your container size and '
+        'type, and your free-time and demurrage/detention position with the '
+        'carrier in writing &mdash; a closure notice is not by itself a '
+        'waiver of charges. Re-check both sources above before relying on '
+        'them, as holiday arrangements change quickly.</p></section>'
+    )
+
+    # --- Congestion report: Package B trust labelling ---
+    report = output_dir / "resources/uk-port-congestion-report/index.html"
+    if report.exists():
+        html = report.read_text(encoding="utf-8", errors="ignore")
+        orig = html
+        meta = ("Dated snapshot, 17 UK and Ireland ports, 23 Dec 2026; not "
+                "live conditions. Scores are estimates pending vessel-data "
+                "verification 28 Dec \u2014 do not cite yet.")
+        # Meta/OG: drop the free-to-cite invitation for unverified scores.
+        html = re.sub(r'(<meta name="description" content=")[^"]*(")',
+                      r"\g<1>" + meta + r"\g<2>", html, count=1)
+        html = re.sub(r'(<meta property="og:description" content=")[^"]*(")',
+                      r"\g<1>" + meta + r"\g<2>", html, count=1)
+        reps = [
+            # Schema: soften + dateModified for the labelling update.
+            ('"description": "Health scores, vessel queues, berth utilisation and waiting times for 17 UK and Ireland ports, published by Carrgo Freight Solutions."',
+             '"description": "Estimated health scores, vessel queues, berth utilisation and waiting times for 17 UK and Ireland ports (23 Dec 2026 edition), published by Carrgo Freight Solutions. Scores are Carrgo estimates pending vessel-data verification on 28 Dec 2026 and should not be cited yet."'),
+            ('"dateModified": "2026-12-23"', '"dateModified": "2026-12-25"'),
+            ('"license": "https://creativecommons.org/licenses/by/4.0/", ', ''),
+            ('"description": "0-100 composite of vessel queue, berth utilisation and waiting time."',
+             '"description": "0-100 Carrgo estimate from vessel queue, berth utilisation and waiting time; pending vessel-data verification on 28 Dec 2026, do not cite yet."'),
+            # FAQ schema: no right-now/currently, no cite-yes.
+            ('"name": "Which UK port is most congested right now?"',
+             '"name": "Which UK port had the lowest estimated score in the 23 December 2026 edition?"'),
+            ('"text": "As of 2026-12-23, Grangemouth is the most congested UK or Ireland port tracked by Carrgo, with a health score of 42 out of 100, 6 vessels waiting and typical waits of 4-6 days."',
+             '"text": "In the 23 December 2026 edition, Grangemouth had the lowest estimated Carrgo score, 42 out of 100. Scores are Carrgo estimates pending vessel-data verification on 28 December 2026 and should not be cited yet; this is not a statement of conditions today."'),
+            ('"text": "Holyhead currently has the best conditions, scoring 90 out of 100 with waits of 0-1 days."',
+             '"text": "In the 23 December 2026 edition, Holyhead had the highest estimated Carrgo score, 90 out of 100. Scores are estimates pending vessel-data verification on 28 December 2026 and should not be cited yet."'),
+            ('"text": "The health score is a 0-100 composite of vessels waiting, berth utilisation and average waiting time. Above 75 is normal, 50-74 is moderate, and below 50 indicates congestion."',
+             '"text": "The health score is a 0-100 Carrgo estimate based on vessels waiting, berth utilisation and average waiting time for the dated edition. Above 75 is treated as normal, 50-74 as moderate, and below 50 as congested. Scores are pending vessel-data verification on 28 December 2026."'),
+            ('"text": "Yes. This dataset is free to cite and republish with attribution to Carrgo Freight Solutions and a link to carrgo.co.uk."',
+             '"text": "Not yet for the scores. The 23 December 2026 scores are Carrgo estimates pending vessel-data verification on 28 December 2026, so please do not cite or republish the scores, waits or queues until Carrgo confirms verification. You may link to the report page itself, with its date, at https://www.carrgo.co.uk/resources/uk-port-congestion-report/"'),
+            # Visible meta line + headings + answer.
+            ('<strong>Free to cite with attribution</strong>',
+             '<strong>Scores are Carrgo estimates &mdash; do not cite yet</strong>'),
+            ('<h2>Which UK port is most congested right now?</h2>',
+             '<h2>Which UK port had the lowest estimated score in this edition?</h2>'),
+            ('As of 2026-12-23, Carrgo tracks 17 UK and Ireland ports with an average health score of 77.4 out of 100. Grangemouth is the most congested at 42, with waits of 4-6 days. Holyhead is clearest at 90.',
+             'Estimated figures for the 2026-12-23 edition (pending vessel-data verification on 28 December 2026 &mdash; do not cite yet): across 17 UK and Ireland ports the average estimated health score was 77.4 out of 100. Grangemouth had the lowest estimated score at 42; Holyhead had the highest at 90. This dated edition is not a statement of conditions today.'),
+            ('Source: Carrgo port intelligence.</caption>',
+             'Source: Carrgo estimates for this dated edition, pending vessel-data verification on 28 Dec 2026 &mdash; do not cite yet.</caption>'),
+            ('<th>Score now</th>', '<th>Score (23 Dec est.)</th>'),
+            ('Change in Carrgo port health score over the last 7 and 30 days.',
+             'Change in estimated Carrgo port health score over the last 7 and 30 days.'),
+            # Methodology: measured -> estimated inputs + limitation.
+            ('The Carrgo port health score is a 0-100 composite of three measured inputs:',
+             'The Carrgo port health score is a 0-100 estimate based on three inputs for the dated edition &mdash;'),
+            ('Book against current conditions rather than last quarter\'s assumptions.\n      Congestion at UK ports moves week to week, which is why this report is\n      republished weekly rather than left static.',
+             'Book against dated evidence and a fresh carrier/terminal check rather than last quarter\'s assumptions. Congestion at UK ports moves week to week, which is why this report is republished as dated editions rather than left static &mdash; and why the scores above should not be used as live conditions.'),
+            # Citation box: wait, canonical-exact suggested citation.
+            ('<h3 style="margin-top:0">Citation &amp; reuse licence</h3>',
+             '<h3 style="margin-top:0">Citation &amp; reuse &mdash; please wait for verification</h3>'),
+            ("""      <p>This dataset is published for public reference and is
+        <strong>free to cite, quote and republish with attribution</strong>
+        (CC BY 4.0). Journalists, analysts and other freight businesses are welcome
+        to use it.</p>""",
+             """      <p><strong>Please do not cite, quote or republish the scores,
+        waits or queues in this 23 December 2026 edition yet.</strong> They are
+        Carrgo estimates pending vessel-data verification scheduled for
+        28 December 2026. Carrgo will update this page once that verification
+        is complete; if the figures cannot be verified, this labelling stays
+        and the edition will be corrected or withdrawn. You may link to this
+        page itself, with its date, in the meantime.</p>"""),
+            ('<p><strong>Suggested citation:</strong><br>',
+             '<p><strong>Suggested citation for this page (not for the unverified scores):</strong><br>'),
+            ("""      <p><strong>Want the raw data?</strong> Every edition is published as open
+        CSV and JSON on GitHub:""",
+             """      <p><strong>Raw data:</strong> the same limitation applies to the
+        score fields in the CSV and JSON on GitHub &mdash; do not reuse them
+        until verification is confirmed:"""),
+            ('carrgo-uk-port-congestion-data</a> — machine-readable, versioned, and free\n        to use under the same licence.</p>',
+             'carrgo-uk-port-congestion-data</a>.</p>'),
+        ]
+        for old, new in reps:
+            html = html.replace(old, new)
+        if 'data-congestion-trust="package-b"' not in html:
+            trust = (
+                '<section data-congestion-trust="package-b" '
+                'aria-labelledby="congestion-trust"><h2 id="congestion-trust">'
+                'How to read these scores &mdash; estimates, pending '
+                'verification</h2><p><strong>The scores, waits, queues and '
+                'berth-use figures in this 23 December 2026 edition are '
+                'Carrgo estimates, not verified measurements.</strong> They '
+                'are pending vessel-data verification scheduled for '
+                '28 December 2026. Until Carrgo confirms that verification '
+                'on this page, treat the figures as indicative only and '
+                '<strong>do not cite or republish them</strong>. This is a '
+                'dated edition, not live conditions. For dated primary-source '
+                'notices and limitations, see the '
+                '<a href="/resources/port-congestion-tracker/">port evidence '
+                'tracker</a>.</p></section>'
+            )
+            anchor = '<h2>Which UK port had the lowest estimated score in this edition?</h2>'
+            html = html.replace(anchor, trust + anchor, 1) if anchor in html \
+                else html.replace('</body>', trust + '</body>', 1)
+        if 'data-christmas-terminal-update' not in html:
+            anchor = '<h2>What importers should do about it</h2>'
+            html = html.replace(anchor, christmas + anchor, 1) if anchor in html \
+                else html.replace('</body>', christmas + '</body>', 1)
+        if html != orig:
+            report.write_text(html, encoding="utf-8")
+            print("package B + Christmas applied: report")
+
+    # --- Tracker + news: Christmas box only (no scores cited) ---
+    for rel, anchor in (
+        ("resources/port-congestion-tracker/index.html",
+         '<h2>Methodology and limitations</h2>'),
+        ("news/index.html", '<h2>Original data series</h2>'),
+    ):
+        page = output_dir / rel
+        if not page.exists():
+            print("package B: missing", rel)
+            continue
+        html = page.read_text(encoding="utf-8", errors="ignore")
+        if 'data-christmas-terminal-update' in html:
+            continue
+        if anchor in html:
+            html = html.replace(anchor, christmas + anchor, 1)
+        elif '</main>' in html:
+            html = html.replace('</main>', christmas + '</main>', 1)
+        else:
+            html = html.replace('</body>', christmas + '</body>', 1)
+        page.write_text(html, encoding="utf-8")
+        print("Christmas box applied:", rel)
+
+
 def build_redirect_html(source_route, target_route, target_meta):
     """Create a GitHub Pages-compatible redirect page for legacy URLs."""
 
@@ -2711,6 +2887,7 @@ def main():
     
     fix_preserved_static_pages(gh_pages_dir)
     apply_cannibalisation_passages(gh_pages_dir)
+    apply_package_b_and_christmas(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
