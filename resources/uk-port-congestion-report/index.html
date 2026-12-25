@@ -1,189 +1,59 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>UK Port Congestion Report — Weekly Data, 23 Dec 2026 | Carrgo</title>
-    <meta name="description" content="Dated snapshot, 17 UK and Ireland ports, 23 Dec 2026; not live conditions. Scores are estimates pending vessel-data verification 28 Dec — do not cite yet." />
-    <link rel="canonical" href="https://www.carrgo.co.uk/resources/uk-port-congestion-report/" />
-    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta property="og:title" content="UK Port Congestion Report — Weekly Data, 23 Dec 2026 | Carrgo" />
-    <meta property="og:description" content="Dated snapshot, 17 UK and Ireland ports, 23 Dec 2026; not live conditions. Scores are estimates pending vessel-data verification 28 Dec — do not cite yet." />
-    <meta property="og:type" content="article" />
-    <meta property="og:url" content="https://www.carrgo.co.uk/resources/uk-port-congestion-report/" />
-    <meta property="og:site_name" content="Carrgo Freight Solutions" />
-    <meta property="og:locale" content="en_GB" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "UK & Ireland Port Congestion Report \u2014 2026-12-23", "description": "Estimated health scores, vessel queues, berth utilisation and waiting times for 17 UK and Ireland ports (23 Dec 2026 edition), published by Carrgo Freight Solutions. Scores are Carrgo estimates pending vessel-data verification on 28 Dec 2026 and should not be cited yet.", "url": "https://www.carrgo.co.uk/resources/uk-port-congestion-report/", "datePublished": "2026-12-23", "dateModified": "2026-12-25", "creativeWorkStatus": "Published", "isAccessibleForFree": true, "keywords": ["UK port congestion", "port delays", "vessel queue", "berth utilisation", "freight forwarding", "port health score"], "spatialCoverage": {"@type": "Place", "name": "United Kingdom and Ireland"}, "temporalCoverage": "2026-12-23", "variableMeasured": [{"@type": "PropertyValue", "name": "Health score", "description": "0-100 Carrgo estimate from vessel queue, berth utilisation and waiting time; pending vessel-data verification on 28 Dec 2026, do not cite yet."}, {"@type": "PropertyValue", "name": "Vessels waiting"}, {"@type": "PropertyValue", "name": "Berth utilisation", "unitText": "PERCENT"}, {"@type": "PropertyValue", "name": "Average waiting time"}], "creator": {"@type": "Organization", "name": "Carrgo Freight Solutions", "url": "https://www.carrgo.co.uk"}, "publisher": {"@type": "Organization", "name": "Carrgo Freight Solutions", "url": "https://www.carrgo.co.uk"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/rbuilder80-sudo/carrgo-uk-port-congestion-data/main/data/latest.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://raw.githubusercontent.com/rbuilder80-sudo/carrgo-uk-port-congestion-data/main/data/latest.json"}]}</script>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which UK port had the lowest estimated score in the 23 December 2026 edition?", "acceptedAnswer": {"@type": "Answer", "text": "In the 23 December 2026 edition, Grangemouth had the lowest estimated Carrgo score, 42 out of 100. Scores are Carrgo estimates pending vessel-data verification on 28 December 2026 and should not be cited yet; this is not a statement of conditions today."}}, {"@type": "Question", "name": "Which UK port has the shortest waiting time?", "acceptedAnswer": {"@type": "Answer", "text": "In the 23 December 2026 edition, Holyhead had the highest estimated Carrgo score, 90 out of 100. Scores are estimates pending vessel-data verification on 28 December 2026 and should not be cited yet."}}, {"@type": "Question", "name": "How is the Carrgo port health score calculated?", "acceptedAnswer": {"@type": "Answer", "text": "The health score is a 0-100 Carrgo estimate based on vessels waiting, berth utilisation and average waiting time for the dated edition. Above 75 is treated as normal, 50-74 as moderate, and below 50 as congested. Scores are pending vessel-data verification on 28 December 2026."}}, {"@type": "Question", "name": "Can I cite this port congestion data?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet for the scores. The 23 December 2026 scores are Carrgo estimates pending vessel-data verification on 28 December 2026, so please do not cite or republish the scores, waits or queues until Carrgo confirms verification. You may link to the report page itself, with its date, at https://www.carrgo.co.uk/resources/uk-port-congestion-report/"}}]}</script>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.carrgo.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Resources", "item": "https://www.carrgo.co.uk/resources/shipping-guides/"}, {"@type": "ListItem", "position": 3, "name": "UK Port Congestion Report 2026-12-23", "item": "https://www.carrgo.co.uk/resources/uk-port-congestion-report/"}]}</script>
-    <style>
-      body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.65;
-        color:#111827;margin:0;background:#fff}
-      .wrap{max-width:900px;margin:0 auto;padding:32px 20px 64px}
-      h1{font-size:2rem;line-height:1.2;margin:0 0 8px}
-      h2{font-size:1.35rem;margin:36px 0 10px}
-      h3{font-size:1.1rem;margin:24px 0 8px}
-      .meta{color:#6b7280;font-size:.9rem;margin-bottom:24px}
-      .answer{background:#f0f6ff;border-left:4px solid #1a6dff;padding:16px 18px;
-        border-radius:6px;margin:18px 0 28px;font-size:1.05rem}
-      table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.95rem}
-      th,td{text-align:left;padding:9px 10px;border-bottom:1px solid #e5e7eb}
-      th{background:#f9fafb;font-weight:600}
-      tbody tr:hover{background:#fafafa}
-      .cite{background:#f9fafb;border:1px solid #e5e7eb;border-radius:8px;
-        padding:16px 18px;margin:28px 0}
-      .cta{display:inline-block;background:#1a6dff;color:#fff;text-decoration:none;
-        padding:12px 20px;border-radius:8px;font-weight:600;margin:8px 8px 8px 0}
-      code{background:#f3f4f6;padding:2px 6px;border-radius:4px;font-size:.9em}
-      a{color:#1a6dff}
-    </style>
-  </head>
-  <body>
-  <div class="wrap">
-    <nav aria-label="Breadcrumb" class="meta">
-      <a href="https://www.carrgo.co.uk/">Home</a> &rsaquo;
-      <a href="https://www.carrgo.co.uk/resources/shipping-guides/">Resources</a> &rsaquo;
-      UK Port Congestion Report
-    </nav>
-
-    <h1>UK &amp; Ireland Port Congestion Report — 2026-12-23</h1>
-    <p class="meta">Published 2026-12-23 by Carrgo Freight Solutions ·
-      Covering 17 ports · Updated weekly ·
-      <strong>Scores are Carrgo estimates &mdash; do not cite yet</strong></p>
-
-    <section data-congestion-trust="package-b" aria-labelledby="congestion-trust"><h2 id="congestion-trust">How to read these scores &mdash; estimates, pending verification</h2><p><strong>The scores, waits, queues and berth-use figures in this 23 December 2026 edition are Carrgo estimates, not verified measurements.</strong> They are pending vessel-data verification scheduled for 28 December 2026. Until Carrgo confirms that verification on this page, treat the figures as indicative only and <strong>do not cite or republish them</strong>. This is a dated edition, not live conditions. For dated primary-source notices and limitations, see the <a href="/resources/port-congestion-tracker/">port evidence tracker</a>.</p></section><h2>Which UK port had the lowest estimated score in this edition?</h2>
-    <p class="answer">Estimated figures for the 2026-12-23 edition (pending vessel-data verification on 28 December 2026 &mdash; do not cite yet): across 17 UK and Ireland ports the average estimated health score was 77.4 out of 100. Grangemouth had the lowest estimated score at 42; Holyhead had the highest at 90. This dated edition is not a statement of conditions today. 1 ports are congested, 4 moderate, 12 normal.</p>
-
-    <h2>Full port congestion table — 2026-12-23</h2>
-    <table>
-      <caption class="meta">Health score 0-100. Above 75 normal, 50-74 moderate,
-        below 50 congested. Source: Carrgo estimates for this dated edition, pending vessel-data verification on 28 Dec 2026 &mdash; do not cite yet.</caption>
-      <thead>
-        <tr><th>Port</th><th>Region</th><th>Health score</th><th>Status</th>
-        <th>Typical wait</th><th>Vessels waiting</th><th>Berth use</th></tr>
-      </thead>
-      <tbody>
-<tr><td><a href="https://www.carrgo.co.uk/ports/grangemouth/">Grangemouth</a></td><td>Scotland</td><td>42</td><td>Congested</td><td>4-6 days</td><td>6</td><td>92%</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/dublin/">Dublin</a></td><td>Ireland</td><td>58</td><td>Moderate</td><td>2-4 days</td><td>5</td><td>88%</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/liverpool/">Liverpool</a></td><td>England</td><td>65</td><td>Moderate</td><td>2-3 days</td><td>3</td><td>82%</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/immingham/">Immingham</a></td><td>England</td><td>68</td><td>Moderate</td><td>2-3 days</td><td>3</td><td>75%</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/felixstowe/">Felixstowe</a></td><td>England</td><td>72</td><td>Moderate</td><td>2-4 days</td><td>4</td><td>78%</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/shannon-foynes/">Shannon Foynes</a></td><td>Ireland</td><td>79</td><td>Normal</td><td>1-2 days</td><td>1</td><td>55%</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/cork/">Cork</a></td><td>Ireland</td><td>81</td><td>Normal</td><td>1-2 days</td><td>2</td><td>58%</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/belfast/">Belfast</a></td><td>Northern Ireland</td><td>82</td><td>Normal</td><td>1-2 days</td><td>2</td><td>60%</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/waterford/">Waterford</a></td><td>Ireland</td><td>82</td><td>Normal</td><td>1 day</td><td>1</td><td>50%</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/londonderry/">Londonderry</a></td><td>Northern Ireland</td><td>83</td><td>Normal</td><td>1 day</td><td>1</td><td>52%</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/tilbury/">Tilbury</a></td><td>England</td><td>84</td><td>Normal</td><td>1-2 days</td><td>2</td><td>62%</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/rosslare-europort/">Rosslare Europort</a></td><td>Ireland</td><td>84</td><td>Normal</td><td>1 day</td><td>1</td><td>48%</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/southampton/">Southampton</a></td><td>England</td><td>85</td><td>Normal</td><td>1-2 days</td><td>2</td><td>65%</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/bristol/">Bristol</a></td><td>England</td><td>86</td><td>Normal</td><td>1 day</td><td>1</td><td>55%</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/larne/">Larne</a></td><td>Northern Ireland</td><td>87</td><td>Normal</td><td>0-1 days</td><td>1</td><td>50%</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/london-gateway/">London Gateway</a></td><td>England</td><td>88</td><td>Normal</td><td>1-2 days</td><td>1</td><td>58%</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/holyhead/">Holyhead</a></td><td>Wales</td><td>90</td><td>Normal</td><td>0-1 days</td><td>0</td><td>45%</td></tr>
-      </tbody>
-    </table>
-
-
-    <h2>Which UK ports are getting worse this week?</h2>
-    <p class="answer">Over the past seven days 4 of 17 tracked ports deteriorated and 13 improved. Grangemouth moved furthest in the wrong direction, down 8 points from 50 to 42.</p>
-    <table>
-      <caption class="meta">Change in estimated Carrgo port health score over the last 7 and 30 days.
-        A negative change means conditions deteriorated. Source: Carrgo estimates for this dated edition, pending vessel-data verification on 28 Dec 2026 &mdash; do not cite yet.</caption>
-      <thead>
-        <tr><th>Port</th><th>Score 7 days ago</th><th>Score (23 Dec est.)</th>
-        <th>7-day change</th><th>30-day change</th><th>Direction</th></tr>
-      </thead>
-      <tbody>
-<tr><td><a href="https://www.carrgo.co.uk/ports/grangemouth/">Grangemouth</a></td><td>50</td><td>42</td><td>-8</td><td>-16</td><td>worsening</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/dublin/">Dublin</a></td><td>63</td><td>58</td><td>-5</td><td>-10</td><td>worsening</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/liverpool/">Liverpool</a></td><td>70</td><td>65</td><td>-5</td><td>-9</td><td>worsening</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/immingham/">Immingham</a></td><td>70</td><td>68</td><td>-2</td><td>-4</td><td>worsening</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/shannon-foynes/">Shannon Foynes</a></td><td>78</td><td>79</td><td>+1</td><td>+2</td><td>improving</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/cork/">Cork</a></td><td>80</td><td>81</td><td>+1</td><td>+2</td><td>improving</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/belfast/">Belfast</a></td><td>81</td><td>82</td><td>+1</td><td>+2</td><td>improving</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/waterford/">Waterford</a></td><td>81</td><td>82</td><td>+1</td><td>+2</td><td>improving</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/londonderry/">Londonderry</a></td><td>82</td><td>83</td><td>+1</td><td>+2</td><td>improving</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/bristol/">Bristol</a></td><td>85</td><td>86</td><td>+1</td><td>+2</td><td>improving</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/holyhead/">Holyhead</a></td><td>89</td><td>90</td><td>+1</td><td>+2</td><td>improving</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/southampton/">Southampton</a></td><td>83</td><td>85</td><td>+2</td><td>+5</td><td>improving</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/larne/">Larne</a></td><td>84</td><td>87</td><td>+3</td><td>+4</td><td>improving</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/felixstowe/">Felixstowe</a></td><td>68</td><td>72</td><td>+4</td><td>-3</td><td>improving</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/tilbury/">Tilbury</a></td><td>80</td><td>84</td><td>+4</td><td>+6</td><td>improving</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/rosslare-europort/">Rosslare Europort</a></td><td>80</td><td>84</td><td>+4</td><td>+6</td><td>improving</td></tr>
-<tr><td><a href="https://www.carrgo.co.uk/ports/london-gateway/">London Gateway</a></td><td>82</td><td>88</td><td>+6</td><td>+10</td><td>improving</td></tr>
-      </tbody>
-    </table>
-    <p>Week-over-week movement matters more than the absolute score when you are
-      booking. A port sitting at 68 and falling three points a week is a worse bet
-      than a port sitting at 62 and holding steady, because the trend tells you what
-      conditions will look like when your vessel actually arrives.</p>
-
-    <h2>Summary figures</h2>
-    <ul>
-      <li><strong>Ports tracked:</strong> 17</li>
-      <li><strong>Average health score:</strong> 77.4 / 100. Methodology: 0-100 composite of vessels waiting, berth utilisation and average waiting time for the 2026-12-23 edition; dated snapshot, not live conditions (see How the health score is calculated below).</li>
-      <li><strong>Total vessels waiting across all ports:</strong> 36</li>
-      <li><strong>Congested (below 50):</strong> 1 — Grangemouth (42)</li>
-      <li><strong>Moderate (50-74):</strong> 4 — Dublin (58), Liverpool (65), Immingham (68), Felixstowe (72)</li>
-      <li><strong>Normal (75+):</strong> 12</li>
-    </ul>
-
-    <h2>How the health score is calculated</h2>
-    <p>The Carrgo port health score is a 0-100 estimate based on three inputs for the dated edition &mdash;
-      the number of vessels waiting for a berth, berth utilisation as a percentage,
-      and the average waiting time before a vessel is worked. A score above 75 means
-      normal operations, 50-74 means moderate delay risk, and below 50 means the port
-      is congested and importers should expect knock-on delays to inland delivery.</p>
-
-    <section data-christmas-terminal-update="2026-12-25" aria-labelledby="christmas-terminal-update"><h2 id="christmas-terminal-update">Christmas and New Year terminal closures &mdash; checked 25 December 2026</h2><p><strong>Developing &mdash; check with your terminal and carrier before travelling or booking:</strong> holiday opening times can change, and landside and shipside hours differ by terminal. This is a dated summary of carrier notices, not a statement of live conditions and not a congestion score.</p><ul><li><strong>CMA CGM UK</strong> (notice dated 25 November 2026, checked 25 December 2026): most UK and Ireland ports and terminals close early on Christmas Eve (24 December) and New Year&rsquo;s Eve (31 December), with closing times varying by location; terminals are closed on 25 and 26 December and on 1 January, reopening at the times in CMA CGM&rsquo;s table. <a href="https://www.cma-cgm.com/local/united-kingdom/news/329/port-amp-terminal-opening-times-christmas-and-new-year-2026-" rel="noopener">CMA CGM: Port &amp; Terminal Opening Times &ndash; Christmas and New Year 2026</a>.</li><li><strong>Maersk</strong> (advisory dated 14 December 2026, checked 25 December 2026): London Gateway, Tilbury and Southampton were closed for Maersk dry empty-container returns, with empty storage at southern ports and depots almost exhausted. Reefer returns were stated to be unaffected at Southampton Port, London Gateway Pentalver and Felixstowe Pentalver; limited dry acceptance by size and type was listed at some alternative locations, and hauliers were encouraged to send dry empties to Liverpool where possible. No reopening date was stated in that notice. <a href="https://www.maersk.com/news/articles/2026/12/14/empty-container-storage-capacity" rel="noopener">Maersk: Empty Container Storage Capacity, 14 December 2026</a>.</li></ul><p><strong>What to check before dispatch:</strong> confirm the collection or delivery booking and terminal hours, the agreed empty-return depot and whether it accepts your container size and type, and your free-time and demurrage/detention position with the carrier in writing &mdash; a closure notice is not by itself a waiver of charges. Re-check both sources above before relying on them, as holiday arrangements change quickly.</p></section><h2>What importers should do about it</h2>
-    <h3>If your cargo is routed through a congested port</h3>
-    <p>Check the alternative. A port scoring 40 points higher on the same coast
-      frequently clears cargo days faster, and the re-routing cost is often lower than
-      the demurrage you would pay waiting. Use the
-      <a href="https://www.carrgo.co.uk/tools/port-comparison/">port comparison tool</a> to compare two
-      ports side by side, then price the difference with the
-      <a href="https://www.carrgo.co.uk/tools/cost-calculator/">freight cost calculator</a>.</p>
-
-    <h3>If you are planning a shipment</h3>
-    <p>Book against dated evidence and a fresh carrier/terminal check rather than last quarter's assumptions. Congestion at UK ports moves week to week, which is why this report is republished as dated editions rather than left static &mdash; and why the scores above should not be used as live conditions.</p>
-
-    <div class="cite">
-      <section aria-labelledby="report-route-planning"><h2 id="report-route-planning">Planning a shipment from this dated report</h2><p>This report is a dated snapshot for the edition shown above. For arrival-port and delivery planning by origin, see <a href="/routes/china-to-uk/">China to UK</a>, <a href="/routes/vietnam-to-uk/">Vietnam to UK</a>, <a href="/routes/france-to-uk/">France to UK</a>, <a href="/routes/germany-to-uk/">Germany to UK</a> and <a href="/routes/usa-to-uk/">USA to UK</a>, and check the <a href="/resources/port-congestion-tracker/">dated port evidence tracker</a> for methodology and limitations.</p></section><h3 style="margin-top:0">Citation &amp; reuse &mdash; please wait for verification</h3>
-      <p><strong>Please do not cite, quote or republish the scores,
-        waits or queues in this 23 December 2026 edition yet.</strong> They are
-        Carrgo estimates pending vessel-data verification scheduled for
-        28 December 2026. Carrgo will update this page once that verification
-        is complete; if the figures cannot be verified, this labelling stays
-        and the edition will be corrected or withdrawn. You may link to this
-        page itself, with its date, in the meantime.</p>
-      <p><strong>Suggested citation for this page (not for the unverified scores):</strong><br>
-        <code>Carrgo Freight Solutions, "UK &amp; Ireland Port Congestion Report,
-        2026-12-23", https://www.carrgo.co.uk/resources/uk-port-congestion-report/</code></p>
-      <p><strong>Raw data:</strong> the same limitation applies to the
-        score fields in the CSV and JSON on GitHub &mdash; do not reuse them
-        until verification is confirmed:
-        <a href="https://github.com/rbuilder80-sudo/carrgo-uk-port-congestion-data">
-        carrgo-uk-port-congestion-data</a>.</p>
-    </div>
-
-    <h2>Dated data and related tools</h2>
-    <p>This report is a dated snapshot. For the dated evidence tracker and methodology:</p>
-    <p>
-      <a class="cta" href="https://www.carrgo.co.uk/resources/uk-port-congestion-report/archive/">Past weekly editions</a>
-      <a class="cta" href="https://www.carrgo.co.uk/resources/port-congestion-tracker/">Dated port evidence tracker</a>
-      <a class="cta" href="https://www.carrgo.co.uk/tools/port-comparison/">Compare two ports</a>
-      <a class="cta" href="https://www.carrgo.co.uk/tools/cost-calculator/">Freight cost calculator</a>
-    </p>
-
-    <h2>About Carrgo</h2>
-    <p>Carrgo Freight Solutions is a UK freight forwarder handling sea freight,
-      air cargo, road haulage, rail freight and customs clearance for UK importers
-      and exporters. We publish this port intelligence because our own operations
-      depend on it.
-      <a href="https://www.carrgo.co.uk/get-a-quote/">Get a freight quote</a> ·
-      <a href="https://www.carrgo.co.uk/contact/">Contact us</a></p>
-  </div>
-  </body>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UK Port Congestion Report | Carrgo</title>
+<meta name="description" content="Dated snapshot, 17 UK and Ireland ports, 23 Dec 2026; not live conditions. Scores are estimates pending vessel-data verification 28 Dec — do not cite yet.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.carrgo.co.uk/resources/uk-port-congestion-report/">
+<meta property="og:title" content="UK Port Congestion Report | Carrgo">
+<meta property="og:description" content="Dated snapshot, 17 UK and Ireland ports, 23 Dec 2026; not live conditions. Scores are estimates pending vessel-data verification 28 Dec — do not cite yet.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.carrgo.co.uk/resources/uk-port-congestion-report/">
+<meta property="og:image" content="https://www.carrgo.co.uk/og-image.png" /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:image:type" content="image/png" />
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="UK Port Congestion Report | Carrgo">
+<meta name="twitter:description" content="Check before you book: UK port congestion at 17 ports on 18 Dec 2026 — Southampton 23 vessels inbound, Immingham and Dublin 16 each, three ports with none.">
+<meta name="twitter:image" content="https://www.carrgo.co.uk/og-image.png">
+<link rel="icon" href="/favicon-32x32.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"UK Port Congestion Report — 18 December 2026 edition","datePublished":"2026-12-18","dateModified":"2026-12-18","author":{"@type":"Organization","name":"Carrgo Freight Solutions"},"mainEntityOfPage":"https://www.carrgo.co.uk/resources/uk-port-congestion-report/"}</script>
+<style>body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;margin:0;color:#0f172a;line-height:1.6}header,footer{background:#0f172a;color:#fff;padding:1rem}header a,footer a{color:#fff}main{max-width:860px;margin:0 auto;padding:2rem 1rem 3rem}table{width:100%;border-collapse:collapse;margin:1rem 0}th,td{border:1px solid #cbd5e1;padding:.5rem .75rem;text-align:left}th{background:#f1f5f9}.note{background:#fff7ed;border:1px solid #fdba74;padding:1rem;border-radius:8px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.carrgo.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Resources", "item": "https://www.carrgo.co.uk/resources/"}, {"@type": "ListItem", "position": 3, "name": "Uk Port Congestion Report", "item": "https://www.carrgo.co.uk/resources/uk-port-congestion-report/"}]}</script></head>
+<body>
+<header><a href="/">Carrgo</a></header>
+<main>
+<p><a href="/resources/port-congestion-tracker/">Port congestion tracker</a> · <a href="/resources/uk-port-congestion-report/archive/">Report archive</a> · <a href="/resources/uk-port-congestion-report/2026-12-18/">18 December 2026 dated edition</a></p>
+<h1>UK Port Congestion Report — 18 December 2026 edition</h1>
+<p>Published <time datetime="2026-12-18">18 December 2026</time>. Figures checked <time datetime="2026-12-18T10:07:45Z">18 December 2026, 10:07 UTC</time>.</p>
+<p class="note"><strong>Dated snapshot, not live conditions.</strong> The counts below are VesselAPI vessel-movement observations for the 24 hours to the check time. They are not a measurement of queues, waiting time or berth utilisation, and no congestion score is derived from them. The next scheduled refresh is 28 December 2026.</p>
+<p>Southampton recorded the most vessels inbound (23), followed by Immingham and Dublin (16 each) and Tilbury (10). Grangemouth, Londonderry and Shannon Foynes recorded none inbound. No observation was available for Rosslare Europort in this run, so 16 of 17 ports are reported. Port-event counts are as returned by VesselAPI, capped at 50 per port.</p>
+<table>
+<thead><tr><th>Port</th><th>Vessels inbound</th><th>Port events (24 hours)</th></tr></thead>
+<tbody>
+<tr><td>Felixstowe</td><td>4</td><td>47</td></tr>
+<tr><td>Southampton</td><td>23</td><td>50</td></tr>
+<tr><td>London Gateway</td><td>7</td><td>28</td></tr>
+<tr><td>Liverpool</td><td>9</td><td>50</td></tr>
+<tr><td>Bristol</td><td>2</td><td>0</td></tr>
+<tr><td>Tilbury</td><td>10</td><td>50</td></tr>
+<tr><td>Immingham</td><td>16</td><td>50</td></tr>
+<tr><td>Grangemouth</td><td>0</td><td>9</td></tr>
+<tr><td>Holyhead</td><td>3</td><td>24</td></tr>
+<tr><td>Belfast</td><td>8</td><td>50</td></tr>
+<tr><td>Larne</td><td>1</td><td>11</td></tr>
+<tr><td>Londonderry</td><td>0</td><td>4</td></tr>
+<tr><td>Dublin</td><td>16</td><td>50</td></tr>
+<tr><td>Cork</td><td>6</td><td>12</td></tr>
+<tr><td>Rosslare Europort</td><td colspan="2">No observation in this run</td></tr>
+<tr><td>Shannon Foynes</td><td>0</td><td>5</td></tr>
+<tr><td>Waterford</td><td>2</td><td>2</td></tr>
+</tbody>
+</table>
+<h2>Method and sources</h2>
+<p>Snapshot source: VesselAPI vessel-movement counts, checked 18 December 2026. The underlying data file is published at <a href="/data/port-evidence/latest.json">/data/port-evidence/latest.json</a>, with the dated record at <a href="/data/port-evidence/2026-12-18.json">/data/port-evidence/2026-12-18.json</a>. A vessel inbound is not a queue or delay measure: it may berth and discharge normally. Congestion, waiting time and berth utilisation remain unknown for every port in this edition.</p>
+<p>For shipment-specific advice, check with the terminal or your forwarder before booking. <a href="/get-a-quote/">Request a freight quote</a>.</p>
+<section><h2>Plan your shipment around UK port conditions</h2><p>Compare routes and clearance before you book: <a href="/routes/china-to-uk/">China to UK shipping</a>, <a href="/routes/pakistan-to-uk/">Pakistan to UK shipping</a>, <a href="/routes/india-to-uk/">India to UK shipping</a> and <a href="/services/customs-clearance/">UK customs clearance</a>. Each route page lets you request an itemised quote with customs and delivery itemised separately.</p></section><p><a href="/news/uk-ireland-port-inbound-data-2026-12-18/">Corrected 17-port inbound dataset (18 Dec 2026) — CSV, chart, methodology and limitations</a></p><section aria-labelledby="report-route-planning"><h2 id="report-route-planning">Planning a shipment from this dated report</h2><p>This report is a dated snapshot for the edition shown above. For arrival-port and delivery planning by origin, see <a href="/routes/china-to-uk/">China to UK</a>, <a href="/routes/vietnam-to-uk/">Vietnam to UK</a>, <a href="/routes/france-to-uk/">France to UK</a>, <a href="/routes/germany-to-uk/">Germany to UK</a> and <a href="/routes/usa-to-uk/">USA to UK</a>, and check the <a href="/resources/port-congestion-tracker/">dated port evidence tracker</a> for methodology and limitations.</p></section></main>
+<footer><p>Carrgo Freight Solutions · <a href="mailto:info@carrgo.co.uk">info@carrgo.co.uk</a></p></footer>
+<section data-congestion-trust="package-b" aria-labelledby="congestion-trust"><h2 id="congestion-trust">How to read these scores &mdash; estimates, pending verification</h2><p><strong>The scores, waits, queues and berth-use figures in this 23 December 2026 edition are Carrgo estimates, not verified measurements.</strong> They are pending vessel-data verification scheduled for 28 December 2026. Until Carrgo confirms that verification on this page, treat the figures as indicative only and <strong>do not cite or republish them</strong>. This is a dated edition, not live conditions. For dated primary-source notices and limitations, see the <a href="/resources/port-congestion-tracker/">port evidence tracker</a>.</p></section><section data-christmas-terminal-update="2026-12-25" aria-labelledby="christmas-terminal-update"><h2 id="christmas-terminal-update">Christmas and New Year terminal closures &mdash; checked 25 December 2026</h2><p><strong>Developing &mdash; check with your terminal and carrier before travelling or booking:</strong> holiday opening times can change, and landside and shipside hours differ by terminal. This is a dated summary of carrier notices, not a statement of live conditions and not a congestion score.</p><ul><li><strong>CMA CGM UK</strong> (notice dated 25 November 2026, checked 25 December 2026): most UK and Ireland ports and terminals close early on Christmas Eve (24 December) and New Year&rsquo;s Eve (31 December), with closing times varying by location; terminals are closed on 25 and 26 December and on 1 January, reopening at the times in CMA CGM&rsquo;s table. <a href="https://www.cma-cgm.com/local/united-kingdom/news/329/port-amp-terminal-opening-times-christmas-and-new-year-2026-" rel="noopener">CMA CGM: Port &amp; Terminal Opening Times &ndash; Christmas and New Year 2026</a>.</li><li><strong>Maersk</strong> (advisory dated 14 December 2026, checked 25 December 2026): London Gateway, Tilbury and Southampton were closed for Maersk dry empty-container returns, with empty storage at southern ports and depots almost exhausted. Reefer returns were stated to be unaffected at Southampton Port, London Gateway Pentalver and Felixstowe Pentalver; limited dry acceptance by size and type was listed at some alternative locations, and hauliers were encouraged to send dry empties to Liverpool where possible. No reopening date was stated in that notice. <a href="https://www.maersk.com/news/articles/2026/12/14/empty-container-storage-capacity" rel="noopener">Maersk: Empty Container Storage Capacity, 14 December 2026</a>.</li></ul><p><strong>What to check before dispatch:</strong> confirm the collection or delivery booking and terminal hours, the agreed empty-return depot and whether it accepts your container size and type, and your free-time and demurrage/detention position with the carrier in writing &mdash; a closure notice is not by itself a waiver of charges. Re-check both sources above before relying on them, as holiday arrangements change quickly.</p></section></body>
 </html>
