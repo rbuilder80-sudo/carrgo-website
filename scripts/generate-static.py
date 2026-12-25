@@ -2211,6 +2211,8 @@ def apply_cannibalisation_passages(output_dir):
         if _rel.endswith("uk-port-congestion-report/index.html"):
             _html=_html.replace("UK Port Congestion Report — Live Weekly Data | Carrgo","UK Port Congestion Report — Weekly Data, 23 Dec 2026 | Carrgo")
             _html=_html.replace("Live congestion data for 17 UK and Ireland ports on 2026-12-23.","Dated weekly snapshot for 17 UK and Ireland ports on 2026-12-23, checked that date; not live conditions.")
+            _html=re.sub(r'(<meta name="description" content=")[^"]*(")', r"\g<1>Dated snapshot, 17 UK and Ireland ports, 23 Dec 2026, checked that date; not live conditions. Free to cite with attribution. Methodology included.\g<2>", _html, count=1)
+            _html=re.sub(r'(<meta property="og:description" content=")[^"]*(")', r"\g<1>Dated snapshot, 17 UK and Ireland ports, 23 Dec 2026, checked that date; not live conditions. Free to cite with attribution. Methodology included.\g<2>", _html, count=1)
             _html=_html.replace("<h2>Live data and related tools</h2>","<h2>Dated data and related tools</h2>")
             _html=_html.replace("For live figures that update continuously:","For the dated evidence tracker and methodology:")
             _html=_html.replace(">Live port congestion tracker</a>",">Dated port evidence tracker</a>")
