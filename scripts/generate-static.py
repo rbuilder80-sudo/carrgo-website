@@ -859,7 +859,7 @@ ROUTES = {
         ]
     },
     "/routes/usa-to-uk": {
-        "title": "Shipping from USA to UK | DDP Door-to-Door & Customs | Carrgo",
+        "title": "Shipping from USA to UK | DDP & Customs | Carrgo",
         "description": "DDP shipping USA to UK: sea from New York, Savannah, Houston and LA to Felixstowe/Southampton, air 1-3 days, customs clearance included.",
         "keywords": "usa to uk freight forwarder, sea freight usa to uk, usa to uk shipping, shipping from usa to uk, cargo from usa to uk, air freight usa to uk, us freight forwarder uk, new york to felixstowe, los angeles to southampton, transatlantic freight",
         "canonical": "https://www.carrgo.co.uk/routes/usa-to-uk",
@@ -1337,7 +1337,7 @@ ROUTES = {
 """
     },
     "/tools/cost-calculator": {
-        "title": "Free Port Delay Cost Calculator | Demurrage & Detention | Carrgo",
+        "title": "Free Port Delay Cost Calculator | Carrgo",
         "description": "Calculate the cost of port delays: demurrage, detention, storage and lost sales. Free importer cost calculator for UK container ports.",
         "keywords": "importer cost calculator, demurrage calculator, port delay costs, detention costs, container storage costs",
         "canonical": "https://www.carrgo.co.uk/tools/cost-calculator",
@@ -1763,6 +1763,343 @@ for slug, port_name in PORT_EVIDENCE_NAMES.items():
 <p><a href="/resources/port-congestion-tracker/">Check dated primary notices and limitations</a> or <a href="/get-a-quote/">ask about a shipment through {port_name}</a>.</p>
 """,
     })
+
+
+# --- Internal-pages improvement (approved 25 Dec 2026) ---
+# Answer-first sections and lists for thin money/service/hub pages, using
+# only facts already stated on the site (titles/descriptions above).
+# No prices, transit times or statistics are added here.
+def _append_body(route, html):
+    body = ROUTES[route].get("staticBody", "") or ""
+    if "data-internal-pages-20261225" in body:
+        return
+    ROUTES[route]["staticBody"] = body + html
+
+_append_body("/services/sea-freight", """
+<section data-internal-pages-20261225="sea-freight">
+<h2>Sea freight to the UK: FCL, LCL and bulk cargo</h2>
+<p>Sea freight suits volume cargo from China, Europe and the USA. Carrgo coordinates collection, freight booking, UK customs clearance and final delivery, with each cost itemised in the quote before you commit.</p>
+<ul>
+<li><strong>FCL (full container load):</strong> a whole container for larger orders.</li>
+<li><strong>LCL (shared container space):</strong> part of a container for smaller orders.</li>
+<li><strong>Bulk and oversized cargo:</strong> loads that do not fit a standard container.</li>
+<li><strong>Customs and delivery:</strong> UK import declarations and delivery to a warehouse, shop, site or fulfilment centre.</li>
+</ul>
+<p>Compare <a href="/routes/china-to-uk/">China to UK shipping</a>, <a href="/routes/usa-to-uk/">USA to UK shipping</a> and <a href="/routes/india-to-uk/">India to UK shipping</a>, read <a href="/blog/sea-freight-fcl-lcl-port-delay-guide/">FCL vs LCL and port-delay planning</a> and <a href="/blog/ocean-freight-shipping-costs-surcharges/">why the quoted ocean rate is rarely the final cost</a>, then <a href="/get-a-quote/">request an itemised sea freight quote</a> with origin, destination, weight and dimensions.</p>
+</section>
+""")
+
+_append_body("/services/air-freight", """
+<section data-internal-pages-20261225="air-freight">
+<h2>What a door-to-door air freight quote should itemise</h2>
+<ul>
+<li>Supplier collection and airport handling.</li>
+<li>Air carriage and airway bill documentation.</li>
+<li>UK customs clearance, including duty and import VAT handling where in scope.</li>
+<li>Tracking and final delivery to your warehouse, office, site or fulfilment centre.</li>
+<li>Exclusions, such as storage or specialist handling, stated before you commit.</li>
+</ul>
+<p>Read <a href="/blog/air-freight-services-when-to-use-air-cargo/">when speed justifies the cost of air cargo</a> before booking.</p>
+</section>
+""")
+
+_append_body("/services/road-freight", """
+<section data-internal-pages-20261225="road-freight">
+<h2>European road freight routes</h2>
+<p>Road freight suits European loads where collection, customs and final delivery are planned together. Carrgo quotes FTL (full truckload) and LTL (part-load) transport per shipment.</p>
+<ul>
+<li><a href="/routes/germany-to-uk/">Germany to UK</a>, <a href="/routes/netherlands-to-uk/">Netherlands to UK</a> and <a href="/routes/france-to-uk/">France to UK</a> road freight.</li>
+<li><a href="/routes/italy-to-uk/">Italy to UK</a>, <a href="/routes/poland-to-uk/">Poland to UK</a>, <a href="/routes/spain-to-uk/">Spain to UK</a> and <a href="/routes/belgium-to-uk/">Belgium to UK</a> road freight and groupage.</li>
+<li>Exports: <a href="/routes/uk-to-france/">UK to France</a> and <a href="/routes/uk-to-belgium/">UK to Belgium</a>, with export and import customs coordinated.</li>
+<li><a href="/services/customs-clearance/">UK customs clearance</a> and final delivery included in the same itemised quote where in scope.</li>
+</ul>
+</section>
+""")
+
+_append_body("/services", """
+<section data-internal-pages-20261225="services-hub">
+<h2>All Carrgo freight services</h2>
+<ul>
+<li><a href="/services/sea-freight/">Sea freight</a> — FCL, LCL and bulk cargo with customs and delivery.</li>
+<li><a href="/services/air-freight/">Air freight</a> — door-to-door air cargo for urgent and high-value goods.</li>
+<li><a href="/services/road-freight/">Road freight</a> — FTL and LTL haulage between the UK and Europe.</li>
+<li><a href="/services/rail-freight-china-uk/">Rail freight China to UK</a> — a middle option where route and cargo suit it.</li>
+<li><a href="/services/customs-clearance/">Customs clearance</a> — import and export declarations, duty and VAT.</li>
+<li><a href="/services/door-to-door/">Door-to-door freight</a> — supplier collection to final delivery.</li>
+<li><a href="/services/container-shipping/">Container shipping</a> — 20ft, 40ft and high-cube FCL and LCL options.</li>
+<li><a href="/services/logistics/">Logistics</a> — consolidation, multi-modal transport and final delivery in one plan.</li>
+<li><a href="/services/warehousing/">Warehousing</a> — storage, pick and pack and fulfilment.</li>
+<li><a href="/services/amazon-fba-freight/">Amazon FBA freight</a> — prep, labelling, customs and booked delivery.</li>
+<li><a href="/services/ddp-shipping-uk/">DDP shipping to the UK</a> — who is importer of record, DDP vs DAP.</li>
+<li><a href="/services/break-bulk-project-cargo/">Break-bulk and project cargo</a> — oversized loads that do not fit a container.</li>
+</ul>
+<h2>Exports from the UK</h2>
+<ul>
+<li><a href="/routes/uk-to-france/">UK to France</a> and <a href="/routes/uk-to-belgium/">UK to Belgium</a> road freight.</li>
+<li><a href="/routes/uk-to-pakistan/">UK to Pakistan</a> and <a href="/routes/uk-to-india/">UK to India</a> sea and air freight.</li>
+</ul>
+<p>New to freight forwarding? Read <a href="/blog/freight-forwarding-services-explained/">what is included in freight forwarding services</a>, <a href="/blog/how-to-choose-cargo-shipping-company/">how to choose a cargo shipping company</a> and <a href="/blog/cargo-shipping-guide-uk-importers/">the cargo shipping guide for UK importers</a>.</p>
+</section>
+""")
+
+_append_body("/resources/industries", """
+<section data-internal-pages-20261225="industries-hub">
+<h2>Freight by industry</h2>
+<p>Each sector page explains the cargo, handling and customs points Carrgo plans around. The quote is still shipment-specific: origin, destination, goods, weight or volume and timing.</p>
+<ul>
+<li><a href="/industries/ecommerce/">Ecommerce freight</a> — Amazon FBA prep, labelling and delivery to UK fulfilment centres.</li>
+<li><a href="/industries/manufacturing/">Manufacturing freight</a> — raw materials, machinery and components by sea, air and road.</li>
+<li><a href="/industries/retail/">Retail freight</a> — stock replenishment, pallet shipping and container loads.</li>
+<li><a href="/industries/automotive/">Automotive freight</a> — car parts, tyres, accessories and vehicle components.</li>
+<li><a href="/industries/construction/">Construction freight</a> — building materials, machinery and tools for site delivery.</li>
+<li><a href="/industries/electronics/">Electronics freight</a> — fragile tech products with protective packaging options.</li>
+<li><a href="/industries/medical/">Medical freight</a> — pharmaceutical and healthcare cargo with cold-chain options.</li>
+<li><a href="/industries/furniture/">Furniture freight</a> — flat-pack and upholstered goods with wrapping and crating options.</li>
+</ul>
+</section>
+""")
+
+_INDUSTRY_BODY = {
+    "/industries/ecommerce": ("Ecommerce and Amazon FBA shipments",
+        "Stock imports for online sellers, including Amazon FBA prep, labelling and delivery to UK fulfilment centres, plus direct-to-consumer stock imports.",
+        ["Prep and labelling requirements for fulfilment-centre delivery.",
+         "Customs clearance and who acts as importer of record.",
+         "Delivery booking to the named fulfilment centre."]),
+    "/industries/manufacturing": ("Manufacturing shipments",
+        "Raw materials, machinery and components moved by sea, air and road, with customs clearance and UK delivery.",
+        ["Machinery size and weight, and whether it fits a standard container.",
+         "Commodity codes for components and materials.",
+         "Delivery to factory, warehouse or site."]),
+    "/industries/retail": ("Retail and wholesale shipments",
+        "Stock replenishment and wholesale distribution, from pallet shipping to container loads and seasonal surge planning.",
+        ["Pallet or container volumes and seasonal timing.",
+         "Customs clearance and duty/VAT handling.",
+         "Delivery to warehouse or distribution point."]),
+    "/industries/automotive": ("Automotive shipments",
+        "Car parts, tyres, accessories and vehicle components, with customs clearance and delivery across the UK.",
+        ["Part descriptions and commodity codes.",
+         "Palletised or containerised volumes.",
+         "Delivery to warehouse, workshop or distributor."]),
+    "/industries/construction": ("Construction shipments",
+        "Building materials, machinery and tools, including flatbed and heavy-haul options for site delivery.",
+        ["Load dimensions, weight and site access.",
+         "Flatbed or heavy-haul equipment where the load needs it.",
+         "Customs clearance for imported materials and machinery."]),
+    "/industries/electronics": ("Electronics shipments",
+        "Fragile tech products with protective packaging options, customs clearance and insured delivery choices.",
+        ["Protective packaging for fragile goods.",
+         "Batteries or other cargo needing an acceptance check.",
+         "Insurance choices and delivery security."]),
+    "/industries/medical": ("Medical and pharmaceutical shipments",
+        "Pharmaceutical and healthcare freight with cold-chain options, GDP-aware handling, customs clearance and secure UK delivery.",
+        ["Temperature requirements and cold-chain options.",
+         "Licences or certificates for controlled products.",
+         "Secure delivery and handling requirements."]),
+    "/industries/furniture": ("Furniture shipments",
+        "Flat-pack and upholstered goods with protective wrapping, crating options and delivery across the UK.",
+        ["Flat-pack dimensions or upholstered volume.",
+         "Protective wrapping and crating options.",
+         "Delivery to warehouse, shop or site."]),
+}
+for _route, (_h2, _intro, _items) in _INDUSTRY_BODY.items():
+    _lis = "".join(f"<li>{i}</li>" for i in _items)
+    _append_body(_route, f"""
+<section data-internal-pages-20261225="industry">
+<h2>{_h2}: what to plan</h2>
+<p>{_intro}</p>
+<ul>{_lis}</ul>
+<p>Compare <a href="/services/">freight services</a> and <a href="/services/customs-clearance/">UK customs clearance</a>, browse <a href="/resources/industries/">all industries Carrgo serves</a>, or <a href="/get-a-quote/">request a shipment-specific quote</a>.</p>
+</section>
+""")
+
+_append_body("/about", """
+<section data-internal-pages-20261225="about">
+<h2>What Carrgo does</h2>
+<p>Carrgo is a UK freight forwarder for commercial importers and exporters. One team coordinates the movement, paperwork and final delivery instead of separate suppliers for shipping, customs and haulage.</p>
+<ul>
+<li>Sea, air, road and rail freight, quoted per shipment.</li>
+<li>UK customs clearance support for imports and exports.</li>
+<li>Supplier collection and final delivery to warehouse, shop, site or fulfilment centre.</li>
+<li>Dated UK port evidence, with sources and limitations stated.</li>
+</ul>
+<p>Compare <a href="/services/">freight services</a> and <a href="/routes/">shipping routes</a>, read <a href="/blog/freight-forwarding-services-explained/">what freight forwarding includes</a>, browse the <a href="/sitemap/">full sitemap</a>, or <a href="/get-a-quote/">request an itemised quote</a>.</p>
+</section>
+""")
+
+_append_body("/guides/commodity-codes", """
+<section data-internal-pages-20261225="commodity-codes">
+<h2>Why the commodity code matters</h2>
+<p>The commodity code (HS code) for your goods affects the duty rate, import VAT treatment and whether a licence or certificate is needed. A wrong code is a common cause of customs delay.</p>
+<ul>
+<li>Describe the goods clearly: what they are, what they are made of and what they are for.</li>
+<li>Check the code against the UK Trade Tariff before goods move.</li>
+<li>Keep the invoice, packing list and code consistent across documents.</li>
+<li>Mark anything unknown as unknown rather than guessing.</li>
+</ul>
+<p>See the <a href="/guides/customs-clearance/">UK customs clearance guide</a>, <a href="/guides/eori-number/">EORI number guide</a> and <a href="/guides/import-vat/">import VAT guide</a>, or <a href="/services/customs-clearance/">ask Carrgo to scope clearance</a> for your shipment.</p>
+</section>
+""")
+
+_append_body("/services/logistics", """
+<section data-internal-pages-20261225="logistics">
+<h2>End-to-end logistics in one plan</h2>
+<p>Carrgo coordinates freight consolidation, multi-modal transport, customs clearance and final delivery for UK businesses under one shipment plan.</p>
+<ul>
+<li><strong>Consolidation:</strong> smaller orders combined where the route suits it.</li>
+<li><strong>Multi-modal transport:</strong> sea, air, road and rail legs planned together.</li>
+<li><strong>Customs clearance:</strong> declarations, duty and VAT handling where in scope.</li>
+<li><strong>Final delivery:</strong> warehouse, shop, site or fulfilment centre.</li>
+</ul>
+<p>Compare <a href="/services/warehousing/">warehousing</a>, <a href="/services/door-to-door/">door-to-door freight</a> and <a href="/services/customs-clearance/">customs clearance</a>, or <a href="/get-a-quote/">request an itemised quote</a>.</p>
+</section>
+""")
+
+_append_body("/services/container-shipping", """
+<section data-internal-pages-20261225="container-shipping">
+<h2>Container options: 20ft, 40ft and high cube</h2>
+<ul>
+<li><strong>FCL:</strong> a full 20ft, 40ft or 40ft high-cube container for larger orders.</li>
+<li><strong>LCL:</strong> shared container space for smaller orders, charged on the space used.</li>
+<li><strong>Customs and delivery:</strong> UK clearance and delivery itemised in the same quote.</li>
+</ul>
+<p>Read <a href="/blog/container-shipping-companies-vs-freight-forwarders/">container shipping companies vs freight forwarders</a> and the <a href="/resources/container-size-guide/">container size guide</a>, compare <a href="/services/sea-freight/">sea freight services</a>, or <a href="/get-a-quote/">request a container quote</a>.</p>
+</section>
+""")
+
+_append_body("/services/warehousing", """
+<section data-internal-pages-20261225="warehousing">
+<h2>Storage, pick and pack and fulfilment</h2>
+<ul>
+<li>Short and long-term storage for imported stock.</li>
+<li>Pick and pack and inventory management.</li>
+<li>Fulfilment services linked to your inbound freight plan.</li>
+</ul>
+<p>Plan inbound freight and storage together: compare <a href="/services/sea-freight/">sea freight</a>, <a href="/services/logistics/">logistics</a> and <a href="/services/amazon-fba-freight/">Amazon FBA freight</a>, or <a href="/get-a-quote/">ask about your shipment</a>.</p>
+</section>
+""")
+
+_append_body("/services/amazon-fba-freight", """
+<section data-internal-pages-20261225="amazon-fba">
+<h2>Amazon FBA freight: prep, customs and booked delivery</h2>
+<ul>
+<li>Prep and labelling for UK fulfilment-centre requirements.</li>
+<li>Customs clearance and importer-of-record checks before goods move.</li>
+<li>Booked delivery to the named fulfilment centre.</li>
+</ul>
+<p>See <a href="/industries/ecommerce/">ecommerce freight</a> and <a href="/services/customs-clearance/">UK customs clearance</a>, or <a href="/get-a-quote/">request an itemised FBA quote</a>.</p>
+</section>
+""")
+
+_append_body("/services/rail-freight-china-uk", """
+<section data-internal-pages-20261225="rail-freight">
+<h2>Rail freight from China: when it suits</h2>
+<p>Rail via the China-Europe corridor is a middle option between sea and air where the route and cargo suit it. The right choice depends on cargo size, weight, value and deadline.</p>
+<ul>
+<li>Compare rail against sea FCL/LCL and air on the same itemised scope.</li>
+<li>Customs clearance and final UK delivery planned with the rail leg.</li>
+<li>Tracking and exclusions stated in the quote before you commit.</li>
+</ul>
+<p>Compare <a href="/routes/china-to-uk/">all China to UK options</a> and <a href="/services/sea-freight/">sea freight</a>, or <a href="/get-a-quote/">request a shipment-specific quote</a>.</p>
+</section>
+""")
+
+_append_body("/services/door-to-door", """
+<section data-internal-pages-20261225="door-to-door">
+<h2>Door-to-door freight, leg by leg</h2>
+<ul>
+<li>Supplier collection at origin.</li>
+<li>Sea, air, road or rail freight, booked per shipment.</li>
+<li>UK customs clearance, duty and import VAT handling where in scope.</li>
+<li>Final delivery to warehouse, shop, site or fulfilment centre.</li>
+</ul>
+<p>Read <a href="/blog/door-to-door-cargo-shipping-explained/">door-to-door cargo explained</a>, compare <a href="/services/">all freight services</a>, or <a href="/get-a-quote/">request an itemised door-to-door quote</a>.</p>
+</section>
+""")
+
+_append_body("/freight-forwarder-manchester", """
+<section data-internal-pages-20261225="manchester">
+<h2>Services for Manchester and North West importers</h2>
+<ul>
+<li><a href="/services/sea-freight/">Sea freight</a> through UK ports and <a href="/services/air-freight/">air freight</a> including Manchester Airport.</li>
+<li><a href="/services/road-freight/">European road freight</a> and <a href="/services/customs-clearance/">UK customs clearance</a>.</li>
+<li>Delivery to warehouses, shops, sites and fulfilment centres across the North West.</li>
+</ul>
+<p>Read <a href="/blog/how-to-choose-cargo-shipping-company/">how to choose a cargo shipping company</a> or <a href="/get-a-quote/">request a Manchester freight quote</a>.</p>
+</section>
+""")
+
+_append_body("/cargo-shipping-company", """
+<section data-internal-pages-20261225="cargo-company">
+<h2>Guides for UK importers</h2>
+<ul>
+<li><a href="/blog/cargo-shipping-guide-uk-importers/">Cargo shipping: what it means and how to get it right</a>.</li>
+<li><a href="/blog/international-freight-forwarding-guide/">International freight forwarding once a border is involved</a>.</li>
+<li><a href="/blog/container-shipping-companies-vs-freight-forwarders/">Container shipping companies vs freight forwarders</a>.</li>
+</ul>
+</section>
+""")
+
+_append_body("/routes", """
+<section data-internal-pages-20261225="routes-hub">
+<h2>Choosing a route</h2>
+<p>The best route depends on origin, cargo size, weight, value and deadline. European road freight can reroute between crossings; deep-sea arrivals are tied to the discharge port.</p>
+<ul>
+<li>Asia: <a href="/routes/china-to-uk/">China</a>, <a href="/routes/vietnam-to-uk/">Vietnam</a>, <a href="/routes/india-to-uk/">India</a> and <a href="/routes/pakistan-to-uk/">Pakistan</a> to the UK.</li>
+<li>Europe: <a href="/routes/germany-to-uk/">Germany</a>, <a href="/routes/france-to-uk/">France</a>, <a href="/routes/netherlands-to-uk/">Netherlands</a>, <a href="/routes/italy-to-uk/">Italy</a> and <a href="/routes/poland-to-uk/">Poland</a> to the UK.</li>
+<li>Exports: <a href="/routes/uk-to-france/">UK to France</a>, <a href="/routes/uk-to-belgium/">UK to Belgium</a>, <a href="/routes/uk-to-pakistan/">UK to Pakistan</a> and <a href="/routes/uk-to-india/">UK to India</a>.</li>
+</ul>
+<p>Read <a href="/blog/international-freight-forwarding-guide/">the international freight forwarding guide</a> and <a href="/blog/sea-freight-fcl-lcl-port-delay-guide/">FCL vs LCL and port-delay planning</a> before you book.</p>
+</section>
+""")
+
+_append_body("/get-a-quote", """
+<section data-internal-pages-20261225="quote-guide">
+<h2>Before you request a quote</h2>
+<p>Read <a href="/blog/accurate-freight-shipping-quote-guide/">getting an accurate freight shipping quote</a> and <a href="/blog/door-to-door-cargo-shipping-explained/">door-to-door cargo explained</a> so quotes are comparable on the same scope.</p>
+</section>
+""")
+
+_append_body("/contact", """
+<section data-internal-pages-20261225="contact-links">
+<h2>Useful pages before you get in touch</h2>
+<ul>
+<li><a href="/blog/accurate-freight-shipping-quote-guide/">Getting an accurate freight shipping quote</a>.</li>
+<li><a href="/sitemap/">Full sitemap</a> of Carrgo services, routes and guides.</li>
+</ul>
+</section>
+""")
+
+_append_body("/routes/china-to-uk", """
+<section data-internal-pages-20261225="china-guides">
+<h2>China to UK guides</h2>
+<ul>
+<li><a href="/blog/ocean-freight-shipping-costs-surcharges/">Ocean freight costs and surcharges explained</a>.</li>
+<li><a href="/blog/air-freight-services-when-to-use-air-cargo/">When air cargo justifies the cost</a>.</li>
+</ul>
+</section>
+""")
+
+_append_body("/routes/usa-to-uk", """
+<section data-internal-pages-20261225="usa-guides">
+<h2>USA to UK guides</h2>
+<ul>
+<li><a href="/blog/air-freight-services-when-to-use-air-cargo/">When air cargo justifies the cost</a>.</li>
+</ul>
+</section>
+""")
+
+# Port hub links: every port evidence page linked from the comparison tool.
+_port_links = "".join(
+    f'<li><a href="/ports/{slug}/">{name} port status evidence</a></li>'
+    for slug, name in PORT_EVIDENCE_NAMES.items())
+_append_body("/tools/port-comparison", f"""
+<section data-internal-pages-20261225="port-hub">
+<h2>Port evidence pages</h2>
+<ul>{_port_links}</ul>
+<p>Each page states what is verified and what remains unknown. Unknown does not mean normal operations.</p>
+</section>
+""")
+
 
 STATIC_REDIRECTS = {
     "/port-intelligence": "/resources/port-congestion-tracker",
@@ -2823,6 +3160,138 @@ def apply_ctr_citation_20261225(output_dir):
         page.write_text(h, encoding="utf-8"); print("ctr/citation applied", rel)
 
 
+
+def apply_internal_pages_20261225(output_dir):
+    """Approved 25 Dec 2026 (idempotent): on-page fixes for preserved
+    pages the ROUTES dict does not generate, plus a heading guarantee.
+
+    - Trim the two meta descriptions over 155 chars (description, og and
+      twitter copies kept in sync).
+    - Trim titles over 60 chars (title, og:title, twitter:title synced).
+    - Date each congestion-report archive edition H1 so no two pages
+      share an H1; the main report keeps its current-edition H1.
+    - Link every dated edition from the tracker and main report so
+      archive editions are not single-inlink pages.
+    - Guarantee heading structure on indexable pages: at least one H2,
+      no empty H2/H3, no H3 before the first H2.
+    """
+    meta_trims = {
+        "routes/uk-to-belgium/index.html":
+            "Freight from the UK to Belgium via ferry, Channel Tunnel and "
+            "container services to Antwerp and Zeebrugge, with customs "
+            "coordinated. Get a quote.",
+        "routes/uk-to-france/index.html":
+            "Road freight from the UK to France via Dover-Calais and "
+            "Channel Tunnel, with UK export and French import customs "
+            "coordinated. Get a quote.",
+    }
+    title_trims = {
+        "UK-India CETA Tariffs 2027: 1 January Step-Down Guide | Carrgo":
+            "UK-India CETA Tariffs 2027: Step-Down Guide | Carrgo",
+        "UK &amp; Ireland Port Inbound Vessels Data — 18 Dec 2026 | Carrgo":
+            "UK &amp; Ireland Port Inbound Data — 18 Dec 2026 | Carrgo",
+        "UK & Ireland Port Inbound Vessels Data — 18 Dec 2026 | Carrgo":
+            "UK & Ireland Port Inbound Data — 18 Dec 2026 | Carrgo",
+        "Shipping from France to UK | DDP Door-to-Door &amp; Customs | Carrgo":
+            "Shipping from France to UK | DDP &amp; Customs | Carrgo",
+        "Shipping from France to UK | DDP Door-to-Door & Customs | Carrgo":
+            "Shipping from France to UK | DDP & Customs | Carrgo",
+        "Shipping from Germany to UK | DDP Door-to-Door &amp; Customs | Carrgo":
+            "Shipping from Germany to UK | DDP &amp; Customs | Carrgo",
+        "Shipping from Germany to UK | DDP Door-to-Door & Customs | Carrgo":
+            "Shipping from Germany to UK | DDP & Customs | Carrgo",
+        "Shipping from Switzerland to UK | Road Freight &amp; Customs | Carrgo":
+            "Shipping from Switzerland to UK | Road &amp; Customs | Carrgo",
+        "Shipping from Switzerland to UK | Road Freight & Customs | Carrgo":
+            "Shipping from Switzerland to UK | Road & Customs | Carrgo",
+        "Shipping from USA to UK | DDP Door-to-Door &amp; Customs | Carrgo":
+            "Shipping from USA to UK | DDP &amp; Customs | Carrgo",
+        "Shipping from USA to UK | DDP Door-to-Door & Customs | Carrgo":
+            "Shipping from USA to UK | DDP & Customs | Carrgo",
+        "Free Port Delay Cost Calculator | Demurrage &amp; Detention | Carrgo":
+            "Free Port Delay Cost Calculator | Carrgo",
+        "Free Port Delay Cost Calculator | Demurrage & Detention | Carrgo":
+            "Free Port Delay Cost Calculator | Carrgo",
+    }
+    editions = ["2026-09-11", "2026-09-18", "2026-09-25", "2026-10-09",
+                "2026-10-16", "2026-10-23", "2026-10-30", "2026-12-18",
+                "2026-12-23"]
+    edition_links = (
+        '<section data-internal-pages-20261225="editions">'
+        '<h2>Dated report editions</h2><ul>'
+        + "".join(
+            f'<li><a href="/resources/uk-port-congestion-report/{d}/">'
+            f'UK port congestion report — {d} edition</a></li>'
+            for d in editions)
+        + '</ul><p>Each edition is a dated snapshot. Check the date '
+          'before using it to plan a shipment; unknown does not mean '
+          'normal operations.</p></section>')
+
+    for page in sorted(output_dir.rglob("*.html")):
+        if page.name == "404.html":
+            continue
+        rel = page.relative_to(output_dir).as_posix()
+        html = page.read_text(encoding="utf-8", errors="ignore")
+        orig = html
+        if re.search(r'<meta http-equiv="refresh"|<h1>Redirecting</h1>',
+                     html, re.I):
+            continue
+        if rel in meta_trims:
+            new_meta = meta_trims[rel]
+            for pat in (r'(<meta name="description" content=")[^"]*(")',
+                        r'(<meta property="og:description" content=")[^"]*(")',
+                        r'(<meta name="twitter:description" content=")[^"]*(")'):
+                html = re.sub(pat, r"\g<1>" + new_meta + r"\g<2>", html,
+                              count=1)
+        for old_title, new_title in title_trims.items():
+            if old_title in html:
+                html = html.replace(old_title, new_title)
+        # Date archive-edition H1s (genuine duplicates before this fix).
+        m = re.match(r"resources/uk-port-congestion-report/(\d{4}-\d{2}-\d{2})/index\.html$", rel)
+        if m:
+            dated = ("UK &amp; Ireland Port Congestion Report — "
+                     + m.group(1) + " edition")
+            html = re.sub(r"(<h1[^>]*>)[^<]*(</h1>)",
+                          r"\g<1>" + dated + r"\g<2>", html, count=1)
+        if rel in ("resources/port-congestion-tracker/index.html",
+                   "resources/uk-port-congestion-report/index.html"):
+            if 'data-internal-pages-20261225="editions"' not in html:
+                html = (html.replace("</main>", edition_links + "</main>", 1)
+                        if "</main>" in html
+                        else html.replace("</body>", edition_links + "</body>", 1))
+        robots = re.search(r'<meta name="robots" content="([^"]*)"', html, re.I)
+        if robots and "noindex" in robots.group(1).lower():
+            if html != orig:
+                page.write_text(html, encoding="utf-8")
+                print("internal-pages applied", rel)
+            continue
+        # Heading guarantee: no empty headings, H3 only after an H2,
+        # and at least one H2 on every indexable page.
+        html = re.sub(r"<h([23])[^>]*>\s*</h\1>", "", html, flags=re.I)
+        first_h2 = re.search(r"<h2[\s>]", html, re.I)
+        first_h3 = re.search(r"<h3[\s>]", html, re.I)
+        if first_h3 and (not first_h2 or first_h3.start() < first_h2.start()):
+            head, tail = html[:first_h3.start()], html[first_h3.start():]
+            tail = re.sub(r"<h3(\s[^>]*)?>", r"<h2\1>", tail, count=1, flags=re.I)
+            tail = re.sub(r"</h3>", "</h2>", tail, count=1, flags=re.I)
+            html = head + tail
+            first_h2 = re.search(r"<h2[\s>]", html, re.I)
+        if not first_h2:
+            block = ('<section data-internal-pages-20261225="heading">'
+                     '<h2>Plan your shipment with Carrgo</h2>'
+                     '<p>Compare <a href="/services/">freight services</a> '
+                     'and <a href="/routes/">shipping routes</a>, check '
+                     '<a href="/services/customs-clearance/">UK customs '
+                     'clearance</a>, or <a href="/get-a-quote/">request a '
+                     'shipment-specific quote</a>.</p></section>')
+            html = (html.replace("</main>", block + "</main>", 1)
+                    if "</main>" in html
+                    else html.replace("</body>", block + "</body>", 1))
+        if html != orig:
+            page.write_text(html, encoding="utf-8")
+            print("internal-pages applied", rel)
+
+
 def main():
     """Generate all static files and push to gh-pages."""
     
@@ -2942,6 +3411,7 @@ def main():
     apply_cannibalisation_passages(gh_pages_dir)
     apply_package_b_and_christmas(gh_pages_dir)
     apply_ctr_citation_20261225(gh_pages_dir)
+    apply_internal_pages_20261225(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
