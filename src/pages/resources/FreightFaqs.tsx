@@ -69,11 +69,11 @@ const categories: FaqCategory[] = [
       },
       {
         question: 'How do I find my commodity code (HS code)?',
-        answer: 'Use the UK Trade Tariff tool on GOV.UK to find your commodity code. The code is an 8-digit number classifying your goods for customs duty and VAT purposes. Getting the correct code is essential — wrong codes can lead to overpayment, underpayment penalties, or shipment seizures.',
+        answer: 'Use the UK Trade Tariff tool on GOV.UK to find your commodity code. UK import declarations use the full 10-digit code (8 digits for exports), classifying your goods for customs duty and VAT purposes. Getting the correct code is essential — wrong codes can lead to overpayment, underpayment penalties, or shipment seizures.',
       },
       {
         question: 'What customs duties will I pay on imports?',
-        answer: 'Import duty depends on your commodity code, origin country and any trade agreements. The UK has tariff rates from 0% to over 20%. VAT at 20% is payable on most imports on the total value including shipping and duty. We calculate all costs upfront in our quotes.',
+        answer: 'Import duty depends on your commodity code, origin country and any trade agreements. Check the UK Trade Tariff for the rate for your goods and origin. Import VAT is payable at the applicable rate (the standard rate is 20% where it applies) on the total value including shipping and duty. We calculate all costs upfront in our quotes.',
       },
       {
         question: 'Can Carrgo handle customs clearance for me?',

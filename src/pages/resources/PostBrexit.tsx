@@ -210,7 +210,7 @@ export default function PostBrexit() {
             </h2>
             <div className="bg-white rounded-xl border p-6">
               <p className="text-gray-600 leading-relaxed mb-4">
-                Every product imported into the UK must be classified with a commodity code (also called an HS code or tariff code). This 8-digit number determines the rate of duty, VAT, and any import restrictions that apply to your goods.
+                Every product imported into the UK must be classified with a commodity code (also called an HS code or tariff code). UK import declarations use the full 10-digit code (8 digits for exports); it determines the rate of duty, VAT, and any import restrictions that apply to your goods.
               </p>
               <div className="grid sm:grid-cols-3 gap-4 mb-6">
                 <article className="bg-brand-50 rounded-lg p-4 text-center">
@@ -290,7 +290,7 @@ export default function PostBrexit() {
               <article className="bg-white rounded-xl border p-6">
                 <h3 className="font-semibold text-gray-900 mb-3">Import VAT</h3>
                 <p className="text-sm text-gray-600 mb-3">
-                  Most imports attract 20% VAT calculated on the total value including goods value, duty, shipping and insurance.
+                  Import VAT is charged at the applicable rate (the standard rate is 20% where it applies), calculated on the total value including goods value, duty, shipping and insurance.
                 </p>
                 <p className="text-sm text-gray-600">
                   VAT-registered businesses can reclaim import VAT on their VAT return using the C79 certificate.
@@ -341,7 +341,7 @@ export default function PostBrexit() {
                 },
                 {
                   title: 'Forgetting about VAT',
-                  desc: 'Many new importers budget for duty and shipping but forget the 20% import VAT. Use PVA or factor this into your cash flow planning.',
+                  desc: 'Many new importers budget for duty and shipping but forget import VAT. Use PVA or factor this into your cash flow planning.',
                 },
               ].map((m) => (
                 <article key={m.title} className="bg-white rounded-lg border border-amber-200 p-5 flex gap-4">
