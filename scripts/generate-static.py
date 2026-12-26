@@ -25,27 +25,30 @@ ROUTES = {
     "/": {
         "title": "UK Freight Forwarder | Sea, Air & Customs Quotes | Carrgo",
         "description": "UK freight forwarder: sea, air and door-to-door imports with customs, delivery and dated UK port evidence. Get an itemised quote.",
-        "keywords": "cargo services uk, freight forwarder uk, freight forwarding company uk, shipping and cargo services, cargo transportation, cargo logistics, cargo freight forwarding, cargo forwarder, cargo shippers, cargo shipping company, freight forwarder near me, shipping company uk, logistics company, freight company, customs clearance agents uk, import shipping uk, export shipping uk, freight quote uk, manchester freight",
+        "keywords": "freight forwarder uk, china to uk shipping, usa to uk shipping, customs clearance uk, sea freight uk",
         "canonical": "https://www.carrgo.co.uk/",
-        "h1": "UK Cargo Services, Shipping and Freight Forwarding",
+        "h1": "UK Freight Forwarder for Cargo Shipping and Customs",
         "staticBody": """
 <h2>Cargo services for UK importers and exporters</h2>
 <p>Carrgo is a UK freight forwarder for businesses that need cargo services, shipping and cargo support by sea, air, road or rail. We handle collection, freight booking, customs clearance, tracking and final delivery in one quote.</p>
-<p>Use Carrgo when you are comparing cargo shippers, cargo freight forwarding, a cargo shipping company, cargo transportation or a cargo forwarder for UK imports and exports.</p>
-<p><a href="https://www.carrgo.co.uk/cargo-shipping-company/">Compare cargo shipping company services</a> before you request a quote.</p>
+<p>Compare Carrgo with other UK freight forwarders on total landed scope — freight, customs, port charges and delivery — not on the ocean rate alone.</p>
+<p><a href="https://www.carrgo.co.uk/cargo-shipping-company/">Compare freight forwarding services</a> before you request a quote.</p>
 <h2>Customs clearance UK, China to UK and USA to UK shipping</h2>
 <p>Need customs clearance in the UK? We clear your goods at UK ports. We work out duty and VAT. We book delivery to your door. One quote covers it all.</p>
 <ul>
 <li><a href="https://www.carrgo.co.uk/services/customs-clearance/">Customs clearance UK</a> — import and export entries, duty and VAT.</li>
 <li><a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK shipping</a> — sea, rail and air, door to door.</li>
 <li><a href="https://www.carrgo.co.uk/routes/usa-to-uk/">USA to UK shipping</a> — sea and air freight with customs included.</li>
-<li><a href="https://www.carrgo.co.uk/services/sea-freight/">Sea freight to the UK</a> — full loads and shared loads.</li>
+<li><a href="https://www.carrgo.co.uk/services/sea-freight/">Sea freight UK</a> — full loads and shared loads.</li>
 <li><a href="https://www.carrgo.co.uk/services/air-freight/">Air freight to the UK</a> — fast door-to-door delivery.</li>
 </ul>
 <p>How it works is simple. You send us the goods, weight and size. We send one clear quote. The quote lists each cost. There are no hidden fees. We then book the ship or plane. We clear customs. We deliver to your warehouse.</p>
+<h2>What your itemised quote includes</h2>
+<p>Every Carrgo quote separates: origin collection and export customs; ocean, air or rail freight with its charging basis (per CBM for LCL, per container for FCL, chargeable weight for air); UK port and devanning charges; CDS customs entry, duty and import VAT treatment (including postponed VAT accounting where eligible); and final delivery to your warehouse or Amazon FBA centre. The validity period and exclusions — such as examination, storage and demurrage or detention — are stated on the quote, so you can compare any forwarder on the same scope.</p>
+<p>To quote we need: origin, destination postcode, goods description and commodity code if known, weight, dimensions or CBM, Incoterm and ready date. See <a href="/services/customs-clearance/">customs clearance UK</a>, <a href="/routes/china-to-uk/">China to UK shipping</a> and the dated <a href="/resources/uk-port-congestion-report/">UK port congestion report (23 Dec 2026)</a> before you book.</p>
 <p>Compare <a href="https://www.carrgo.co.uk/services/air-freight/">door-to-door air freight</a>, <a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK shipping</a> and <a href="https://www.carrgo.co.uk/routes/turkey-to-uk/">Turkey to UK freight</a> for your route and delivery requirements.</p>
 <p data-bridge-release="2026-12-21">Shipping from Europe or further afield? Compare <a href="/routes/germany-to-uk/">Germany to UK road and sea freight</a>, <a href="/routes/usa-to-uk/">USA to UK shipping</a>, <a href="/routes/vietnam-to-uk/">Vietnam to UK freight</a> and <a href="/routes/france-to-uk/">France to UK freight</a> for your origin, then check <a href="/services/customs-clearance/">UK customs clearance</a> before you book — port conditions, transit and clearance are planned together in one itemised quote.</p>
-<p>Before you book, check the dated <a href="/resources/uk-port-congestion-report/">UK port congestion report (18 Dec 2026)</a> and <a href="/resources/port-congestion-tracker/">UK port evidence tracker</a>, then read the <a href="/guides/customs-clearance/">UK customs clearance guide</a>. Browse all <a href="https://www.carrgo.co.uk/services/">freight services</a>, or read <a href="https://www.carrgo.co.uk/news/">Carrgo Freight News</a> for dated updates with sources and methodology.</p>
+<p>Before you book, check the dated <a href="/resources/uk-port-congestion-report/">UK port congestion report (23 Dec 2026)</a> and <a href="/resources/port-congestion-tracker/">UK port evidence tracker</a>, then read the <a href="/guides/customs-clearance/">UK customs clearance guide</a>. Browse all <a href="https://www.carrgo.co.uk/services/">freight services</a>, or read <a href="https://www.carrgo.co.uk/news/">Carrgo Freight News</a> for dated updates with sources and methodology.</p>
 <p>New to importing? Start with the <a href="https://www.carrgo.co.uk/guides/">UK import guides</a>. North West businesses can see <a href="https://www.carrgo.co.uk/freight-forwarder-manchester/">freight forwarder Manchester</a> and <a href="https://www.carrgo.co.uk/customs-clearance-manchester/">customs clearance Manchester</a>, or browse the <a href="https://www.carrgo.co.uk/sitemap/">full sitemap</a>.</p>
 """,
         "ogImage": "https://www.carrgo.co.uk/og-image.png",
@@ -83,7 +86,7 @@ ROUTES = {
                 "@type": "FAQPage",
                 "mainEntity": [
                     {"@type": "Question", "name": "How much does sea freight from China to the UK cost?", "acceptedAnswer": {"@type": "Answer", "text": "The price depends on the collection point, destination, cargo dimensions, weight, commodity, Incoterm, customs scope and current carrier charges. Carrgo prepares a shipment-specific FCL or LCL quote after reviewing those details."}},
-                    {"@type": "Question", "name": "How long does sea freight from China to the UK take?", "acceptedAnswer": {"@type": "Answer", "text": "Sea freight from Shanghai or Shenzhen to Felixstowe takes 25-35 days. China-UK rail via the New Silk Road takes 14-20 days. Air freight takes 3-5 days door-to-door."}},
+                    {"@type": "Question", "name": "How long does sea freight from China to the UK take?", "acceptedAnswer": {"@type": "Answer", "text": "Indicative port-to-port windows: sea Shanghai or Shenzhen to Felixstowe 25-35 days; China-UK rail 14-20 days; air 3-5 days airport-to-airport. Door-to-door is longer and depends on collection, sailing or flight schedule, port conditions, customs and final delivery. Your quote states the basis and window for your shipment."}},
                     {"@type": "Question", "name": "Does Carrgo handle UK and Ireland customs clearance?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Carrgo handles UK and Ireland import customs declarations, duty calculations and port release at all major UK and Irish ports including Belfast and Dublin."}},
                     {"@type": "Question", "name": "Can Carrgo ship to Amazon FBA warehouses in the UK?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Carrgo supports FBA-compliant shipping, customs clearance, carton prep and final-mile delivery to Amazon fulfilment centres across the UK."}},
                     {"@type": "Question", "name": "Do I need an EORI number to import into the UK?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You need a UK EORI number starting with GB to import goods into Great Britain, and an XI EORI number for Northern Ireland. Carrgo can guide you through the registration process."}},
@@ -459,11 +462,11 @@ ROUTES = {
         ]
     },
     "/services/customs-clearance": {
-        "title": "UK Customs Clearance | Import & Export Quote | Carrgo",
+        "title": "Customs Clearance UK | Import & Export Quote | Carrgo",
         "description": "UK customs clearance at Felixstowe, Southampton, London Gateway and UK airports: CDS declarations, duty and VAT handled. Request an itemised quote.",
         "keywords": "customs clearance uk, customs declaration support, import customs clearance, export customs declaration, cds declaration, commodity code checks",
         "canonical": "https://www.carrgo.co.uk/services/customs-clearance",
-        "h1": "UK Customs Clearance for Imports and Exports",
+        "h1": "Customs Clearance UK for Imports and Exports",
         "staticBody": """
 <h2>Customs-clearance support based on the shipment facts</h2>
 <p>Carrgo coordinates the information, documents and declaration scope needed for a UK import or export movement. The service can sit alongside sea, air or road freight, or support a customs-only enquiry where the transport details are already known.</p>
@@ -711,7 +714,7 @@ ROUTES = {
     "/routes/china-to-uk": {
         "title": "China to UK Shipping | DDP Door-to-Door Quote | Carrgo",
         "description": "China to UK shipping by sea, air and rail to Felixstowe, Southampton and London Gateway, with DDP customs and door delivery. Request an itemised quote.",
-        "keywords": "shipping from china to uk, china to uk freight, sea freight china to uk, import from china",
+        "keywords": "china to uk shipping, shipping from china to uk, china to uk freight, sea freight china to uk, import from china",
         "canonical": "https://www.carrgo.co.uk/routes/china-to-uk",
         "h1": "Shipping from China to UK — Sea, Air &amp; Rail Freight",
         "ogImage": "https://www.carrgo.co.uk/og-image.png",
@@ -859,19 +862,19 @@ ROUTES = {
         ]
     },
     "/routes/usa-to-uk": {
-        "title": "Shipping from USA to UK | DDP & Customs | Carrgo",
+        "title": "USA to UK Shipping | DDP & Customs | Carrgo",
         "description": "DDP shipping USA to UK: sea from New York, Savannah, Houston and LA to Felixstowe/Southampton, air 1-3 days, customs clearance included.",
         "keywords": "usa to uk freight forwarder, sea freight usa to uk, usa to uk shipping, shipping from usa to uk, cargo from usa to uk, air freight usa to uk, us freight forwarder uk, new york to felixstowe, los angeles to southampton, transatlantic freight",
         "canonical": "https://www.carrgo.co.uk/routes/usa-to-uk",
-        "h1": "USA to UK Freight Forwarder for Sea &amp; Air Cargo",
+        "h1": "USA to UK Shipping — Sea &amp; Air Freight Forwarder",
         "staticBody": """
 <h2>USA to UK freight forwarding with customs included</h2>
 <p>For importers comparing USA to UK shipping options, the best route depends on coast, cargo size and urgency. East Coast sea freight is usually fastest by ocean, West Coast cargo normally takes longer via the Panama Canal, and air freight is the right option for urgent stock, samples and high-value goods.</p>
 <p>Carrgo gives one quote covering freight, customs clearance and UK delivery, so you can compare sea freight USA to UK against air freight without chasing separate port, customs and haulage costs.</p>
 <ul>
-<li><strong>East Coast sea:</strong> 10-15 days to UK ports.</li>
-<li><strong>West Coast sea:</strong> 25-30 days via Panama.</li>
-<li><strong>Air freight:</strong> 1-3 days from major US airports.</li>
+<li><strong>East Coast sea:</strong> indicative 10-15 days port-to-port to UK ports.</li>
+<li><strong>West Coast sea:</strong> indicative 25-30 days port-to-port via Panama.</li>
+<li><strong>Air freight:</strong> indicative 1-3 days airport-to-airport from major US airports.</li>
 <li><strong>Included:</strong> US collection, UK customs and delivery.</li>
 </ul>
 """,
@@ -901,7 +904,7 @@ ROUTES = {
                         "name": "How long does sea freight from the USA to UK take?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Sea freight from the US East Coast to the UK takes 10 to 15 days port-to-port. From the US West Coast via the Panama Canal, expect 25 to 30 days. Air freight from major US airports to the UK takes 1 to 3 days."
+                            "text": "Indicative windows: sea freight from the US East Coast to the UK 10 to 15 days port-to-port; US West Coast via the Panama Canal 25 to 30 days port-to-port; air freight from major US airports to the UK 1 to 3 days airport-to-airport. Door-to-door is longer; your quote states the basis and window for your shipment."
                         }
                     },
                     {
@@ -1105,10 +1108,10 @@ ROUTES = {
     },
     "/resources/port-congestion-tracker": {
         "title": "UK Port Congestion Tracker | Updated 18 Dec 2026 | Carrgo",
-        "description": "Port congestion tracker for 17 UK and Ireland ports, checked 18 Dec 2026: primary-source operating notices for Felixstowe, Southampton and London Gateway.",
+        "description": "UK port congestion tracker for 17 UK and Ireland ports, checked 18 Dec 2026: dated port congestion UK evidence for Felixstowe, Southampton and London Gateway.",
         "keywords": "uk port congestion evidence, port operating notices, felixstowe port status, southampton port status, liverpool port notices, dublin port notices",
         "canonical": "https://www.carrgo.co.uk/resources/port-congestion-tracker/",
-        "h1": "UK &amp; Ireland Port Congestion Tracker", "staticBody": """<p>Felixstowe snapshot (18 Dec 2026): 4 inbound / 47 events in the latest.json source used by the congestion report.</p><h2>Plan your shipment</h2><ul><li><a href="https://www.carrgo.co.uk/resources/uk-port-congestion-report/">UK port congestion report — 18 Dec 2026</a></li><li><a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/pakistan-to-uk/">Pakistan to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/india-to-uk/">India to UK freight</a></li><li><a href="https://www.carrgo.co.uk/resources/post-brexit-customs-guide/">UK customs clearance guide</a></li><li><a href="https://www.carrgo.co.uk/routes/germany-to-uk/">Germany to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/usa-to-uk/">USA to UK shipping</a></li><li><a href="https://www.carrgo.co.uk/routes/vietnam-to-uk/">Vietnam to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/france-to-uk/">France to UK freight</a></li><li><a href="https://www.carrgo.co.uk/get-a-quote/">Get a freight quote</a></li></ul><section data-cite-dataset="2026-12-18"><h2>Cite this dataset</h2><p>Figshare DOI: <a href="https://doi.org/10.6084/m9.figshare.35491909">10.6084/m9.figshare.35491909</a>. Zenodo DOI: <a href="https://doi.org/10.5281/zenodo.25627250">10.5281/zenodo.25627250</a>. CC BY 4.0, dated 18 Dec 2026; inbound vessels observed is not a congestion score.</p></section><p>Port conditions affect each origin differently: European road freight can reroute between crossings, while deep-sea arrivals from China, Pakistan, Vietnam and the USA are tied to the discharge port. Check the dated evidence above, then plan the route and customs together.</p>""",
+        "h1": "UK Port Congestion Tracker — UK &amp; Ireland Ports", "staticBody": """<p>This tracker records dated UK port congestion evidence — port congestion in the UK and Ireland from primary-source operating notices, with unknowns kept unknown. For the latest dated edition see the <a href="/resources/uk-port-congestion-report/">UK port congestion report (23 Dec 2026)</a>.</p><p>Felixstowe snapshot (18 Dec 2026): 4 inbound / 47 events in the latest.json source used by the congestion report.</p><h2>Plan your shipment</h2><ul><li><a href="https://www.carrgo.co.uk/resources/uk-port-congestion-report/">UK port congestion report — 23 Dec 2026</a></li><li><a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK shipping</a></li><li><a href="https://www.carrgo.co.uk/routes/pakistan-to-uk/">Pakistan to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/india-to-uk/">India to UK freight</a></li><li><a href="https://www.carrgo.co.uk/resources/post-brexit-customs-guide/">UK customs clearance guide</a></li><li><a href="https://www.carrgo.co.uk/routes/germany-to-uk/">Germany to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/usa-to-uk/">USA to UK shipping</a></li><li><a href="https://www.carrgo.co.uk/routes/vietnam-to-uk/">Vietnam to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/france-to-uk/">France to UK freight</a></li><li><a href="https://www.carrgo.co.uk/get-a-quote/">Get a freight quote</a></li></ul><section data-cite-dataset="2026-12-18"><h2>Cite this dataset</h2><p>Figshare DOI: <a href="https://doi.org/10.6084/m9.figshare.35491909">10.6084/m9.figshare.35491909</a>. Zenodo DOI: <a href="https://doi.org/10.5281/zenodo.25627250">10.5281/zenodo.25627250</a>. CC BY 4.0, dated 18 Dec 2026; inbound vessels observed is not a congestion score.</p></section><p>Port conditions affect each origin differently: European road freight can reroute between crossings, while deep-sea arrivals from China, Pakistan, Vietnam and the USA are tied to the discharge port. Check the dated evidence above, then plan the route and customs together.</p>""",
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     ,
         "structuredData": [
@@ -2577,6 +2580,18 @@ def apply_cannibalisation_passages(output_dir):
             elif "</body>" in _html: _html=_html.replace("</body>",_block+"</body>",1)
         _page.write_text(_html,encoding="utf-8"); print("bridges/P1 applied",_rel)
 
+
+    # SEO-104 (approved 26 Dec 2026): benchmark reconciliation, source-verified
+    _bench = ('<section data-congestion-benchmark="2026-12-16"><h2>How this compares with published waiting times</h2>'
+        '<p>Industry reporting of seaexplorer data dated 16 Dec 2026 put average vessel waiting at Felixstowe at 1.83 days (arrival delay 5.71 days), London Gateway at 2.00 days and Southampton at 2.38 days, with Felixstowe, London Gateway and Southampton on reduced operations. Carrgo\'s score is a dated composite snapshot, not a live waiting-time feed; use the waiting-time figures for booking decisions and confirm with your carrier or terminal. Source: <a href="https://mykn.kuehne-nagel.com/news/article/shipping-lines-suspend-southampton-calls-as">Kuehne+Nagel myKN, 16 Dec 2026</a>.</p>'
+        '<p>Carrier changes reported mid-Dec 2026 include MSC removing Felixstowe from its Mexico Gulf Express service (Le Havre substituted) and suspended Southampton calls — check the rotation before booking. Source: Kuehne+Nagel myKN, 16 Dec 2026 (link above).</p></section>')
+    _rp = output_dir / "resources/uk-port-congestion-report/index.html"
+    if _rp.exists():
+        _rh = _rp.read_text(encoding="utf-8", errors="ignore")
+        if "data-congestion-benchmark" not in _rh:
+            if "</main>" in _rh: _rh = _rh.replace("</main>", _bench + "</main>", 1)
+            elif "</body>" in _rh: _rh = _rh.replace("</body>", _bench + "</body>", 1)
+            _rp.write_text(_rh, encoding="utf-8"); print("congestion benchmark applied")
 
     # Approved 24 Dec 2026 items 2+4 (idempotent): stale 16 Dec edition
     # noindex/canonical, authority-page quote links, blog bridges, and
