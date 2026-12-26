@@ -3307,6 +3307,85 @@ def apply_internal_pages_20261225(output_dir):
             print("internal-pages applied", rel)
 
 
+def apply_instagram_internal_linking_20261226(output_dir):
+    """Owner-approved 26 Dec 2026: internal-linking tactic for 17 Carrgo
+    keywords (pallets/air-freight keywords removed by owner). One owner
+    page per keyword; up to 3 relevant source pages link to it. Where the
+    exact phrase already exists unlinked in body copy it is linked in
+    place; otherwise one natural sentence is added (grouped into a single
+    paragraph per source page). Idempotent via data-il-20261226 markers.
+    No new pages, no address/phone/WhatsApp, no cross-brand links."""
+    entries = [('freight forwarders', 'blog/container-shipping-companies-vs-freight-forwarders/', '/', 'inplace', 'freight forwarders', 'Compare Carrgo with other freight forwarders on total landed scope before you book.'), ('freight forwarders', 'services/container-shipping/', '/', 'inplace', 'freight forwarders', 'See how Carrgo compares with other freight forwarders for UK imports.'), ('freight forwarders', 'blog/freight-forwarding-services-explained/', '/', 'inplace', 'freight forwarders', 'Compare freight forwarders on scope, customs and delivery, not the ocean rate alone.'), ('freight forwarding', 'services/', '/', 'inplace', 'freight forwarding', 'Start with Carrgo freight forwarding for sea, air, road and rail imports.'), ('freight forwarding', 'resources/our-process/', '/', 'inplace', 'freight forwarding', 'This is how freight forwarding with Carrgo works, from quote to delivery.'), ('freight forwarding', 'blog/international-freight-forwarding-guide/', '/', 'inplace', 'freight forwarding', 'For freight forwarding into the UK, compare route, customs and delivery in one quote.'), ('cargo freight forwarder', 'blog/how-to-choose-cargo-shipping-company/', '/cargo-shipping-company/', 'sentence', 'cargo freight forwarder', 'Choosing a cargo freight forwarder comes down to route coverage, customs scope and itemised pricing.'), ('cargo freight forwarder', 'services/door-to-door/', '/cargo-shipping-company/', 'sentence', 'cargo freight forwarder in the UK', 'Carrgo acts as your cargo freight forwarder in the UK from supplier collection to final delivery.'), ('cargo freight forwarder', 'freight-forwarder-manchester/', '/cargo-shipping-company/', 'sentence', 'cargo freight forwarder', 'North West importers can use Carrgo as their cargo freight forwarder for sea, air and road cargo.'), ('logistics services', 'industries/ecommerce/', '/services/logistics/', 'sentence', 'logistics services', 'Our logistics services join inbound freight, customs and fulfilment delivery in one plan.'), ('logistics services', 'services/door-to-door/', '/services/logistics/', 'sentence', 'logistics services', 'Door-to-door freight sits inside wider logistics services covering consolidation and final delivery.'), ('logistics services', 'industries/manufacturing/', '/services/logistics/', 'sentence', 'UK logistics services', 'Manufacturers can plan raw-material imports through Carrgo UK logistics services.'), ('warehousing uk', 'services/logistics/', '/services/warehousing/', 'sentence', 'Warehousing UK', 'See Warehousing UK for storage, pick and pack alongside your inbound freight.'), ('warehousing uk', 'services/amazon-fba-freight/', '/services/warehousing/', 'sentence', 'warehousing UK', 'FBA sellers can combine freight with warehousing UK storage before booked delivery.'), ('warehousing uk', 'guides/customs-clearance/', '/services/warehousing/', 'sentence', 'UK warehousing', 'After clearance, UK warehousing can hold stock for pick, pack and onward delivery.'), ('ship from usa to uk', 'services/sea-freight/', '/routes/usa-to-uk/', 'sentence', 'ship from USA to UK', 'If you need to ship from USA to UK by sea, compare FCL and LCL options with customs included.'), ('ship from usa to uk', 'blog/cargo-shipping-guide-uk-importers/', '/routes/usa-to-uk/', 'sentence', 'shipping from the USA to the UK', 'For shipping from the USA to the UK, check sea and air options against your ready date.'), ('ship from usa to uk', 'resources/freight-faqs/', '/routes/usa-to-uk/', 'sentence', 'ship from the USA to the UK', 'To ship from the USA to the UK, send origin, weight and dimensions for an itemised quote.'), ('container shipping', 'services/sea-freight/', '/services/container-shipping/', 'inplace', 'container shipping', 'Compare container shipping options for FCL and LCL loads.'), ('container shipping', 'cargo-shipping-company/', '/services/container-shipping/', 'inplace', 'container shipping', 'For full and shared loads, compare container shipping with customs and delivery.'), ('container shipping', 'routes/pakistan-to-uk/', '/services/container-shipping/', 'inplace', 'container shipping', 'Compare container shipping from Pakistan with air options for your cargo.'), ('cargo shipping', 'blog/cargo-shipping-guide-uk-importers/', '/cargo-shipping-company/', 'inplace', 'cargo shipping', 'Carrgo cargo shipping covers collection, freight, customs and delivery in one quote.'), ('cargo shipping', 'blog/door-to-door-cargo-shipping-explained/', '/cargo-shipping-company/', 'inplace', 'cargo shipping', 'Door-to-door cargo shipping is quoted with customs and final delivery included.'), ('cargo shipping', 'freight-forwarder-manchester/', '/cargo-shipping-company/', 'inplace', 'cargo shipping', 'Manchester importers can arrange cargo shipping by sea, air and road through Carrgo.'), ('international shipping', 'routes/', '/services/', 'sentence', 'international shipping', 'Browse international shipping services by mode, then choose your route.'), ('international shipping', 'blog/international-freight-forwarding-guide/', '/services/', 'sentence', 'international shipping services', 'Carrgo international shipping services cover freight, customs and final delivery.'), ('international shipping', 'resources/shipping-guides/', '/services/', 'sentence', 'international shipping', 'Plan international shipping with the right documents, Incoterm and customs scope.'), ('logistics uk', 'services/warehousing/', '/services/logistics/', 'sentence', 'Logistics UK', 'Logistics UK planning joins storage with inbound freight and final delivery.'), ('logistics uk', 'resources/our-process/', '/services/logistics/', 'sentence', 'logistics in the UK', 'Our process covers logistics in the UK from booking through customs to delivery.'), ('logistics uk', 'industries/retail/', '/services/logistics/', 'sentence', 'UK logistics', 'Retailers can coordinate seasonal imports through Carrgo UK logistics.'), ('shipping quote', 'blog/accurate-freight-shipping-quote-guide/', '/get-a-quote/', 'inplace', 'shipping quote', 'Request a shipping quote with origin, weight and dimensions for an itemised price.'), ('shipping quote', 'contact/', '/get-a-quote/', 'inplace', 'shipping quote', 'For a shipping quote, send your cargo details through the quote form.'), ('shipping quote', 'salesforce-freight-quote-readiness/', '/get-a-quote/', 'sentence', 'shipping quote', 'When your data is ready, request a shipping quote for the actual shipment.'), ('international shipping quote', 'blog/accurate-freight-shipping-quote-guide/', '/get-a-quote/', 'sentence', 'international shipping quote', 'An international shipping quote should separate freight, customs, port charges and delivery.'), ('international shipping quote', 'routes/china-to-uk/', '/get-a-quote/', 'sentence', 'international shipping quote', 'Request an international shipping quote for your China shipment with customs scope stated.'), ('international shipping quote', 'services/ddp-shipping-uk/', '/get-a-quote/', 'sentence', 'international shipping quote', 'Ask for an international shipping quote that states who is importer of record.'), ('freight forwarder uk', 'services/road-freight/', '/', 'inplace', 'freight forwarder uk', 'Carrgo is a freight forwarder UK businesses use for European road freight and customs.'), ('freight forwarder uk', 'about/', '/', 'sentence', 'freight forwarder in the UK', 'Carrgo is a freight forwarder in the UK for commercial importers and exporters.'), ('freight forwarder uk', 'resources/freight-faqs/', '/', 'sentence', 'UK freight forwarder', 'As a UK freight forwarder, Carrgo quotes freight, customs and delivery together.'), ('freight forwarding companies', 'blog/freight-forwarding-services-explained/', '/', 'sentence', 'freight forwarding companies', 'Compare freight forwarding companies on included scope before choosing a quote.'), ('freight forwarding companies', 'blog/how-to-choose-cargo-shipping-company/', '/', 'sentence', 'freight forwarding companies in the UK', 'Shortlist freight forwarding companies in the UK by route coverage and itemised pricing.'), ('freight forwarding companies', 'resources/our-process/', '/', 'sentence', 'freight forwarding companies', 'Unlike many freight forwarding companies, Carrgo states exclusions on the quote.'), ('freight forwarder near me', 'contact/', '/', 'sentence', 'freight forwarder near me', 'Searching for a freight forwarder near me? Carrgo serves UK importers and exporters nationwide.'), ('freight forwarder near me', 'freight-forwarder-manchester/', '/', 'sentence', 'UK freight forwarder', 'If you want a UK freight forwarder rather than a local-only agent, start with Carrgo.'), ('freight forwarder near me', 'about/', '/', 'sentence', 'freight forwarder near you', 'Looking for a freight forwarder near you for commercial cargo? See what Carrgo covers.'), ('china to uk shipping', 'blog/sea-freight-fcl-lcl-port-delay-guide/', '/routes/china-to-uk/', 'sentence', 'shipping from China to the UK', 'For shipping from China to the UK, plan FCL or LCL around current port conditions.'), ('china to uk shipping', 'guides/woocommerce-importing/', '/routes/china-to-uk/', 'sentence', 'China to UK shipping', 'WooCommerce importers can plan China to UK shipping with customs and delivery included.'), ('china to uk shipping', 'resources/china-uk-rates-july-2026/', '/routes/china-to-uk/', 'sentence', 'China to UK shipping', 'For current China to UK shipping options, request a shipment-specific quote.'), ('customs clearance uk', 'guides/customs-clearance/', '/services/customs-clearance/', 'inplace', 'customs clearance uk', 'Use Carrgo customs clearance UK services for import and export entries.'), ('customs clearance uk', 'resources/post-brexit-customs-guide/', '/services/customs-clearance/', 'sentence', 'customs clearance in the UK', 'Carrgo handles customs clearance in the UK for commercial imports and exports.'), ('customs clearance uk', 'blog/uk-customs-clearance-process-2026.html', '/services/customs-clearance/', 'sentence', 'Customs clearance UK', 'Customs clearance UK scope, documents and duty treatment are confirmed on your quote.')]
+    by_source = {}
+    for entry in entries:
+        by_source.setdefault(entry[1], []).append(entry)
+    for source, items in by_source.items():
+        rel = source if source.endswith(".html") else source + "index.html"
+        page = output_dir / rel
+        if not page.exists():
+            print("internal-linking MISSING source", rel)
+            continue
+        html = page.read_text(encoding="utf-8", errors="ignore")
+        orig = html
+        added_sentences = []
+        for keyword, _source, owner, mode, anchor, sentence in items:
+            slug = re.sub(r"[^a-z0-9]+", "-", keyword.lower()).strip("-")
+            marker = 'data-il-20261226="' + slug + '"'
+            if marker in html:
+                continue
+            linked = False
+            if mode == "inplace":
+                # Link first unlinked exact-phrase occurrence in body text
+                # (outside links, headings, scripts and the head).
+                head_end = html.lower().find("</head>")
+                body = html[head_end:] if head_end != -1 else html
+                prefix = html[:len(html) - len(body)]
+                parts = re.split(r"(<a\b[^>]*>.*?</a>|<h[1-3]\b[^>]*>.*?</h[1-3]>|<script\b[^>]*>.*?</script>)",
+                                 body, flags=re.I | re.S)
+                for i, part in enumerate(parts):
+                    if re.match(r"<(a|h[1-3]|script)\b", part, re.I):
+                        continue
+                    # Only search text segments, never tag attributes.
+                    segs = re.split(r"(<[^>]+>)", part)
+                    for j, seg in enumerate(segs):
+                        if seg.startswith("<"):
+                            continue
+                        m = re.search(r"(?<![A-Za-z])" + re.escape(anchor) + r"(?![A-Za-z])", seg, re.I)
+                        if m:
+                            segs[j] = (seg[:m.start()]
+                                       + '<a href="' + owner + '" ' + marker + ">"
+                                       + seg[m.start():m.end()] + "</a>"
+                                       + seg[m.end():])
+                            parts[i] = "".join(segs)
+                            linked = True
+                            break
+                    if linked:
+                        break
+                if linked:
+                    html = prefix + "".join(parts)
+            if not linked:
+                m = re.search(re.escape(anchor), sentence, re.I)
+                sent = (sentence[:m.start()]
+                        + '<a href="' + owner + '" ' + marker + ">"
+                        + sentence[m.start():m.end()] + "</a>"
+                        + sentence[m.end():])
+                added_sentences.append(sent)
+        if added_sentences:
+            block = ('<section data-il-20261226-block="1"><h2>Related Carrgo services</h2><p>'
+                     + " ".join(added_sentences) + "</p></section>")
+            if "data-il-20261226-block" not in html:
+                anchor_tag = "<p><strong>Carrgo</strong> is the trading name"
+                if anchor_tag in html:
+                    html = html.replace(anchor_tag, block + anchor_tag, 1)
+                elif "</main>" in html:
+                    html = html.replace("</main>", block + "</main>", 1)
+                else:
+                    html = html.replace("</body>", block + "</body>", 1)
+        if html != orig:
+            page.write_text(html, encoding="utf-8")
+            print("internal-linking applied", rel)
+
+
 def main():
     """Generate all static files and push to gh-pages."""
     
@@ -3427,6 +3506,7 @@ def main():
     apply_package_b_and_christmas(gh_pages_dir)
     apply_ctr_citation_20261225(gh_pages_dir)
     apply_internal_pages_20261225(gh_pages_dir)
+    apply_instagram_internal_linking_20261226(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
