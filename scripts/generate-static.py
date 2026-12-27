@@ -2286,7 +2286,26 @@ STATIC_REDIRECTS = {
     "/routes/vietnamtouk": "/routes",
     "/routes/spaintouk": "/routes/spain-to-uk",
     "/portsoverview": "/resources/port-congestion-tracker",
+    # SEO-131 (owner approved 27 Dec 2026): GSC legacy 404s (49 clicks,
+    # 28 Nov-25 Dec) to their exact current equivalents only.
+    "/port-congestion-in-the-uk": "/resources/uk-port-congestion-report",
+    "/freight-forwarding-services-uk": "/services",
+    "/customs-clearance": "/services/customs-clearance",
+    "/road-freight": "/services/road-freight",
+    "/warehousing": "/services/warehousing",
+    "/contact-us": "/contact",
 }
+
+# Redirect targets that are preserved static pages, not ROUTES entries
+# (SEO-131): stub metadata only; the target page itself is not generated
+# or altered by the redirect loop.
+REDIRECT_TARGET_META = {
+    "/resources/uk-port-congestion-report": {
+        "h1": "UK Port Congestion Report",
+        "description": "Dated UK port congestion report for 17 UK and Ireland ports, with method, sources and limitations stated.",
+    },
+}
+
 
 def write_route_file(gh_pages_dir, route, html):
     """Write either /path/index.html or an exact .html file for GitHub Pages."""
@@ -3486,6 +3505,51 @@ def apply_keyword_internal_linking_20261227(output_dir):
             print("keyword-linking applied", rel)
 
 
+
+def apply_seo131_20261227(output_dir):
+    """Owner-approved 27 Dec 2026 (SEO-131): congestion/quote experiment.
+
+    GSC 28 Nov-25 Dec: congestion queries already win (uk port congestion
+    pos 6.3, CTR 8.6%; port congestion uk pos 6.9, CTR 9.7%), so the
+    report/tracker titles, H1s and metas are left untouched and the
+    legacy /port-congestion-in-the-uk/ 404 consolidates into the report
+    via STATIC_REDIRECTS. The one clearly missing piece is on the quote
+    owner: /get-a-quote/ never used the exact "cargo quote" phrase
+    (109 impressions, pos 58.1, CTR 0.9%). Add one short section there
+    naming what a cargo quote needs and linking the congestion report
+    and customs scope. Idempotent via data-seo131 marker. No rates,
+    transit times, superlatives, address, phone or WhatsApp added."""
+    page = output_dir / "get-a-quote/index.html"
+    if not page.exists():
+        print("seo131 MISSING get-a-quote/index.html")
+        return
+    html = page.read_text(encoding="utf-8", errors="ignore")
+    if 'data-seo131="cargo-quote"' in html:
+        return
+    block = (
+        '<section data-seo131="cargo-quote"><h2>Cargo quote for UK '
+        'imports and exports</h2><p>For a cargo quote, send the origin, '
+        'UK destination postcode, goods description and commodity code '
+        'if known, weight, dimensions or volume, Incoterm and '
+        'cargo-ready date. Carrgo itemises collection, freight, '
+        '<a href="/services/customs-clearance/">UK customs clearance</a> '
+        'and final delivery, and states exclusions before you commit. '
+        'Before booking, check the dated '
+        '<a href="/resources/uk-port-congestion-report/">UK port '
+        'congestion report</a> for the arrival port, then request the '
+        'quote on the same scope so port conditions, customs and '
+        'delivery are planned together.</p></section>')
+    anchor_tag = "<p><strong>Carrgo</strong> is the trading name"
+    if anchor_tag in html:
+        html = html.replace(anchor_tag, block + anchor_tag, 1)
+    elif "</main>" in html:
+        html = html.replace("</main>", block + "</main>", 1)
+    else:
+        html = html.replace("</body>", block + "</body>", 1)
+    page.write_text(html, encoding="utf-8")
+    print("seo131 applied get-a-quote/index.html")
+
+
 def main():
     """Generate all static files and push to gh-pages."""
     
@@ -3557,7 +3621,7 @@ def main():
         if source_route.rstrip("/") == target_route.rstrip("/") or source_route.endswith(".html/") or source_route.endswith(".xlsx/"):
             continue
 
-        target_meta = ROUTES.get(target_route)
+        target_meta = ROUTES.get(target_route) or REDIRECT_TARGET_META.get(target_route)
         if not target_meta:
             print(f"WARNING: missing redirect target metadata for {source_route} -> {target_route}")
             continue
@@ -3608,6 +3672,7 @@ def main():
     apply_internal_pages_20261225(gh_pages_dir)
     apply_instagram_internal_linking_20261226(gh_pages_dir)
     apply_keyword_internal_linking_20261227(gh_pages_dir)
+    apply_seo131_20261227(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
