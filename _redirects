@@ -162,5 +162,13 @@ http://carrgo-uk-website.netlify.app/* https://www.carrgo.co.uk/:splat 301!
 /routes/spaintouk /routes/spain-to-uk 301
 /portsoverview /resources/port-congestion-tracker 301
 
+# SEO-131 (owner approved 27 Dec 2026): GSC legacy 404s to exact equivalents
+/port-congestion-in-the-uk /resources/uk-port-congestion-report 301
+/freight-forwarding-services-uk /services 301
+/customs-clearance /services/customs-clearance 301
+/road-freight /services/road-freight 301
+/warehousing /services/warehousing 301
+/contact-us /contact 301
+
 # SPA fallback for client-side routing
 /* /index.html 200

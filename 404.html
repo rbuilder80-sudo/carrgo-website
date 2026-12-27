@@ -157,7 +157,13 @@
     "/industries/furnitureimportgermany": "/routes/germany-to-uk/",
     "/routes/vietnamtouk": "/routes/",
     "/routes/spaintouk": "/routes/spain-to-uk/",
-    "/portsoverview": "/resources/port-congestion-tracker/"
+    "/portsoverview": "/resources/port-congestion-tracker/",
+    "/port-congestion-in-the-uk": "/resources/uk-port-congestion-report/",
+    "/freight-forwarding-services-uk": "/services/",
+    "/customs-clearance": "/services/customs-clearance/",
+    "/road-freight": "/services/road-freight/",
+    "/warehousing": "/services/warehousing/",
+    "/contact-us": "/contact/"
 };
     const path = window.location.pathname;
     const target = redirects[path] || redirects[path.replace(/\/$/, '')] || redirects[path + '/'];
