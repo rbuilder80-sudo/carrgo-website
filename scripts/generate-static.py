@@ -410,12 +410,14 @@ ROUTES = {
     "/services/road-freight": {
         "title": "Road Freight Forwarder UK | European Haulage | Carrgo",
         "description": "Road freight forwarder for UK and European haulage. FTL and LTL transport from Germany, Netherlands, France, Spain and Ireland.",
-        "keywords": "road freight forwarder, road freight uk, european haulage, pallet shipping, groupage freight, ftl ltl uk",
+        "keywords": "road freight europe to uk, road freight forwarder, road freight uk, european haulage, groupage freight, ftl ltl uk",
         "canonical": "https://www.carrgo.co.uk/services/road-freight",
         "h1": "Road Freight Forwarder for UK &amp; Europe",
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     ,
         "staticBody": """
+<h2>Road freight from Europe to the UK</h2>
+<p>Carrgo arranges road freight from Europe to the UK for commercial importers: collection from European suppliers, ferry or Channel Tunnel routing, UK customs clearance and final delivery in one itemised quote. Full truckload (FTL) and part-load (LTL) groupage options are compared per shipment, so you only pay for the space and scope your cargo needs.</p>
 <p>Importing from Spain? <a href="/routes/spain-to-uk/">Compare Spain to UK freight options</a>.</p>
 <p>European road routes: <a href="/routes/italy-to-uk/">Italy to UK road freight</a> and <a href="/routes/poland-to-uk/">Poland to UK road freight</a>, with customs clearance and final delivery.</p>
 """,
@@ -438,12 +440,16 @@ ROUTES = {
     },
     "/services/rail-freight-china-uk": {
         "title": "Rail Freight China to UK | New Silk Road Shipping | Carrgo",
-        "description": "Rail freight from China to the UK via the New Silk Road in 14-20 days, with customs clearance and tracking. Request a shipment-specific quote.",
+        "description": "Rail freight from China to the UK via the China-Europe corridor, with customs clearance, tracking and final delivery. Request a shipment-specific quote.",
         "keywords": "rail freight china to uk, new silk road shipping, china rail freight, intermodal shipping",
         "canonical": "https://www.carrgo.co.uk/services/rail-freight-china-uk",
         "h1": "Rail Freight China to UK — New Silk Road Shipping",
-        "ogImage": "https://www.carrgo.co.uk/og-image.png"
-    ,
+        "ogImage": "https://www.carrgo.co.uk/og-image.png",
+        "staticBody": """
+<h2>Rail freight China to UK: what to send for a quote</h2>
+<p>For rail freight from China to the UK, send the supplier collection point, the UK delivery postcode, a cargo description with the commodity code if known, weight and dimensions, the Incoterm agreed with your supplier and the cargo-ready date. Carrgo then confirms the rail routing, UK customs scope, duty and import VAT handling, and final delivery on an itemised quote, with exclusions stated before you book.</p>
+<p>Rail suits cargo where sea freight is too slow for the deadline but air freight is hard to justify on cost. Compare it against <a href="/routes/china-to-uk/">all China to UK shipping options</a> on the same scope before deciding.</p>
+""",
         "structuredData": [
             {
                 "@context": "https://schema.org",
@@ -456,7 +462,7 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "Rail freight from China to the UK via the New Silk Road in 14-20 days, with customs clearance and tracking. Request a shipment-specific quote.",
+                "description": "Rail freight from China to the UK via the China-Europe corridor, with customs clearance, tracking and final delivery. Request a shipment-specific quote.",
                 "url": "https://www.carrgo.co.uk/services/rail-freight-china-uk"
             }
         ]
@@ -508,7 +514,7 @@ ROUTES = {
     "/services/door-to-door": {
         "title": "Door-to-Door Freight UK | Factory to Warehouse | Carrgo",
         "description": "Door-to-door cargo for UK importers: supplier collection, sea, air, road or rail freight, customs clearance and final delivery.",
-        "keywords": "door to door freight, door to door cargo, door to door shipping uk, factory to warehouse shipping, complete logistics uk, cargo shippers uk",
+        "keywords": "door to door shipping china to uk, door to door freight, door to door cargo, door to door shipping uk, factory to warehouse shipping, complete logistics uk",
         "canonical": "https://www.carrgo.co.uk/services/door-to-door",
         "h1": "Door-to-Door Freight — Factory to Warehouse Delivery",
         "staticBody": """
@@ -517,6 +523,9 @@ ROUTES = {
 <h2>What does door-to-door freight include?</h2>
 <p>A door-to-door freight quote can include supplier pickup, export paperwork, sea, air, road or rail freight, UK customs clearance, shipment tracking and delivery to your warehouse, shop, site or fulfilment centre.</p>
 <p>This is the right option when you want one freight forwarder to manage the whole shipment instead of coordinating a cargo shipper, customs broker and haulier separately.</p>
+<h2>Door-to-door shipping from China to the UK</h2>
+<p>For door-to-door shipping from China to the UK, Carrgo coordinates supplier collection in China, the international leg by sea, rail or air depending on cargo size and deadline, UK customs clearance, and delivery to your warehouse, shop, site or fulfilment centre. The quote itemises each leg and states who is importer of record, how duty and import VAT are handled, and what is excluded, so the China to UK door-to-door price is comparable before you commit.</p>
+<p>Compare the modes on the <a href="/routes/china-to-uk/">China to UK shipping</a> page, or see <a href="/services/rail-freight-china-uk/">rail freight from China to the UK</a> if sea is too slow and air is hard to justify.</p>
 """,
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     ,
@@ -561,6 +570,14 @@ ROUTES = {
                         "acceptedAnswer": {
                             "@type": "Answer",
                             "text": "For true door-to-door service, DDP or DAP usually work best. With DDP, Carrgo can handle duties and VAT. With EXW, Carrgo can collect from your supplier's factory."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Can Carrgo arrange door-to-door shipping from China to the UK?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Carrgo coordinates supplier collection in China, sea, rail or air freight, UK customs clearance and final delivery. The itemised quote states who is importer of record, how duty and import VAT are handled, and what is excluded."
                         }
                     }
                 ]
@@ -746,18 +763,23 @@ ROUTES = {
         ]
     },
     "/routes/germany-to-uk": {
-        "title": "Shipping from Germany to UK | DDP Door-to-Door & Customs | Carrgo",
-        "description": "DDP shipping Germany to UK: road 2-4 days, sea Hamburg/Bremerhaven to Dover/Felixstowe 5-8 days, customs included. Quote in 1 working day.",
-        "keywords": "shipping from germany to uk, germany to uk freight, road freight germany uk",
+        "title": "Germany to UK Shipping | Road, Sea & Customs | Carrgo",
+        "description": "Germany to UK shipping by road and sea from Hamburg and Bremerhaven, with UK customs clearance and final delivery. Request an itemised quote.",
+        "keywords": "germany to uk shipping, shipping from germany to uk, germany to uk freight, road freight germany uk",
         "canonical": "https://www.carrgo.co.uk/routes/germany-to-uk",
-        "h1": "Shipping from Germany to UK — Road &amp; Sea Freight",
-        "ogImage": "https://www.carrgo.co.uk/og-image.png"
-    ,
+        "h1": "Germany to UK Shipping — Road &amp; Sea Freight",
+        "ogImage": "https://www.carrgo.co.uk/og-image.png",
+        "staticBody": """
+<h2>Germany to UK shipping by road and sea</h2>
+<p>Carrgo arranges Germany to UK shipping for commercial importers by road groupage and full loads, and by sea from Hamburg and Bremerhaven where container volume suits it. The quote covers German collection, ferry or tunnel routing or the sea leg, UK customs clearance and final delivery, itemised so road and sea can be compared on the same scope.</p>
+<h2>What a Germany to UK quote needs</h2>
+<p>Send the collection postcode in Germany, the UK delivery postcode, a cargo description with the commodity code if known, weight and dimensions, the Incoterm agreed with your supplier and the cargo-ready date. Importing into Great Britain needs a GB EORI number; Carrgo confirms the customs scope, duty and import VAT handling, and exclusions before you book. See <a href="/services/road-freight/">European road freight</a> and <a href="/services/customs-clearance/">UK customs clearance</a>.</p>
+""",
         "structuredData": [
             {
                 "@context": "https://schema.org",
                 "@type": "Service",
-                "name": "Shipping from Germany to UK — Road &amp; Sea Freight",
+                "name": "Germany to UK Shipping — Road &amp; Sea Freight",
                 "serviceType": "Germany To Uk",
                 "provider": {
                     "@type": "Organization",
@@ -765,7 +787,7 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "DDP shipping Germany to UK: road 2-4 days, sea Hamburg/Bremerhaven to Dover/Felixstowe 5-8 days, customs included. Quote in 1 working day.",
+                "description": "Germany to UK shipping by road and sea from Hamburg and Bremerhaven, with UK customs clearance and final delivery. Request an itemised quote.",
                 "url": "https://www.carrgo.co.uk/routes/germany-to-uk"
             }
         ]
@@ -773,11 +795,12 @@ ROUTES = {
     "/routes/netherlands-to-uk": {
         "title": "Netherlands to UK Shipping | Rotterdam Freight | Carrgo",
         "description": "Shipping from the Netherlands to the UK: road freight, Rotterdam sea freight and Amsterdam air cargo, with customs clearance.",
-        "keywords": "shipping from netherlands to uk, netherlands to uk freight, rotterdam to uk freight, rotterdam to uk shipping, shipping from holland to uk, dutch road freight uk, freight forwarder netherlands uk",
+        "keywords": "netherlands to uk shipping, shipping from netherlands to uk, netherlands to uk freight, rotterdam to uk freight, rotterdam to uk shipping, shipping from holland to uk, dutch road freight uk, freight forwarder netherlands uk",
         "canonical": "https://www.carrgo.co.uk/routes/netherlands-to-uk",
-        "h1": "Shipping from Netherlands to UK — Rotterdam Freight Forwarder",
+        "h1": "Netherlands to UK Shipping — Rotterdam Road &amp; Sea Freight",
         "staticBody": """
-<h2>Shipping from Netherlands to UK with customs included</h2>
+<h2>Netherlands to UK shipping with customs included</h2>
+<p>For Netherlands to UK shipping, send the Dutch collection postcode, the UK delivery postcode, a cargo description with the commodity code if known, weight and dimensions, the Incoterm agreed with your supplier and the cargo-ready date. Carrgo itemises collection, the crossing, UK customs clearance and final delivery, and states exclusions before you book.</p>
 <p>For most Dutch exports and UK imports, road freight from the Netherlands to the UK is the fastest practical option. Carrgo arranges collection from Rotterdam, Amsterdam, Eindhoven, Utrecht and Venlo, then manages ferry or tunnel routing, import paperwork and final UK delivery.</p>
 <p>If you are comparing Rotterdam to UK freight, Dutch road freight and shipping from Holland to the UK, the right mode depends on shipment size and deadline. Use road freight for pallets and urgent commercial cargo, sea freight for container loads, and air freight for time-critical stock.</p>
 <ul>
@@ -839,16 +862,21 @@ ROUTES = {
     "/routes/india-to-uk": {
         "title": "India to UK Shipping | Sea, Air & Customs Quote | Carrgo",
         "description": "India to UK shipping from Nhava Sheva, Mundra and Chennai to Felixstowe, Southampton and London Gateway, with customs clearance. Get an itemised quote.",
-        "keywords": "shipping from india to uk, india to uk freight, sea freight india to uk, import from india",
+        "keywords": "india to uk shipping, shipping from india to uk, india to uk freight, sea freight india to uk, import from india",
         "canonical": "https://www.carrgo.co.uk/routes/india-to-uk",
-        "h1": "Shipping from India to UK — Sea &amp; Air Freight",
-        "ogImage": "https://www.carrgo.co.uk/og-image.png"
-    ,
+        "h1": "India to UK Shipping — Sea &amp; Air Freight",
+        "ogImage": "https://www.carrgo.co.uk/og-image.png",
+        "staticBody": """
+<h2>India to UK shipping by sea and air</h2>
+<p>Carrgo arranges India to UK shipping from Nhava Sheva, Mundra, Chennai and other Indian gateways to Felixstowe, Southampton and London Gateway, with UK customs clearance and final delivery. Sea freight suits volume cargo as a full container (FCL) or shared container space (LCL); air freight suits urgent or high-value stock. The right mode depends on cargo size, weight, value and deadline, so options are compared on a shipment-specific quote rather than fixed price bands.</p>
+<h2>What an India to UK quote needs</h2>
+<p>Send the supplier collection point or origin port, the UK delivery postcode, a cargo description with the commodity code if known, weight and dimensions, the Incoterm agreed with your supplier and the cargo-ready date. Importing into Great Britain needs a GB EORI number; the quote itemises freight, customs scope, duty and import VAT handling, and delivery, and states what is excluded. See <a href="/services/customs-clearance/">UK customs clearance</a> and <a href="/services/sea-freight/">sea freight</a>.</p>
+""",
         "structuredData": [
             {
                 "@context": "https://schema.org",
                 "@type": "Service",
-                "name": "Shipping from India to UK — Sea &amp; Air Freight",
+                "name": "India to UK Shipping — Sea &amp; Air Freight",
                 "serviceType": "India To Uk",
                 "provider": {
                     "@type": "Organization",
@@ -928,12 +956,14 @@ ROUTES = {
         ]
     },
     "/routes/turkey-to-uk": {
-        "title": "Turkey to UK Freight | Road, Sea & Air Cargo | Carrgo",
-        "description": "Cargo from Turkey or Istanbul to the UK by road, sea or air. Compare road freight, customs, ATR support and delivery with shipment-specific quotes.",
-        "keywords": "turkey to uk freight, road freight from turkey to uk, best road freight from turkey to uk, cargo from turkey to uk, cargo from istanbul to uk, istanbul to uk shipping, shipping from turkey to uk, turkish freight forwarder, ambarli to felixstowe, turkey uk trade",
+        "title": "Turkey to UK Shipping | Road, Sea & Customs | Carrgo",
+        "description": "Turkey to UK shipping by road, sea or air from Istanbul and other Turkish gateways, with customs, ATR support and UK delivery. Shipment-specific quotes.",
+        "keywords": "turkey to uk shipping, turkey to uk freight, road freight from turkey to uk, best road freight from turkey to uk, cargo from turkey to uk, cargo from istanbul to uk, istanbul to uk shipping, shipping from turkey to uk, turkish freight forwarder, ambarli to felixstowe, turkey uk trade",
         "canonical": "https://www.carrgo.co.uk/routes/turkey-to-uk",
-        "h1": "Turkey to UK Freight: Road, Sea &amp; Air Cargo",
+        "h1": "Turkey to UK Shipping: Road, Sea &amp; Air Cargo",
         "staticBody": """
+<h2>Turkey to UK shipping for commercial cargo</h2>
+<p>For Turkey to UK shipping, send the collection point in Turkey, the UK delivery postcode, a cargo description with the commodity code if known, weight and dimensions, the Incoterm agreed with your supplier and the cargo-ready date. Carrgo compares road, sea and air on one itemised quote covering collection, export paperwork, UK customs clearance and final delivery, with exclusions stated before you book.</p>
 <h2>Best road freight from Turkey to UK for commercial cargo</h2>
 <p>For most palletised Turkish imports, road freight is the best balance of speed and cost. Carrgo arranges supplier collection, export paperwork, ATR movement certificate support, UK customs clearance and delivery to your warehouse or fulfilment centre.</p>
 <h2>Air freight to Turkey and from Istanbul to the UK</h2>
@@ -3386,6 +3416,76 @@ def apply_instagram_internal_linking_20261226(output_dir):
             print("internal-linking applied", rel)
 
 
+def apply_keyword_internal_linking_20261227(output_dir):
+    """Owner-approved 27 Dec 2026 (SEO-112 to SEO-118): internal links
+    for 7 Carrgo keywords (volume unverified; pallet/air-freight
+    keywords remain removed). One existing owner page per keyword;
+    3 relevant source pages link to it with a natural sentence each,
+    grouped into a single paragraph per source page. Idempotent via
+    data-il-20261227 markers. No new pages, no address/phone/WhatsApp,
+    no cross-brand links, no rates or transit-time claims."""
+    entries = [
+        ('road freight europe uk', 'routes/', '/services/road-freight/', 'road freight from Europe to the UK', 'For road freight from Europe to the UK, compare groupage and full loads with customs and delivery included.'),
+        ('road freight europe uk', 'services/logistics/', '/services/road-freight/', 'European road freight to the UK', 'European road freight to the UK can sit inside a wider logistics plan with storage and final delivery.'),
+        ('road freight europe uk', 'industries/manufacturing/', '/services/road-freight/', 'road freight from Europe to the UK', 'Manufacturers importing components can plan road freight from Europe to the UK with customs in one quote.'),
+        ('rail freight china uk', 'routes/china-to-uk/', '/services/rail-freight-china-uk/', 'rail freight from China to the UK', 'Where sea is too slow for the deadline, compare rail freight from China to the UK on the same itemised scope.'),
+        ('rail freight china uk', 'services/door-to-door/', '/services/rail-freight-china-uk/', 'China to UK rail freight', 'Door-to-door plans can use China to UK rail freight where the route and cargo suit it.'),
+        ('rail freight china uk', 'resources/freight-faqs/', '/services/rail-freight-china-uk/', 'rail freight China to UK', 'For rail freight China to UK, send origin, weight and dimensions for a shipment-specific quote.'),
+        ('door to door shipping china uk', 'routes/china-to-uk/', '/services/door-to-door/', 'door-to-door shipping from China to the UK', 'If you want one team end to end, ask for door-to-door shipping from China to the UK with customs scope stated.'),
+        ('door to door shipping china uk', 'services/ddp-shipping-uk/', '/services/door-to-door/', 'door-to-door shipping from China', 'DDP terms pair with door-to-door shipping from China where the importer-of-record position is agreed first.'),
+        ('door to door shipping china uk', 'blog/door-to-door-cargo-shipping-explained/', '/services/door-to-door/', 'door-to-door shipping to the UK', 'For China cargo, door-to-door shipping to the UK joins supplier collection, freight, customs and delivery.'),
+        ('germany to uk shipping', 'industries/furniture/', '/routes/germany-to-uk/', 'Germany to UK shipping', 'Furniture importers sourcing in Germany can plan Germany to UK shipping with customs and delivery itemised.'),
+        ('germany to uk shipping', 'routes/netherlands-to-uk/', '/routes/germany-to-uk/', 'Germany to UK shipping', 'Sourcing across both countries? Compare Germany to UK shipping alongside the Dutch route.'),
+        ('germany to uk shipping', 'resources/post-brexit-customs-guide/', '/routes/germany-to-uk/', 'shipping from Germany to the UK', 'Post-Brexit, shipping from Germany to the UK needs a GB EORI and a UK import declaration.'),
+        ('netherlands to uk shipping', 'routes/germany-to-uk/', '/routes/netherlands-to-uk/', 'Netherlands to UK shipping', 'Sourcing across both countries? Compare Netherlands to UK shipping alongside the German route.'),
+        ('netherlands to uk shipping', 'industries/ecommerce/', '/routes/netherlands-to-uk/', 'Netherlands to UK shipping', 'Ecommerce sellers restocking from Dutch suppliers can plan Netherlands to UK shipping with customs included.'),
+        ('netherlands to uk shipping', 'routes/belgium-to-uk/', '/routes/netherlands-to-uk/', 'shipping from the Netherlands to the UK', 'Benelux sourcing often compares Belgium with shipping from the Netherlands to the UK via Rotterdam.'),
+        ('turkey to uk shipping', 'routes/', '/routes/turkey-to-uk/', 'Turkey to UK shipping', 'Turkey to UK shipping by road, sea or air is quoted per shipment with customs scope stated.'),
+        ('turkey to uk shipping', 'industries/retail/', '/routes/turkey-to-uk/', 'Turkey to UK shipping', 'Retailers sourcing textiles and homeware can plan Turkey to UK shipping around seasonal deadlines.'),
+        ('turkey to uk shipping', 'services/customs-clearance/', '/routes/turkey-to-uk/', 'shipping from Turkey to the UK', 'For shipping from Turkey to the UK, ATR documentation and the import declaration are planned together.'),
+        ('india to uk shipping', 'routes/pakistan-to-uk/', '/routes/india-to-uk/', 'India to UK shipping', 'South Asia sourcing often compares Pakistan with India to UK shipping from Nhava Sheva, Mundra and Chennai.'),
+        ('india to uk shipping', 'industries/manufacturing/', '/routes/india-to-uk/', 'India to UK shipping', 'Manufacturers importing components can compare India to UK shipping by sea and air on one scope.'),
+        ('india to uk shipping', 'resources/shipping-guides/', '/routes/india-to-uk/', 'shipping from India to the UK', 'Before booking shipping from India to the UK, check documents, Incoterm and customs scope.'),
+    ]
+    by_source = {}
+    for entry in entries:
+        by_source.setdefault(entry[1], []).append(entry)
+    for source, items in by_source.items():
+        rel = source + "index.html"
+        page = output_dir / rel
+        if not page.exists():
+            print("keyword-linking MISSING source", rel)
+            continue
+        html = page.read_text(encoding="utf-8", errors="ignore")
+        orig = html
+        added = []
+        for keyword, _source, owner, anchor, sentence in items:
+            slug = re.sub(r"[^a-z0-9]+", "-", keyword.lower()).strip("-")
+            marker = 'data-il-20261227="' + slug + '"'
+            if marker in html:
+                continue
+            m = re.search(re.escape(anchor), sentence, re.I)
+            assert m, (keyword, anchor)
+            added.append(sentence[:m.start()]
+                         + '<a href="' + owner + '" ' + marker + ">"
+                         + sentence[m.start():m.end()] + "</a>"
+                         + sentence[m.end():])
+        if added:
+            block = ('<section data-il-20261227-block="1"><h2>Related Carrgo routes and services</h2><p>'
+                     + " ".join(added) + "</p></section>")
+            if "data-il-20261227-block" not in html:
+                anchor_tag = "<p><strong>Carrgo</strong> is the trading name"
+                if anchor_tag in html:
+                    html = html.replace(anchor_tag, block + anchor_tag, 1)
+                elif "</main>" in html:
+                    html = html.replace("</main>", block + "</main>", 1)
+                else:
+                    html = html.replace("</body>", block + "</body>", 1)
+        if html != orig:
+            page.write_text(html, encoding="utf-8")
+            print("keyword-linking applied", rel)
+
+
 def main():
     """Generate all static files and push to gh-pages."""
     
@@ -3507,6 +3607,7 @@ def main():
     apply_ctr_citation_20261225(gh_pages_dir)
     apply_internal_pages_20261225(gh_pages_dir)
     apply_instagram_internal_linking_20261226(gh_pages_dir)
+    apply_keyword_internal_linking_20261227(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 

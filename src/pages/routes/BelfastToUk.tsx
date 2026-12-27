@@ -455,7 +455,7 @@ export default function BelfastToUk() {
                     ['EORI required', 'GB EORI', 'XI EORI', 'IE EORI'],
                     ['Customs declarations', 'Full declarations', 'Simplified (Windsor Framework)', 'Full declarations'],
                     ['Duty liability', 'Full UK duties', 'None (if Windsor Framework applies)', 'EU duties'],
-                    ['VAT', 'UK VAT at 20%', 'UK VAT (Postponed VAT Accounting)', 'Irish VAT at 23%'],
+                    ['VAT', 'UK VAT (standard rate 20%)', 'UK VAT (Postponed VAT Accounting)', 'Irish VAT (standard rate 23%)'],
                     ['Rules of origin', 'UK-EU TCA', 'UK-EU TCA', 'UK-EU TCA'],
                     ['Documentation', 'Commercial invoice, packing list, EORI', 'Same + NI-specific codes', 'Same + IE customs forms'],
                     ['Transit time impact', '+1-2 days for customs', 'Minimal (green lane)', '+1-2 days for customs'],
