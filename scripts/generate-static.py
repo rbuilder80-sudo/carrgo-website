@@ -3768,6 +3768,155 @@ def apply_seo135_20261227(output_dir):
         page.write_text(html, encoding="utf-8")
         print("seo135 applied", rel)
 
+def apply_def0001_20261227(output_dir):
+    """DEF-0001 (owner approved 27 Dec 2026, "Fix all"): close the residual
+    gaps left after the 24 Dec approved-234 pass.
+
+    1. Stale 16 Dec 2026 congestion-score edition: already noindex +
+       canonical to the current report + absent from sitemap, but the
+       superseded note sat at the very bottom (no </main> on that page)
+       and the page still invited citation ("Permanent record", "Free to
+       cite", CC BY licence + suggested citation), claimed "live figures
+       that update continuously", asked which port is most congested
+       "right now", and carried Dataset + FAQPage JSON-LD. This pass puts
+       a superseded banner directly under the H1, withdraws the citation
+       invitation and live/right-now wording, re-dates the visible FAQ,
+       and drops the Dataset/FAQPage schema (Breadcrumb kept). The dated
+       table/scores stay as an honest archive record; nothing is deleted
+       silently and the congestion winner/tracker are not touched.
+    2. Quote/contact form: the static formsubmit.co form already exists in
+       the server HTML inside #root (usable with no JavaScript; the React
+       app replaces #root when JS runs), but required fields were not
+       labelled as required, the phone field was not marked optional, and
+       there was no explicit no-JS instruction. This pass labels required/
+       optional fields in text, adds an aria-label and a <noscript> block
+       with a prefilled mailto fallback to the existing support address.
+       SEO-131 cargo-quote section and SEO-135 FAQ are preserved.
+    Idempotent: safe to run on every build.
+    """
+    # --- 1. Stale 16 Dec edition ---
+    stale = output_dir / "resources/uk-port-congestion-report/2026-12-16/index.html"
+    if stale.exists():
+        html = stale.read_text(encoding="utf-8", errors="ignore")
+        orig = html
+        # Re-assert non-indexable + canonical to current report (winner).
+        html = re.sub(r'<meta name="robots" content="[^"]*"\s*/?>',
+                      '<meta name="robots" content="noindex, follow" />',
+                      html, count=1, flags=re.I)
+        if 'name="robots"' not in html:
+            html = html.replace("</head>",
+                                '<meta name="robots" content="noindex, follow" /></head>', 1)
+        html = re.sub(r'(<link rel="canonical" href=")[^"]+(")',
+                      r'\g<1>https://www.carrgo.co.uk/resources/uk-port-congestion-report/\g<2>',
+                      html, count=1)
+        html = re.sub(r'(<meta property="og:url" content=")[^"]+(")',
+                      r'\g<1>https://www.carrgo.co.uk/resources/uk-port-congestion-report/\g<2>',
+                      html, count=1)
+        # Superseded banner directly under the H1 (was bottom-of-page only).
+        if "data-def0001-banner" not in html:
+            banner = ('<p data-def0001-banner="2026-12-16"><strong>Superseded edition — '
+                      'do not cite:</strong> this 16 December 2026 congestion-score edition '
+                      'is kept as a dated archive record only. Its health scores, waits and '
+                      'berth-use figures use a withdrawn methodology and must not be cited '
+                      'or used to plan a shipment. See the '
+                      '<a href="/resources/uk-port-congestion-report/">current UK port '
+                      'congestion report</a> and the '
+                      '<a href="/resources/port-congestion-tracker/">dated port evidence '
+                      'tracker</a> for the latest dated evidence and limitations.</p>')
+            html = re.sub(r"(</h1>)", r"\g<1>" + banner, html, count=1, flags=re.I)
+        # Withdraw citation invitation / live / right-now wording.
+        replacements = [
+            ("Permanent record for 2026-12-16", "Superseded record for 2026-12-16"),
+            ("<strong>Free to cite with attribution</strong>",
+             "<strong>Not for citation — superseded methodology</strong>"),
+            ("Free to cite with attribution", "Not for citation — superseded methodology"),
+            ("Which UK port is most congested right now?",
+             "Which UK port scored most congested in this superseded 2026-12-16 edition?"),
+            ("Which UK ports are getting worse this week?",
+             "Which UK ports were scored as getting worse in this superseded edition?"),
+            ("Holyhead currently has the best conditions",
+             "Holyhead had the highest score in this superseded edition"),
+            ("Can I cite this port congestion data?",
+             "Can I cite this superseded edition?"),
+            ("Yes. This dataset is free to cite and republish with attribution to "
+             "Carrgo Freight Solutions and a link to carrgo.co.uk.",
+             "No. This edition is superseded and its scores must not be cited. "
+             "Cite the current UK port congestion report instead, with its check date."),
+            ("<h2>Live data and related tools</h2>", "<h2>Dated data and related tools</h2>"),
+            ("This report is a dated snapshot. For live figures that update continuously:",
+             "This report is a superseded dated snapshot. For the latest dated evidence:"),
+            ("Live port congestion tracker", "Dated port evidence tracker"),
+        ]
+        for old, new in replacements:
+            html = html.replace(old, new)
+        # Citation licence section -> withdrawal notice (keep heading anchor
+        # text honest; drop the suggested-citation invitation).
+        html = re.sub(
+            r"<h3[^>]*>Citation &amp; reuse licence</h3>.*?(?=</div>\s*<h2>|<h2>|</main>|</body>)",
+            "<h3>Citation withdrawn for this edition</h3>"
+            "<p>The citation and reuse licence previously shown here is withdrawn for "
+            "this superseded edition: do not cite, quote or republish its health "
+            "scores, waits or berth-use figures. For citable data use the "
+            "<a href=\"/resources/uk-port-congestion-report/\">current UK port "
+            "congestion report</a> and keep its check date with any figure.</p>",
+            html, count=1, flags=re.S | re.I)
+        # Drop Dataset/FAQPage JSON-LD (rich-result/citation invitations on a
+        # noindex superseded page); keep BreadcrumbList and anything else.
+        def _drop_stale_schema(m):
+            try:
+                data = json.loads(m.group(1))
+            except Exception:
+                return m.group(0)
+            if isinstance(data, dict) and data.get("@type") in ("Dataset", "FAQPage"):
+                return ""
+            return m.group(0)
+        html = re.sub(r'<script type="application/ld\+json">(.*?)</script>',
+                      _drop_stale_schema, html, flags=re.S)
+        if html != orig:
+            stale.write_text(html, encoding="utf-8")
+            print("def0001 applied resources/uk-port-congestion-report/2026-12-16/index.html")
+    else:
+        print("def0001 MISSING stale 2026-12-16 edition")
+
+    # --- 2. Quote/contact no-JS form fallback ---
+    noscript = (
+        '<noscript><div data-def0001-noscript="quote-form">'
+        "<h3>If the form does not work without JavaScript</h3>"
+        "<p>The form above works without JavaScript. If it does not submit in your "
+        "browser, email <a href=\"mailto:support@carrgo.co.uk?subject=Freight%20quote%20request"
+        "&amp;body=Origin%3A%0ADestination%20(UK%20postcode)%3A%0AGoods%3A%0A"
+        "Weight%20%2F%20volume%3A%0ADimensions%3A%0AIncoterm%3A%0ACargo-ready%20date%3A%0A"
+        "Name%3A%0A\">support@carrgo.co.uk</a> with the origin, UK delivery postcode, "
+        "goods description, weight or volume, dimensions if known, the Incoterm agreed "
+        "with your supplier and your cargo-ready date.</p></div></noscript>")
+    for rel in ("get-a-quote/index.html", "contact/index.html"):
+        page = output_dir / rel
+        if not page.exists():
+            print("def0001 MISSING", rel)
+            continue
+        html = page.read_text(encoding="utf-8", errors="ignore")
+        orig = html
+        if "data-static-quote-form" in html:
+            # Accessible name + required/optional labelled in text (not
+            # colour or placeholder alone).
+            html = html.replace(
+                '<form data-static-quote-form action="https://formsubmit.co/support@carrgo.co.uk" method="POST">',
+                '<form data-static-quote-form aria-label="Freight quote request form" '
+                'action="https://formsubmit.co/support@carrgo.co.uk" method="POST">', 1)
+            for label in ("Origin", "Destination", "Goods",
+                          "Approximate weight / volume", "Name", "Email"):
+                html = html.replace(f"<label>{label} <input",
+                                    f"<label>{label} (required) <input", 1)
+            html = html.replace("<label>Phone <input",
+                                "<label>Phone (optional) <input", 1)
+            html = html.replace('placeholder="Pallet/carton size or I am not sure"',
+                                'placeholder="Carton size or I am not sure"', 1)
+            if "data-def0001-noscript" not in html:
+                html = html.replace("</form>", "</form>" + noscript, 1)
+        if html != orig:
+            page.write_text(html, encoding="utf-8")
+            print("def0001 applied", rel)
+
 
 def main():
     """Generate all static files and push to gh-pages."""
@@ -3893,6 +4042,7 @@ def main():
     apply_keyword_internal_linking_20261227(gh_pages_dir)
     apply_seo131_20261227(gh_pages_dir)
     apply_seo135_20261227(gh_pages_dir)
+    apply_def0001_20261227(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
