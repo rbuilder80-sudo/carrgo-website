@@ -3550,6 +3550,225 @@ def apply_seo131_20261227(output_dir):
     print("seo131 applied get-a-quote/index.html")
 
 
+
+def apply_seo135_20261227(output_dir):
+    """Owner-approved 27 Dec 2026 (SEO-135): Carrgo GEO package.
+
+    Direct answer near the top plus visible FAQs aligned word-for-word
+    with new FAQPage schema on the four owner pages the 27 Dec GEO audit
+    found without FAQPage: China route, customs guide, get-a-quote and
+    freight FAQs. Content is grounded in facts already on those pages;
+    no rates, transit times, superlatives, reviews, address, phone or
+    WhatsApp added, and no pallet or air-freight targeting. The UK port
+    congestion report is a ranking winner already carrying a dated
+    direct answer with limitations, so it is deliberately untouched.
+    The SEO-131 cargo-quote section on /get-a-quote/ is preserved (this
+    pass runs after it). Idempotent via data-seo135 markers."""
+    pages = {
+        "routes/china-to-uk/index.html": (
+            "Shipping from China to the UK is quoted per shipment, not at "
+            "a fixed headline rate, because cost depends on mode, volume, "
+            "scope and current carrier charges. Sea freight suits volume "
+            "cargo as a full container (FCL) or shared container space "
+            "(LCL) for smaller orders, and rail freight via the "
+            "China-Europe corridor is a middle option where the route and "
+            "cargo suit it. A Carrgo quote itemises collection, "
+            "international freight, UK customs clearance, duty and import "
+            "VAT handling and final delivery, and states what is excluded.",
+            [
+                ("How much does it cost to ship goods from China to the UK?",
+                 "There is no single fixed price. The cost is driven by "
+                 "mode, volume and scope, so Carrgo quotes each China to "
+                 "UK shipment individually and itemises collection, "
+                 "international freight, UK customs clearance, duty and "
+                 "import VAT handling and final delivery, stating what "
+                 "is excluded before you commit."),
+                ("Sea freight or rail freight from China to the UK: which is better?",
+                 "Sea freight as a full container (FCL) suits volume "
+                 "cargo and shared container space (LCL) suits smaller "
+                 "orders. Rail freight via the China-Europe corridor is "
+                 "a middle option where the route and cargo suit it. "
+                 "Choose by cargo size, weight, value and deadline, and "
+                 "compare options on the same itemised scope."),
+                ("What documents does a China to UK shipment need for UK customs?",
+                 "A commercial invoice showing what you are buying, from "
+                 "whom and for how much; a packing list with contents, "
+                 "weight and dimensions; the transport document; your "
+                 "EORI number; and the commodity code for the goods, "
+                 "which affects duty, VAT and any restrictions."),
+                ("DDP or DAP from China: who is importer of record?",
+                 "DDP (delivered duty paid) bundles freight, UK duty and "
+                 "import VAT handling into one price to your door. Under "
+                 "DAP (delivered at place) you act as importer of record "
+                 "and reclaim import VAT through your VAT return where "
+                 "eligible. State the Incoterm agreed with your "
+                 "supplier when you request your quote."),
+            ],
+        ),
+        "guides/customs-clearance/index.html": (
+            "UK customs clearance is the process of declaring imported "
+            "goods to HMRC through the Customs Declaration Service "
+            "(CDS), paying any duty and import VAT owed and presenting "
+            "the correct paperwork, so the goods can be released for "
+            "delivery. You need an EORI number, a commercial invoice, a "
+            "packing list, the transport document and the commodity "
+            "code for the goods. A customs broker or freight forwarder "
+            "can submit the declaration on your behalf.",
+            [
+                ("How does UK customs clearance work for importers?",
+                 "The declaration is submitted through the Customs "
+                 "Declaration Service (CDS), any duty and import VAT "
+                 "owed is paid or accounted for, HMRC may select the "
+                 "shipment for a check, and once cleared the goods are "
+                 "released for delivery to your warehouse. A forwarder "
+                 "can submit the declaration before the goods arrive."),
+                ("What paperwork do you need for UK customs clearance?",
+                 "A commercial invoice showing what you are buying, from "
+                 "whom and for how much; a packing list listing what is "
+                 "in each box with weight and dimensions; the transport "
+                 "document from the carrier; your EORI number; and the "
+                 "commodity code for the goods. A certificate of origin "
+                 "or import licence is sometimes also required."),
+                ("Do I need an EORI number to import into the UK?",
+                 "Importing into Great Britain needs a GB EORI number, "
+                 "and Northern Ireland uses an XI EORI. Apply before "
+                 "you import, because a missing EORI number is a common "
+                 "cause of customs delay."),
+                ("Freight forwarder vs customs broker: what is the difference?",
+                 "A customs broker makes the customs declaration on your "
+                 "behalf. A freight forwarder handles transport and "
+                 "clearance together, so importers who want one point "
+                 "of contact for collection, freight, customs and "
+                 "delivery use a forwarder."),
+                ("What causes UK customs clearance delays?",
+                 "Common causes are a wrong commodity code, a missing "
+                 "commercial invoice, an EORI number not provided, duty "
+                 "or VAT unpaid, and restricted goods shipped without "
+                 "the required licence. Checking documents and the "
+                 "commodity code before shipping avoids most delays."),
+            ],
+        ),
+        "get-a-quote/index.html": (
+            "For an accurate freight quote, send the origin, UK delivery "
+            "postcode, goods description and commodity code if known, "
+            "weight and dimensions or volume, the Incoterm agreed with "
+            "your supplier and the cargo-ready date. Carrgo quotes per "
+            "shipment because freight rates and transit times change "
+            "with carrier capacity, and a complete quote itemises "
+            "collection, international freight, UK customs clearance, "
+            "duty and import VAT handling where in scope, and final "
+            "delivery, stating the exclusions and quote validity before "
+            "you commit.",
+            [
+                ("What information do I need for an accurate freight quote?",
+                 "The supplier collection point or origin port and "
+                 "country of origin; the UK delivery postcode; a cargo "
+                 "description with the commodity code if known; weight "
+                 "and dimensions or volume; the Incoterm agreed with "
+                 "the supplier and who is importer of record; and the "
+                 "cargo-ready date and any delivery deadline."),
+                ("What hidden charges should I check in a freight quote?",
+                 "Check that the quote itemises collection, "
+                 "international freight, UK customs clearance, duty and "
+                 "import VAT handling where in scope, and final "
+                 "delivery, and that it states the exclusions and quote "
+                 "validity. Quotes are only comparable on the same "
+                 "scope, so a lower headline price may simply exclude "
+                 "customs or delivery."),
+                ("Why is there no fixed price list for freight?",
+                 "Freight rates and transit times change with carrier "
+                 "capacity, route, cargo size and weight, so Carrgo "
+                 "quotes per shipment on the actual cargo details "
+                 "rather than publishing fixed price bands."),
+                ("What if I do not know the exact dimensions yet?",
+                 "Say so when you request the quote. Carrgo will quote "
+                 "on the information available, then confirm the "
+                 "details before booking."),
+            ],
+        ),
+        "resources/freight-faqs/index.html": (
+            "Freight forwarding cost, transit and customs treatment "
+            "depend on the individual shipment, so there is no single "
+            "fixed price that applies to every load. Carrgo coordinates "
+            "collection, freight booking, UK customs clearance and "
+            "final delivery for commercial importers, with each cost "
+            "itemised in the quote and exclusions stated before you "
+            "commit. Send the origin, destination, goods, weight or "
+            "volume and timing for a shipment-specific quote.",
+            [
+                ("How much does freight forwarding cost?",
+                 "It depends on the route, mode, cargo size and weight "
+                 "and the scope included, so freight is quoted per "
+                 "shipment. A complete quote itemises collection, "
+                 "international freight, UK customs clearance, duty and "
+                 "import VAT handling where in scope, and final "
+                 "delivery, and states the exclusions."),
+                ("What information makes a freight quote accurate?",
+                 "The origin, UK delivery postcode, goods description "
+                 "and commodity code if known, weight and dimensions or "
+                 "volume, the Incoterm agreed with the supplier and the "
+                 "cargo-ready date."),
+                ("What documents do I need to import goods into the UK?",
+                 "A commercial invoice, a packing list with weight and "
+                 "dimensions, the transport document, your EORI number "
+                 "(GB for Great Britain, XI for Northern Ireland) and "
+                 "the commodity code for the goods."),
+                ("What is the difference between DDP and DAP shipping to the UK?",
+                 "DDP (delivered duty paid) bundles freight, UK duty "
+                 "and import VAT handling into one price to your door. "
+                 "Under DAP (delivered at place) you act as importer "
+                 "of record and reclaim import VAT through your VAT "
+                 "return where eligible."),
+                ("Where can I find dated UK port congestion data?",
+                 "Carrgo publishes a dated UK port congestion report "
+                 "and port evidence tracker. Each edition is a dated "
+                 "snapshot, not live conditions, so check the date "
+                 "shown and the stated limitations before using it to "
+                 "plan a shipment."),
+            ],
+        ),
+    }
+    for rel, (direct, faqs) in pages.items():
+        page = output_dir / rel
+        if not page.exists():
+            print("seo135 MISSING", rel)
+            continue
+        html = page.read_text(encoding="utf-8", errors="ignore")
+        if 'data-seo135=' in html:
+            continue
+        direct_block = ('<section data-seo135="direct-answer"><p>'
+                        "<strong>Direct answer:</strong> " + direct +
+                        "</p></section>")
+        if "</h1>" in html:
+            html = html.replace("</h1>", "</h1>" + direct_block, 1)
+        faq_html = "".join(
+            "<h3>" + q + "</h3><p>" + a + "</p>" for q, a in faqs)
+        faq_block = ('<section data-seo135="faq"><h2>Frequently asked '
+                     "questions</h2>" + faq_html + "</section>")
+        anchor_tag = "<p><strong>Carrgo</strong> is the trading name"
+        if anchor_tag in html:
+            html = html.replace(anchor_tag, faq_block + anchor_tag, 1)
+        elif "</main>" in html:
+            html = html.replace("</main>", faq_block + "</main>", 1)
+        else:
+            html = html.replace("</body>", faq_block + "</body>", 1)
+        schema = {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {"@type": "Question", "name": q,
+                 "acceptedAnswer": {"@type": "Answer", "text": a}}
+                for q, a in faqs
+            ],
+        }
+        script = ('<script type="application/ld+json">'
+                  + json.dumps(schema, ensure_ascii=False) + "</script>")
+        if "</head>" in html:
+            html = html.replace("</head>", script + "</head>", 1)
+        page.write_text(html, encoding="utf-8")
+        print("seo135 applied", rel)
+
+
 def main():
     """Generate all static files and push to gh-pages."""
     
@@ -3673,6 +3892,7 @@ def main():
     apply_instagram_internal_linking_20261226(gh_pages_dir)
     apply_keyword_internal_linking_20261227(gh_pages_dir)
     apply_seo131_20261227(gh_pages_dir)
+    apply_seo135_20261227(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
