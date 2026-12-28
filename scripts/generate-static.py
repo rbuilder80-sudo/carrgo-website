@@ -2164,7 +2164,7 @@ STATIC_REDIRECTS = {
     "/leads/requestcallback": "/contact",
     "/problems/importdutyexplained.html": "/resources/post-brexit-customs-guide",
     "/resources/uk-import-customs-clearance-guide": "/resources/post-brexit-customs-guide",
-    "/route-support/polandshippingtime.html": "/routes/germany-to-uk",
+    "/route-support/polandshippingtime.html": "/routes/poland-to-uk",
     "/services/expressfreight": "/services/air-freight",
     "/ports/hamburgport": "/routes/germany-to-uk",
     "/leads/palletquote": "/get-a-quote",
@@ -2175,9 +2175,9 @@ STATIC_REDIRECTS = {
     "/ourprocess": "/resources/our-process",
     "/services/railandwarehousing.html": "/services/rail-freight-china-uk",
     "/leads/container-release": "/get-a-quote",
-    "/ports/marseilleport": "/routes",
-    "/route-support/polandshippingcost": "/routes/germany-to-uk",
-    "/routes/polandtomanchester": "/routes/germany-to-uk",
+    "/ports/marseilleport": "/routes/france-to-uk",
+    "/route-support/polandshippingcost": "/routes/poland-to-uk",
+    "/routes/polandtomanchester": "/routes/poland-to-uk",
     "/ports/dubaitolondon": "/routes/uae-to-uk",
     "/services/roadandcustoms": "/services/road-freight",
     "/services/doortodoor": "/services/door-to-door",
@@ -2193,7 +2193,7 @@ STATIC_REDIRECTS = {
     "/route-support/usacustomsclearance": "/routes/usa-to-uk",
     "/services/amazonfba": "/services/amazon-fba-freight",
     "/ports/jebelaliport": "/routes/uae-to-uk",
-    "/routes/vietnamtomanchester": "/routes",
+    "/routes/vietnamtomanchester": "/routes/vietnam-to-uk",
     "/route-support/netherlandsshippingcost": "/routes/netherlands-to-uk",
     "/ports/shenzhentolondon": "/routes/china-to-uk",
     "/ports/amsterdamport": "/routes/netherlands-to-uk",
@@ -2211,13 +2211,13 @@ STATIC_REDIRECTS = {
     "/ports/gdanskport": "/routes/germany-to-uk",
     "/leads/samedayquote": "/get-a-quote",
     "/route-support/turkeyshippingcost": "/routes/turkey-to-uk",
-    "/routes/belgiumtomanchester": "/routes/netherlands-to-uk",
+    "/routes/belgiumtomanchester": "/routes/belgium-to-uk",
     "/industries/b2bbulkfreight": "/resources/industries",
-    "/ports/veniceport": "/routes",
-    "/routes/francetomanchester": "/routes",
+    "/ports/veniceport": "/routes/italy-to-uk",
+    "/routes/francetomanchester": "/routes/france-to-uk",
     "/route-support/chinashippingtime": "/routes/china-to-uk",
     "/services/airandroad": "/services/road-freight",
-    "/routes/polandtolondon": "/routes/germany-to-uk",
+    "/routes/polandtolondon": "/routes/poland-to-uk",
     "/routes/netherlandstolondon": "/routes/netherlands-to-uk",
     "/routes/uaetouk": "/routes/uae-to-uk",
     "/industries/automotivepartsshipping": "/resources/industries",
@@ -2227,10 +2227,10 @@ STATIC_REDIRECTS = {
     "/ports/london-port": "/ports/london-gateway",
     "/ports/valenciaport": "/routes/spain-to-uk",
     "/routes/indiatouk": "/routes/india-to-uk",
-    "/routes/belgiumtouk": "/routes/netherlands-to-uk",
+    "/routes/belgiumtouk": "/routes/belgium-to-uk",
     "/routes/turkeytolondon": "/routes/turkey-to-uk",
     "/route-support/usashippingcost": "/routes/usa-to-uk",
-    "/route-support/belgiumshippingtime": "/routes/netherlands-to-uk",
+    "/route-support/belgiumshippingtime": "/routes/belgium-to-uk",
     "/ports/southamptonport": "/ports/southampton",
     "/tasks": "/contact",
     "/industries/packaging.html": "/resources/industries",
@@ -2257,7 +2257,7 @@ STATIC_REDIRECTS = {
     "/routes/chinatobirmingham": "/routes/china-to-uk",
     "/ports/imminghamport": "/ports/immingham",
     "/industries/fmcgdistribution": "/resources/industries",
-    "/route-support/belgiumcustomsclearance": "/routes/netherlands-to-uk",
+    "/route-support/belgiumcustomsclearance": "/routes/belgium-to-uk",
     "/services/roadandwarehousing": "/services/road-freight",
     "/ports/bangkokport": "/routes",
     "/guides/shippingcosts": "/tools/cost-calculator",
@@ -2265,7 +2265,7 @@ STATIC_REDIRECTS = {
     "/route-support/chinashippingcost": "/routes/china-to-uk",
     "/routes/indiatolondon": "/routes/india-to-uk",
     "/keywords/expresscourieruk": "/services/air-freight",
-    "/route-support/polandcustomsclearance": "/routes/germany-to-uk",
+    "/route-support/polandcustomsclearance": "/routes/poland-to-uk",
     "/route-support/indiashippingcost": "/routes/india-to-uk",
     "/industries/constructionmaterialsimport": "/resources/industries",
     "/route-support/spainshippingtime": "/routes/spain-to-uk",
@@ -2283,7 +2283,7 @@ STATIC_REDIRECTS = {
     "/industries/dropshippinglogistics": "/resources/industries",
     "/route-support/uaecustomsclearance": "/routes/uae-to-uk",
     "/industries/furnitureimportgermany": "/routes/germany-to-uk",
-    "/routes/vietnamtouk": "/routes",
+    "/routes/vietnamtouk": "/routes/vietnam-to-uk",
     "/routes/spaintouk": "/routes/spain-to-uk",
     "/portsoverview": "/resources/port-congestion-tracker",
     # SEO-131 (owner approved 27 Dec 2026): GSC legacy 404s (49 clicks,
@@ -2304,7 +2304,51 @@ REDIRECT_TARGET_META = {
         "h1": "UK Port Congestion Report",
         "description": "Dated UK port congestion report for 17 UK and Ireland ports, with method, sources and limitations stated.",
     },
+    # Indexing/CTR fix 28 Dec 2026: exact route owners are preserved static
+    # pages, not ROUTES entries; stub metadata only, targets unaltered.
+    "/routes/poland-to-uk": {
+        "h1": "Poland to UK Shipping",
+        "description": "Road freight from Poland to the UK with customs clearance and delivery to warehouse or Amazon FBA. Shipment-specific quote.",
+    },
+    "/routes/belgium-to-uk": {
+        "h1": "Shipping from Belgium to UK",
+        "description": "Freight from Belgium to the UK via Zeebrugge, Antwerp and road groupage, with UK customs clearance and final delivery. Shipment-specific quote.",
+    },
+    "/routes/france-to-uk": {
+        "h1": "Shipping from France to UK",
+        "description": "Road freight from France to the UK via Calais-Dover and the Channel Tunnel, with customs clearance, groupage and full loads.",
+    },
+    "/routes/vietnam-to-uk": {
+        "h1": "Shipping from Vietnam to UK",
+        "description": "Sea FCL/LCL freight from Vietnam to the UK with supplier collection, customs clearance and warehouse delivery. Shipment-specific quote.",
+    },
+    "/routes/italy-to-uk": {
+        "h1": "Shipping from Italy to UK",
+        "description": "Road freight and groupage from Italy to the UK with customs clearance for furniture, machinery, food and retail cargo. Shipment-specific quote.",
+    },
 }
+
+
+def expanded_redirects():
+    """STATIC_REDIRECTS plus .html/bare twins (indexing fix 28 Dec 2026).
+
+    The legacy site used .html URLs (15 such sources already in the map)
+    and bare slugs inconsistently, so each known legacy slug is stubbed
+    in both forms to the same exact target. Twins never override a real
+    page: the stub loop skips any output that already holds non-stub
+    content, and ROUTES pages are excluded here.
+    """
+    expanded = dict(STATIC_REDIRECTS)
+    for source, target in STATIC_REDIRECTS.items():
+        if source.endswith(".html"):
+            twin = source[:-5]
+        elif source.endswith("/") or "." in source.rsplit("/", 1)[-1]:
+            continue
+        else:
+            twin = source + ".html"
+        if twin not in expanded and twin not in ROUTES and twin.rstrip("/") != target.rstrip("/"):
+            expanded[twin] = target
+    return expanded
 
 
 def write_route_file(gh_pages_dir, route, html):
@@ -3980,6 +4024,65 @@ def apply_cbam_sevington_20261228(output_dir):
             print("cbam-sevington applied", rel)
 
 
+
+def apply_indexing_ctr_20261228(output_dir):
+    """Indexing/CTR fix (owner approved 28 Dec 2026): Carrgo is a freight
+    service, not a merchant. Remove any Product JSON-LD node and any
+    priced Offer (price/priceCurrency) from built pages so Google stops
+    validating merchant/product snippets against service pages. Service,
+    FAQPage, Organization and BreadcrumbList schema are untouched.
+    Idempotent: pages without such nodes are byte-unchanged.
+    """
+    import json as _json
+
+    def clean(node):
+        if isinstance(node, dict):
+            if node.get("@type") == "Product":
+                return None
+            out = {}
+            for key, value in node.items():
+                if key == "offers":
+                    offers = value if isinstance(value, list) else [value]
+                    kept = [o for o in offers if not (isinstance(o, dict) and ("price" in o or "priceCurrency" in o))]
+                    if not kept:
+                        continue
+                    value = kept if isinstance(value, list) else kept[0]
+                cleaned = clean(value)
+                if cleaned is not None:
+                    out[key] = cleaned
+            return out
+        if isinstance(node, list):
+            return [c for c in (clean(item) for item in node) if c is not None]
+        return node
+
+    changed = 0
+    for html_path in output_dir.rglob("*.html"):
+        page = html_path.read_text(encoding="utf-8", errors="ignore")
+        if '"Product"' not in page and "priceCurrency" not in page:
+            continue
+
+        def repl(match):
+            try:
+                data = _json.loads(match.group(1))
+            except Exception:
+                return match.group(0)
+            cleaned = clean(data)
+            if cleaned == data:
+                return match.group(0)
+            if not cleaned:
+                return ""
+            return '<script type="application/ld+json">' + _json.dumps(cleaned) + "</script>"
+
+        updated = re.sub(
+            r'<script type="application/ld\+json">(.*?)</script>',
+            repl, page, flags=re.DOTALL,
+        )
+        if updated != page:
+            html_path.write_text(updated, encoding="utf-8")
+            changed += 1
+    print(f"Indexing/CTR 28 Dec: stripped Product/priced-Offer schema from {changed} pages")
+
+
 def main():
     """Generate all static files and push to gh-pages."""
     
@@ -4046,7 +4149,7 @@ def main():
     # Generate GitHub Pages-compatible redirect files for legacy and shorthand URLs.
     # GitHub Pages does not support Netlify _redirects, so these prevent old URLs
     # from returning hard 404 responses while pointing crawlers to the canonical page.
-    for source_route, target_route in STATIC_REDIRECTS.items():
+    for source_route, target_route in expanded_redirects().items():
         # Avoid overwriting real pages or Windows paths where a .html/.xlsx file and directory collide.
         if source_route.rstrip("/") == target_route.rstrip("/") or source_route.endswith(".html/") or source_route.endswith(".xlsx/"):
             continue
@@ -4056,13 +4159,22 @@ def main():
             print(f"WARNING: missing redirect target metadata for {source_route} -> {target_route}")
             continue
 
+        # Never overwrite a real (non-stub) page with a redirect stub;
+        # existing stubs are rewritten so target corrections take effect.
+        cleaned = source_route.lstrip("/")
+        existing = (gh_pages_dir / cleaned) if cleaned.endswith(".html") else (gh_pages_dir / cleaned / "index.html")
+        if existing.is_file() and source_route not in STATIC_REDIRECTS:
+            current = existing.read_text(encoding="utf-8", errors="ignore")
+            if "<h1>Redirecting</h1>" not in current and 'http-equiv="refresh"' not in current:
+                print(f"Skipping redirect {source_route}: real page exists")
+                continue
         redirect_html = build_redirect_html(source_route, target_route, target_meta)
         output = write_route_file(gh_pages_dir, source_route, redirect_html)
         generated += 1
         print(f"Generated redirect: {output} -> {target_route}")
     
     # Generate 404.html with a JavaScript redirect map for unmatched legacy paths.
-    redirect_map_json = json.dumps({k: (v if v.endswith("/") or "." in v.rsplit("/", 1)[-1] else v + "/") for k, v in STATIC_REDIRECTS.items()}, indent=4)
+    redirect_map_json = json.dumps({k: (v if v.endswith("/") or "." in v.rsplit("/", 1)[-1] else v + "/") for k, v in expanded_redirects().items()}, indent=4)
     not_found_html = f'''<!doctype html>
 <html lang="en">
 <head>
@@ -4073,8 +4185,11 @@ def main():
   <script>
     const redirects = {redirect_map_json};
     const path = window.location.pathname;
-    const target = redirects[path] || redirects[path.replace(/\\/$/, '')] || redirects[path + '/'];
-    if (target) window.location.replace(target + window.location.search + window.location.hash);
+    const bare = path.replace(/\\/index\\.html$/i, '').replace(/\\.html$/i, '').replace(/\\/$/, '') || '/';
+    const target = redirects[path] || redirects[bare] || redirects[bare + '.html']
+      || redirects[path.toLowerCase()] || redirects[bare.toLowerCase()]
+      || (bare !== path ? bare + '/' : null);
+    if (target && target !== path) window.location.replace(target + window.location.search + window.location.hash);
   </script>
 </head>
 <body>
@@ -4106,6 +4221,7 @@ def main():
     apply_seo135_20261227(gh_pages_dir)
     apply_def0001_20261227(gh_pages_dir)
     apply_cbam_sevington_20261228(gh_pages_dir)
+    apply_indexing_ctr_20261228(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 

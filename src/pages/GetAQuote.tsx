@@ -20,12 +20,6 @@ const serviceSchema = {
   },
   areaServed: { '@type': 'Country', name: 'United Kingdom' },
   description: 'Request a shipment-specific sea, air, road or rail freight quote from Carrgo.',
-  offers: {
-    '@type': 'Offer',
-    price: '0',
-    priceCurrency: 'GBP',
-    description: 'Free freight quote — no obligation',
-  },
 };
 
 const benefits = [
