@@ -729,8 +729,8 @@ ROUTES = {
         ]
     },
     "/routes/china-to-uk": {
-        "title": "China to UK Shipping | DDP Door-to-Door Quote | Carrgo",
-        "description": "China to UK shipping by sea, air and rail to Felixstowe, Southampton and London Gateway, with DDP customs and door delivery. Request an itemised quote.",
+        "title": "China to UK Shipping | Cost Factors & Customs Quote | Carrgo",
+        "description": "Shipping China to UK by sea or rail: what drives cost and transit time, DDP customs scope and door delivery. Send cargo details for an itemised quote.",
         "keywords": "china to uk shipping, shipping from china to uk, china to uk freight, sea freight china to uk, import from china",
         "canonical": "https://www.carrgo.co.uk/routes/china-to-uk",
         "h1": "Shipping from China to UK — Sea, Air &amp; Rail Freight",
@@ -2294,6 +2294,15 @@ STATIC_REDIRECTS = {
     "/road-freight": "/services/road-freight",
     "/warehousing": "/services/warehousing",
     "/contact-us": "/contact",
+    # Bing fixes 28 Dec 2026: legacy URLs Bing still reports (missing-H1 /
+    # impression-earning) were hard 404s; send each to its exact live
+    # canonical owner, which already carries exactly one H1.
+    "/container-size-guide": "/resources/container-size-guide",
+    "/services/sea-freight-shipping-uk": "/services/sea-freight",
+    "/services/warehousing-uk": "/services/warehousing",
+    "/shipping-calculator": "/tools/cost-calculator",
+    "/china-to-uk-rates": "/resources/china-uk-rates-july-2026",
+    "/routes/china-to-uk-rates": "/resources/china-uk-rates-july-2026",
 }
 
 # Redirect targets that are preserved static pages, not ROUTES entries
@@ -2325,6 +2334,11 @@ REDIRECT_TARGET_META = {
     "/routes/italy-to-uk": {
         "h1": "Shipping from Italy to UK",
         "description": "Road freight and groupage from Italy to the UK with customs clearance for furniture, machinery, food and retail cargo. Shipment-specific quote.",
+    },
+    # Bing fixes 28 Dec 2026: preserved static rates archive.
+    "/resources/china-uk-rates-july-2026": {
+        "h1": "China-UK Shipping Rates July 2026",
+        "description": "Dated July 2026 China-UK shipping rates analysis for importers. Historical archive, not a current quotation; request a shipment-specific quote.",
     },
 }
 
@@ -4083,6 +4097,168 @@ def apply_indexing_ctr_20261228(output_dir):
     print(f"Indexing/CTR 28 Dec: stripped Product/priced-Offer schema from {changed} pages")
 
 
+def apply_bing_fixes_20261228(output_dir):
+    """Bing fixes (owner approved 28 Dec 2026), idempotent.
+
+    1. H1 guarantee for the six pages Bing Recommendations flagged as
+       missing an H1. Live check 28 Dec: home, /about/ and /contact/
+       already carry exactly one H1 (Bing scan stale); the other three
+       flagged URLs were legacy 404s now redirected in STATIC_REDIRECTS
+       to canonical owners that already carry exactly one H1. This pass
+       inserts the genuine H1 only if a canonical page ever builds with
+       none, and never adds a second.
+    2. China-to-UK FAQ extension: three visible questions on transit-time
+       factors, customs-charge scope and like-for-like quote comparison,
+       appended to the existing SEO-135 FAQPage schema so visible text and
+       schema match word for word. Existing GEO content is preserved; no
+       rates, transit times or superlatives are stated.
+    3. Internal links to the pages earning Bing clicks/impressions
+       (China-UK rates archive, India-to-UK route, port-delay cost
+       calculator) from home, services and the China route, in tailored
+       copy. No pallet or air-freight targeting, no phone/WhatsApp/
+       address added; congestion winner untouched.
+    """
+    h1_pages = {
+        "index.html": "UK Freight Forwarder for Cargo Shipping and Customs",
+        "about/index.html": "About Carrgo \u2014 UK Freight Forwarder Based in Bolton",
+        "contact/index.html": "Contact Carrgo \u2014 Freight Forwarding Support",
+        "resources/container-size-guide/index.html":
+            "Container Size Guide \u2014 20ft, 40ft &amp; High Cube Containers",
+        "services/sea-freight/index.html":
+            "Sea Freight Services UK \u2014 FCL &amp; LCL Container Shipping",
+        "services/warehousing/index.html":
+            "Warehousing UK \u2014 Midlands Storage &amp; Pick &amp; Pack Services",
+    }
+    for rel, h1_text in h1_pages.items():
+        page = output_dir / rel
+        if not page.exists():
+            print("bing-fixes H1 MISSING PAGE", rel)
+            continue
+        html = page.read_text(encoding="utf-8", errors="ignore")
+        count = len(re.findall(r"<h1[\s>]", html, flags=re.I))
+        if count == 0:
+            block = "<h1>" + h1_text + "</h1>"
+            anchor = '<div style="max-width:800px'
+            if anchor in html:
+                html = re.sub(r'(<div style="max-width:800px[^>]*>)',
+                              r"\g<1>" + block, html, count=1)
+            elif "</main>" in html:
+                html = html.replace("</main>", block + "</main>", 1)
+            else:
+                html = html.replace("</body>", block + "</body>", 1)
+            page.write_text(html, encoding="utf-8")
+            print("bing-fixes H1 inserted", rel)
+        elif count > 1:
+            print("bing-fixes H1 WARNING multiple", rel, count)
+
+    china_faqs = [
+        ("What affects how long shipping from China to the UK takes?",
+         "Transit time depends on the mode, the origin and destination "
+         "points, whether the service is port-to-port or door-to-door, "
+         "carrier schedules and routing, UK port conditions and how "
+         "quickly customs documents are ready. Compare any timeframe "
+         "you are quoted on that same scope and date, because a "
+         "port-to-port estimate excludes collection, customs clearance "
+         "and final delivery."),
+        ("What customs charges can apply to goods shipped from China to the UK?",
+         "UK import duty depends on the commodity code, origin and "
+         "customs value of the goods, and import VAT treatment depends "
+         "on your VAT status and who acts as importer of record. "
+         "Clearance, possible HMRC checks and any licence or "
+         "restriction for the goods also affect scope, so the quote "
+         "should state which customs charges are included and which "
+         "are excluded before you book."),
+        ("How do I compare China to UK shipping quotes like for like?",
+         "Check that each quote covers the same collection point, "
+         "mode, UK arrival port, customs scope and delivery address, "
+         "and that it itemises collection, international freight, "
+         "customs clearance, duty and import VAT handling where in "
+         "scope, and final delivery. For dated market context only, "
+         "the July 2026 China-UK rates analysis is a historical "
+         "archive, not a current quotation."),
+    ]
+    link_blocks = {
+        "index.html": (
+            '<section data-bing-fixes-20261228="home-links">'
+            "<h2>Plan an import: rates context, routes and delay costs</h2>"
+            "<p>Importing from China? Read the dated "
+            '<a href="/resources/china-uk-rates-july-2026/">China-UK '
+            "shipping rates July 2026 analysis</a> for historical market "
+            "context, then request a shipment-specific quote for a "
+            "current figure. Comparing sourcing countries, see "
+            '<a href="/routes/india-to-uk/">India to UK shipping</a>. '
+            "To estimate what a port delay could cost your business, "
+            'use the free <a href="/tools/cost-calculator/">port delay '
+            "cost calculator</a>.</p></section>"),
+        "services/index.html": (
+            '<section data-bing-fixes-20261228="services-links">'
+            "<h2>Before you book: route and cost checks</h2>"
+            "<p>For China imports, the dated "
+            '<a href="/resources/china-uk-rates-july-2026/">China-UK '
+            "shipping rates July 2026 analysis</a> gives historical "
+            "context only; current pricing is quoted per shipment. "
+            'Compare <a href="/routes/india-to-uk/">India to UK '
+            "shipping</a> if you source from both countries, and use "
+            'the <a href="/tools/cost-calculator/">port delay cost '
+            "calculator</a> to estimate demurrage, detention and "
+            "storage exposure before arrival.</p></section>"),
+        "routes/china-to-uk/index.html": (
+            '<section data-bing-fixes-20261228="china-faq">'
+            "<h2>China to UK shipping: time, customs and quote checks</h2>"
+            + "".join("<h3>" + q + "</h3><p>" + a + "</p>"
+                      for q, a in china_faqs)
+            + "<p>Next steps: read the dated "
+            '<a href="/resources/china-uk-rates-july-2026/">China-UK '
+            "shipping rates July 2026 analysis</a> for historical "
+            'context, compare <a href="/routes/india-to-uk/">India to '
+            "UK shipping</a> if you are weighing sourcing countries, "
+            'and estimate delay exposure with the free '
+            '<a href="/tools/cost-calculator/">port delay cost '
+            "calculator</a> before your cargo arrives.</p></section>"),
+    }
+    for rel, block in link_blocks.items():
+        page = output_dir / rel
+        if not page.exists():
+            print("bing-fixes MISSING PAGE", rel)
+            continue
+        html = page.read_text(encoding="utf-8", errors="ignore")
+        if "data-bing-fixes-20261228" in html:
+            continue
+        anchor_tag = "<p><strong>Carrgo</strong> is the trading name"
+        if anchor_tag in html:
+            html = html.replace(anchor_tag, block + anchor_tag, 1)
+        elif "</main>" in html:
+            html = html.replace("</main>", block + "</main>", 1)
+        else:
+            html = html.replace("</body>", block + "</body>", 1)
+        if rel == "routes/china-to-uk/index.html":
+            # Append the new questions to the existing FAQPage schema so
+            # visible FAQ and schema stay word-for-word aligned.
+            def extend_faq(match):
+                try:
+                    data = json.loads(match.group(1))
+                except Exception:
+                    return match.group(0)
+                if not (isinstance(data, dict)
+                        and data.get("@type") == "FAQPage"):
+                    return match.group(0)
+                existing = {q.get("name") for q in data.get("mainEntity", [])
+                            if isinstance(q, dict)}
+                for q, a in china_faqs:
+                    if q not in existing:
+                        data.setdefault("mainEntity", []).append({
+                            "@type": "Question", "name": q,
+                            "acceptedAnswer": {"@type": "Answer",
+                                               "text": a}})
+                return ('<script type="application/ld+json">'
+                        + json.dumps(data, ensure_ascii=False) + "</script>")
+            html = re.sub(r'<script type="application/ld\+json">(.*?)</script>',
+                          extend_faq, html, flags=re.DOTALL)
+        page.write_text(html, encoding="utf-8")
+        print("bing-fixes applied", rel)
+
+
+
 def main():
     """Generate all static files and push to gh-pages."""
     
@@ -4222,6 +4398,7 @@ def main():
     apply_def0001_20261227(gh_pages_dir)
     apply_cbam_sevington_20261228(gh_pages_dir)
     apply_indexing_ctr_20261228(gh_pages_dir)
+    apply_bing_fixes_20261228(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
