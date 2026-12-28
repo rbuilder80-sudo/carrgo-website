@@ -14,9 +14,23 @@ const INDEXNOW_KEY = '5BCJ0N8YEOA6Z24PL31KXWTV7MGDFSIU';
 let failures = 0;
 let passed = 0;
 
-async function get(url) {
-  const r = await fetch(url, { cache: 'no-store' });
-  return { status: r.status, text: await r.text() };
+const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+async function get(url, headers) {
+  // Retry transient fetch failures (28 Dec 2026: raw.githubusercontent
+  // rate-limit responses in CI failed sitemap/llms checks while the
+  // published files were intact). A real failure still fails after retries.
+  let last = { status: 0, text: '' };
+  for (let attempt = 0; attempt < 3; attempt++) {
+    if (attempt > 0) await sleep(attempt * 3000);
+    try {
+      const r = await fetch(url, { cache: 'no-store', headers: headers || {} });
+      last = { status: r.status, text: await r.text() };
+      if (last.status === 200) return last;
+    } catch (e) {
+      last = { status: 0, text: String(e && e.message || e) };
+    }
+  }
+  return last;
 }
 function check(name, ok, detail) {
   if (ok) { passed++; console.log('  PASS ' + name + (detail ? ' — ' + detail : '')); }
@@ -45,18 +59,22 @@ function check(name, ok, detail) {
 
   // 3. Indexing pipeline
   console.log('[indexing]');
-  const sm = await get(RAW + '/gh-pages/sitemap.xml');
+  const sm = await get(LIVE + '/sitemap.xml'); // live copy, not raw gh-pages (raw rate-limits in CI)
   const locs = (sm.text.match(/<loc>/g) || []).length;
-  check('sitemap >= 74 URLs', sm.status === 200 && locs >= 74, 'urls=' + locs);
+  check('sitemap >= 74 URLs', sm.status === 200 && locs >= 74, 'status=' + sm.status + ' urls=' + locs);
   check('sitemap excludes raw data files', !/\/data\/port-evidence\/[^<]+\.(json|csv)<\/loc>/i.test(sm.text), 'raw data files are not search landing pages');
   const ik = await get(LIVE + '/' + INDEXNOW_KEY + '.txt');
   check('IndexNow key file', ik.status === 200, 'status=' + ik.status);
-  const ll = await get(RAW + '/gh-pages/llms.txt');
-  check('llms.txt AI door', ll.status === 200 && ll.text.length > 500, 'chars=' + ll.text.length);
+  const ll = await get(LIVE + '/llms.txt');
+  check('llms.txt AI door', ll.status === 200 && ll.text.length > 500, 'status=' + ll.status + ' chars=' + ll.text.length);
 
   // 4. Autonomous engine (previously failing path: task queue)
   console.log('[engine]');
-  const hb = await get(RAW + '/main/tasks/status.md');
+  const hbHeaders = { Accept: 'application/vnd.github.raw+json' };
+  if (process.env.GITHUB_TOKEN) hbHeaders.Authorization = 'Bearer ' + process.env.GITHUB_TOKEN;
+  const hb = process.env.GITHUB_TOKEN
+    ? await get('https://api.github.com/repos/rbuilder80-sudo/carrgo-website/contents/tasks/status.md?ref=main', hbHeaders)
+    : await get(RAW + '/main/tasks/status.md');
   const pollM = hb.text.match(/last-poll:\s*([0-9TZ:.\-+]+)/i);
   const poll = pollM ? pollM[1] : null;
   const ageSec = poll ? Math.round((Date.now() - new Date(poll)) / 1000) : null;
@@ -71,7 +89,7 @@ function check(name, ok, detail) {
 
   // 5. Observability + client dashboard
   console.log('[observability]');
-  const hf = await get(RAW + '/gh-pages/data/health.json');
+  const hf = await get(LIVE + '/data/health.json');
   let hfOk = false, hfDetail = 'status=' + hf.status;
   if (hf.status === 200) {
     try {
@@ -83,7 +101,7 @@ function check(name, ok, detail) {
   check('health.json feed healthy', hfOk, hfDetail);
   const dash = await get(DASH);
   check('client dashboard 200', dash.status === 200, 'status=' + dash.status);
-  const rk = await get(RAW + '/gh-pages/data/rankings.json');
+  const rk = await get(LIVE + '/data/rankings.json');
   check('rankings feed 200', rk.status === 200, 'status=' + rk.status);
 
   console.log('');
