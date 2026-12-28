@@ -34,11 +34,15 @@
  *              never passes this)
  *   --out      output directory (default public/data/port-evidence)
  *
- * QUOTA GUARD: if the existing latest.json was checked under 5 days ago,
- * exit 0 having made ZERO VesselAPI calls. Each refresh costs 34 calls
- * against the 150/month free quota, so an extra run (e.g. Fri 18 Dec
- * 2026 replacing Mon 21 Dec) must not be followed by the scheduled
- * Monday run spending quota again, and a retry must not double-spend.
+ * QUOTA: free quota is 150 calls/month. A full 17-port refresh costs
+ * 34 calls, so full refresh daily (~1020/month) is impossible free.
+ * --daily-rotating (the scheduled mode, owner 28 Dec 2026) refreshes
+ * 2 ports/day = 4 calls/day (~124/month, inside free quota), rotating
+ * through all 17 ports every 9 days and merging into latest.json.
+ * Carried ports keep their original observedAt/source dates verbatim —
+ * checkedOn is the daily check date, per-port dates stay honest.
+ * QUOTA GUARD: full mode no-ops if latest.json is under 5 days old;
+ * daily mode no-ops if already checked today (retry-safe, zero calls).
  *
  * The API key comes from the environment only (repo secret VESSELAPI_KEY
  * in GitHub Actions). It is never written to any file or log.
@@ -189,7 +193,7 @@ function sourcesToCsv(sources) {
   return lines.join('\n') + '\n';
 }
 
-function buildEvidence({ observations, checkedOn, checkedAt, previous }) {
+function buildEvidence({ observations, checkedOn, checkedAt, previous, carried = null }) {
   const sources = [];
   const ports = [];
   const vesselApiPorts = {};
@@ -239,6 +243,12 @@ function buildEvidence({ observations, checkedOn, checkedAt, previous }) {
     });
   }
 
+  if (carried) {
+    for (const port of carried.ports) ports.push(port);
+    for (const source of carried.sources) sources.push(source);
+    Object.assign(vesselApiPorts, carried.vesselApiPorts);
+    ports.sort((a, b) => PORTS.findIndex((p) => p.slug === a.slug) - PORTS.findIndex((p) => p.slug === b.slug));
+  }
   const previousVesselApi = previous?.vesselApi?.ports || null;
   let changesSincePreviousCheck;
   const failedPorts = observations.filter((o) => !o.ok).map((o) => o.name);
@@ -265,7 +275,7 @@ function buildEvidence({ observations, checkedOn, checkedAt, previous }) {
     previousComparableObservation: null,
     coverage: ports.length,
     status: 'unverified-metrics',
-    methodology: METHODOLOGY,
+    methodology: carried ? METHODOLOGY + ' Daily rotating refresh: 2 ports re-observed each day within the VesselAPI free quota; other ports carry their last observation with its original date shown per port.' : METHODOLOGY,
     metricsForAllPorts: {
       observedAt: null,
       healthScore: null,
@@ -333,8 +343,13 @@ async function main() {
   // Monday or a retry) must make zero VesselAPI calls and succeed as a
   // no-op, so the 150/month free quota is never double-spent.
   const force = args.includes('--force');
+  const dailyRotating = args.includes('--daily-rotating');
+  if (dailyRotating && !force && previous?.checkedOn === checkedOn) {
+    console.log(`Daily guard: latest.json already checked ${checkedOn}; zero VesselAPI calls.`);
+    return;
+  }
   const previousCheckedAt = previous?.checkedAt ? Date.parse(previous.checkedAt) : NaN;
-  if (!force && Number.isFinite(previousCheckedAt)) {
+  if (!dailyRotating && !force && Number.isFinite(previousCheckedAt)) {
     const ageMs = now.getTime() - previousCheckedAt;
     if (ageMs >= 0 && ageMs < 5 * 24 * 60 * 60 * 1000) {
       console.log(`Quota guard: latest.json checked ${previous.checkedAt} is under 5 days old; making zero VesselAPI calls and leaving data unchanged. Next real refresh is the first scheduled run at least 5 days after that check.`);
@@ -348,24 +363,41 @@ async function main() {
     process.exit(1);
   }
 
+  // Daily rotating: 2 ports/day (4 calls), full cycle every 9 days.
+  const epochDays = Math.floor(Date.parse(`${checkedOn}T00:00:00Z`) / 86400000);
+  const dailyPorts = dailyRotating
+    ? [0, 1].map((i) => PORTS[(epochDays * 2 + i) % PORTS.length])
+    : PORTS;
+  if (dailyRotating) console.log(`Daily rotating refresh: ${dailyPorts.map((p) => p.name).join(', ')} (4 VesselAPI calls)`);
   const observations = mock
-    ? PORTS.map(mockObservePort)
-    : (await Promise.allSettled(PORTS.map((port) => observePort(port, apiKey, from, to))))
-      .map((result, i) => (result.status === 'fulfilled' ? result.value : { ...PORTS[i], ok: false, inbound: null, events: null, error: result.reason?.message || 'request failed' }));
+    ? dailyPorts.map(mockObservePort)
+    : (await Promise.allSettled(dailyPorts.map((port) => observePort(port, apiKey, from, to))))
+      .map((result, i) => (result.status === 'fulfilled' ? result.value : { ...dailyPorts[i], ok: false, inbound: null, events: null, error: result.reason?.message || 'request failed' }));
 
   const succeeded = observations.filter((o) => o.ok).length;
   const failed = observations.filter((o) => !o.ok);
   for (const o of failed) console.error(`WARNING: no VesselAPI observation for ${o.name}: ${o.error}`);
   if (succeeded === 0) {
-    console.error('ERROR: VesselAPI returned no usable observation for any of the 17 ports. Writing nothing.');
+    console.error('ERROR: VesselAPI returned no usable observation. Writing nothing.');
     process.exit(1);
   }
 
-  const evidence = buildEvidence({ observations, checkedOn, checkedAt, previous });
+  let carried = null;
+  if (dailyRotating && previous?.ports?.length === 17) {
+    const refreshed = new Set(dailyPorts.map((p) => p.slug));
+    const carriedPorts = previous.ports.filter((p) => !refreshed.has(p.slug));
+    const carriedSourceIds = new Set(carriedPorts.flatMap((p) => p.sources || []));
+    carried = {
+      ports: carriedPorts,
+      sources: (previous.sources || []).filter((src) => carriedSourceIds.has(src.id)),
+      vesselApiPorts: Object.fromEntries(Object.entries(previous.vesselApi?.ports || {}).filter(([slug]) => !refreshed.has(slug))),
+    };
+  }
+  const evidence = buildEvidence({ observations, checkedOn, checkedAt, previous, carried });
   const json = JSON.stringify(evidence, null, 2) + '\n';
   const csv = sourcesToCsv(evidence.sources.map((s) => ({ ...s, ports: evidence.ports.filter((p) => p.sources.includes(s.id)).map((p) => p.port) })));
 
-  console.log(`checkedOn=${checkedOn} checkedAt=${checkedAt} ports=${succeeded}/17 observed, ${failed.length} without observation, sources=${evidence.sources.length}`);
+  console.log(`checkedOn=${checkedOn} checkedAt=${checkedAt} refreshed=${succeeded}/${dailyPorts.length} ports this run, ${failed.length} without observation, sources=${evidence.sources.length}, coverage=${evidence.coverage}`);
   if (dryRun) {
     console.log('Dry run — no files written.');
     console.log(json.slice(0, 2000));
