@@ -3918,6 +3918,68 @@ def apply_def0001_20261227(output_dir):
             print("def0001 applied", rel)
 
 
+def apply_cbam_sevington_20261228(output_dir):
+    """Owner approved 28 Dec 2026: publish CBAM + Sevington boxes.
+    Primary-verified GOV.UK 28 Dec 2026. Idempotent via markers.
+    No GBP 50,000 threshold quoted (not primary-verified on the records page).
+    Facility street addresses omitted; site names only."""
+    cbam = (
+        '<section data-cbam-box="2026-12-28"><h2>UK CBAM record-keeping from 1 January 2027</h2>'
+        '<p>Anyone importing Carbon Border Adjustment Mechanism (CBAM) goods into the UK must keep '
+        'records of those goods from <strong>1 January 2027</strong>. CBAM sectors named by HMRC are '
+        'aluminium, cement, fertiliser, iron and steel, and hydrogen (specified commodity codes).</p>'
+        '<p>For each CBAM good, keep: the 8-digit commodity code and description; the date it passed '
+        'the tax point (first entered the UK or cleared customs); its value; its weight excluding '
+        'packaging (net mass) in kilograms; evidence for any exemption; and proof of origin. '
+        'Keep the records in written or electronic form for <strong>6 years</strong>. HMRC may charge '
+        'a <strong>\u00a3500 fixed penalty</strong> if CBAM records are not kept. Registration for CBAM '
+        'opens on <strong>1 January 2028</strong>.</p>'
+        '<p>Source checked 28 December 2026: <a href="https://www.gov.uk/guidance/'
+        'keeping-records-for-carbon-border-adjustment-mechanism-cbam">GOV.UK \u2014 Keeping records '
+        'for Carbon Border Adjustment Mechanism (CBAM)</a>. Check whether your commodity codes are '
+        'in scope before your first 2027 import.</p></section>')
+    sevington = (
+        '<section data-sevington-box="2026-12-28"><h2>Sevington customs checks move on 28 February 2027</h2>'
+        '<p>From <strong>7am on Sunday 28 February 2027</strong>, Sevington Inland Border Facility stops '
+        'providing customs checks and some processes. Route 1 (documentary) and Route 2 (physical) '
+        'customs inspections, Office of Transit checks, ATA and TIR carnet processing and licence '
+        'processing move to <strong>Port of Dover (Dover Western Docks)</strong> and '
+        '<strong>Eurotunnel (Folkestone Services)</strong> facilities.</p>'
+        '<p>Starting and ending normal transit movements stays at Sevington until further notice, and '
+        'sanitary and phytosanitary (SPS) checks at Sevington Border Control Post are not affected. '
+        'Until 28 February 2027, keep using Sevington and existing processes. Always attend the site '
+        'named in your CDS, GVMS or GOV.UK instructions; HMRC will publish further guidance in '
+        'January and February 2027.</p>'
+        '<p>Source checked 28 December 2026: <a href="https://www.gov.uk/government/publications/'
+        'community-common-transit-and-tir-newsletters/december-2026-future-customs-infrastructure-'
+        'arrangements-at-sevington-inland-border-facility-update">GOV.UK \u2014 Sevington Inland Border '
+        'Facility update (December 2026)</a>.</p></section>')
+    plan = {
+        "guides/customs-clearance/index.html": [("data-cbam-box", cbam),
+                                                ("data-sevington-box", sevington)],
+        "routes/france-to-uk/index.html": [("data-sevington-box", sevington)],
+    }
+    for rel, blocks in plan.items():
+        page = output_dir / rel
+        if not page.exists():
+            print("cbam-sevington MISSING", rel)
+            continue
+        html = page.read_text(encoding="utf-8", errors="ignore")
+        orig = html
+        for marker, block in blocks:
+            if marker in html:
+                continue
+            if "</main>" in html:
+                html = html.replace("</main>", block + "</main>", 1)
+            elif "</body>" in html:
+                html = html.replace("</body>", block + "</body>", 1)
+            else:
+                html = html + block
+        if html != orig:
+            page.write_text(html, encoding="utf-8")
+            print("cbam-sevington applied", rel)
+
+
 def main():
     """Generate all static files and push to gh-pages."""
     
@@ -4043,6 +4105,7 @@ def main():
     apply_seo131_20261227(gh_pages_dir)
     apply_seo135_20261227(gh_pages_dir)
     apply_def0001_20261227(gh_pages_dir)
+    apply_cbam_sevington_20261228(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
