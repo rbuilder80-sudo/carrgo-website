@@ -730,7 +730,7 @@ ROUTES = {
     },
     "/routes/china-to-uk": {
         "title": "China to UK Shipping | Cost Factors & Customs Quote | Carrgo",
-        "description": "Shipping China to UK by sea or rail: what drives cost and transit time, DDP customs scope and door delivery. Send cargo details for an itemised quote.",
+        "description": "Shipping China to UK by sea or rail, FCL/LCL: cost and transit-time factors, DDP customs scope, door delivery. Send cargo details for an itemised quote.",
         "keywords": "china to uk shipping, shipping from china to uk, china to uk freight, sea freight china to uk, import from china",
         "canonical": "https://www.carrgo.co.uk/routes/china-to-uk",
         "h1": "Shipping from China to UK — Sea, Air &amp; Rail Freight",
@@ -757,7 +757,7 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "DDP door-to-door shipping from China to the UK by sea, air and rail, with supplier collection and customs clearance. Felixstowe, Southampton and London Gateway, FCL and LCL, quote in 1 working day.",
+                "description": "Shipping China to UK by sea or rail, FCL/LCL: cost and transit-time factors, DDP customs scope, door delivery. Send cargo details for an itemised quote.",
                 "url": "https://www.carrgo.co.uk/routes/china-to-uk"
             }
         ]
@@ -4258,6 +4258,78 @@ def apply_bing_fixes_20261228(output_dir):
         print("bing-fixes applied", rel)
 
 
+def apply_meta_og_schema_20261228(output_dir):
+    """Meta/OG/schema description sync (owner approved 28 Dec 2026).
+
+    Live check 28 Dec: /routes/china-to-uk/ meta, og:description and
+    twitter:description were already synced, but the Service schema
+    description still carried the unverified "quote in 1 working day"
+    claim. This pass pins all four to one accurate description (FCL/LCL,
+    cost and transit-time factors, DDP customs scope; no rates, transit
+    times, superlatives, pallet/air-freight targeting or contact
+    details) so the claim cannot return on a rebuild. The same claim
+    was live on /routes/france-to-uk/ (meta, OG and schema, preserved
+    static page with no twitter:description): it is replaced with a
+    plain itemised-quote request and the twitter description is added
+    in sync. Idempotent; warns, without editing, if the claim appears
+    on any other built page.
+    """
+    china_desc = ("Shipping China to UK by sea or rail, FCL/LCL: cost and "
+                  "transit-time factors, DDP customs scope, door delivery. "
+                  "Send cargo details for an itemised quote.")
+    china = output_dir / "routes/china-to-uk/index.html"
+    if china.exists():
+        html = china.read_text(encoding="utf-8", errors="ignore")
+        orig = html
+        for pat in (r'(<meta name="description" content=")[^"]*(")',
+                    r'(<meta property="og:description" content=")[^"]*(")',
+                    r'(<meta name="twitter:description" content=")[^"]*(")'):
+            html = re.sub(pat, r"\g<1>" + china_desc + r"\g<2>", html,
+                          count=1)
+
+        def sync_service(match):
+            try:
+                data = json.loads(match.group(1))
+            except Exception:
+                return match.group(0)
+            if not (isinstance(data, dict)
+                    and data.get("@type") == "Service"):
+                return match.group(0)
+            data["description"] = china_desc
+            return ('<script type="application/ld+json">'
+                    + json.dumps(data, ensure_ascii=False) + "</script>")
+
+        html = re.sub(r'<script type="application/ld\+json">(.*?)</script>',
+                      sync_service, html, flags=re.DOTALL)
+        if html != orig:
+            china.write_text(html, encoding="utf-8")
+            print("meta-og-schema applied routes/china-to-uk/index.html")
+
+    france = output_dir / "routes/france-to-uk/index.html"
+    if france.exists():
+        html = france.read_text(encoding="utf-8", errors="ignore")
+        orig = html
+        html = html.replace(" Quote in 1 working day.",
+                            " Request an itemised quote.")
+        if 'name="twitter:description"' not in html:
+            meta = re.search(r'<meta name="description" content="([^"]*)"',
+                             html)
+            og = re.search(r'<meta property="og:description" '
+                           r'content="[^"]*">', html)
+            if meta and og:
+                tag = ('<meta name="twitter:description" content="'
+                       + meta.group(1) + '">')
+                html = (html[:og.end()] + tag + html[og.end():])
+        if html != orig:
+            france.write_text(html, encoding="utf-8")
+            print("meta-og-schema applied routes/france-to-uk/index.html")
+
+    for page in sorted(output_dir.rglob("*.html")):
+        text = page.read_text(encoding="utf-8", errors="ignore")
+        if "1 working day" in text.lower():
+            print("meta-og-schema WARNING claim remains",
+                  page.relative_to(output_dir).as_posix())
+
 
 def main():
     """Generate all static files and push to gh-pages."""
@@ -4399,6 +4471,7 @@ def main():
     apply_cbam_sevington_20261228(gh_pages_dir)
     apply_indexing_ctr_20261228(gh_pages_dir)
     apply_bing_fixes_20261228(gh_pages_dir)
+    apply_meta_og_schema_20261228(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
