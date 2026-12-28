@@ -4331,6 +4331,140 @@ def apply_meta_og_schema_20261228(output_dir):
                   page.relative_to(output_dir).as_posix())
 
 
+def apply_intelligence_20261228(output_dir):
+    """Owner approved 28 Dec 2026: publish 3 Carrgo intelligence improvements.
+
+    1. SI 2026/1379 origin-documents box on the customs guide
+       (legislation.gov.uk, checked 28 Dec 2026; narrow scope only).
+    2. Dated 2027 checklist link section on the China-to-UK route page
+       tying CBAM record-keeping, SI 2026/1379 and Sevington together.
+       No CBAM threshold figure and no certificate claim is made.
+    3. Congestion methodology/date box on the port congestion tracker
+       and report: dated snapshot, not a live guarantee; score wording
+       only as already stated on site (health scores run high-is-good,
+       congestion scores run high-is-bad, neither currently verified,
+       no score derived from the vessel counts). Archive unchanged.
+    Idempotent via markers. The tracker source file carries the same
+    box because the build copies it over dist after the generator.
+    """
+    si_box = (
+        '<section data-si-2026-1379-box="2026-12-28"><h2>Origin reference '
+        'documents change on 1 January 2027 (SI 2026/1379)</h2>'
+        '<p>The Customs Tariff (Preferential Trade Arrangements) (Amendment) '
+        'Regulations 2026 (SI 2026/1379) come into force on <strong>1 January '
+        '2027</strong>. They substitute the EU Origin Reference Document '
+        '<strong>v1.4 dated 18 December 2026</strong> and the Turkey Origin '
+        'Reference Document <strong>v1.5 dated 18 December 2026</strong>.</p>'
+        '<p>The substituted documents cover accounting segregation and '
+        'statements/declarations on origin for <strong>electrified vehicles '
+        'and batteries only</strong>. This is a narrow change: it does not '
+        'apply to other goods, and it is not a change for China-origin '
+        'goods.</p>'
+        '<p>Source checked 28 December 2026: <a href="https://www.'
+        'legislation.gov.uk/uksi/2026/1379/made/data.xht">legislation.gov.uk '
+        '\\u2014 SI 2026/1379</a>. If you claim preferential origin for '
+        'electrified vehicles or batteries traded with the EU or Turkey, '
+        'check the substituted document version before your first 2027 '
+        'shipment.</p></section>')
+    checklist = (
+        '<section data-2027-checklist="2026-12-28"><h2>2027 customs '
+        'checklist for China to UK shipments</h2>'
+        '<p>Three dated changes are worth checking before a 2027 shipment. '
+        'Full detail sits in the <a href="/guides/customs-clearance/">UK '
+        'customs clearance guide</a>.</p><ul>'
+        '<li><strong>1 January 2027 \\u2014 UK CBAM record-keeping.</strong> '
+        'If your goods are specified aluminium, cement, fertiliser, '
+        'hydrogen or iron and steel, keep CBAM records from 1 January 2027 '
+        'for <strong>6 years</strong>; HMRC may charge a <strong>\\u00a3500 '
+        'penalty</strong> if records are not kept. CBAM registration opens '
+        'on <strong>1 January 2028</strong>. Source: <a href="https://www.'
+        'gov.uk/guidance/keeping-records-for-carbon-border-adjustment-'
+        'mechanism-cbam">GOV.UK \\u2014 Keeping records for CBAM</a>.</li>'
+        '<li><strong>1 January 2027 \\u2014 SI 2026/1379 origin '
+        'documents.</strong> The EU v1.4 and Turkey v1.5 Origin Reference '
+        'Documents (both dated 18 December 2026) apply to accounting '
+        'segregation and origin statements/declarations for electrified '
+        'vehicles and batteries only. It does not apply to China-origin '
+        'goods. Source: <a href="https://www.legislation.gov.uk/uksi/2026/'
+        '1379/made/data.xht">legislation.gov.uk \\u2014 SI 2026/1379</a>.</li>'
+        '<li><strong>28 February 2027, 07:00 \\u2014 Sevington customs '
+        'checks move.</strong> This matters only if your route uses Dover '
+        'or Eurotunnel: customs checks move to Dover Western Docks and '
+        'Eurotunnel Folkestone Services, while starting/ending transit '
+        'movements and SPS checks stay at Sevington. Source: <a href='
+        '"https://www.gov.uk/government/publications/community-common-'
+        'transit-and-tir-newsletters/december-2026-future-customs-'
+        'infrastructure-arrangements-at-sevington-inland-border-facility-'
+        'update">GOV.UK \\u2014 Sevington update (December 2026)</a>.</li>'
+        '</ul><p>Checked 28 December 2026. Check your commodity codes and '
+        'route against each date before booking; the '
+        '<a href="/guides/customs-clearance/">customs clearance guide</a> '
+        'explains the underlying process.</p></section>')
+    congestion = (
+        '<section data-congestion-methodology="2026-12-28"><h2>How to read '
+        'these congestion figures: method and dates</h2>'
+        '<p>These pages are a <strong>dated snapshot, not live '
+        'conditions</strong> and not a guarantee of berthing, waiting time '
+        'or turnaround on the day your vessel arrives. The latest dated '
+        'report edition in the archive is <strong>23 December 2026</strong>; '
+        'the tracker was last updated <strong>18 December 2026</strong>. '
+        'Port evidence sources were checked again on 28 December 2026 for '
+        'this note; that check does not update the dated figures, and the '
+        'archive editions are unchanged.</p>'
+        '<p>Sources behind the dated figures: VesselAPI vessel-movement '
+        'counts (vessels inbound and port events for the 24 hours to the '
+        'check time), primary-source port operating notices, and, for the '
+        'waiting-time comparison, industry reporting of seaexplorer data '
+        'dated 16 December 2026. A vessel inbound is not a queue or delay '
+        'measure.</p>'
+        '<p>On scores: as stated on this site, health scores run '
+        'high-is-good and congestion scores run high-is-bad; neither is '
+        'currently verified, and no congestion score is derived from the '
+        'vessel counts. Where no traceable primary measurement exists, '
+        'the figure is withheld as unknown \\u2014 unknown does not mean '
+        'normal operations.</p>'
+        '<p>Other published figures will differ because they measure '
+        'different things on different dates at different terminals: '
+        'average vessel waiting days, arrival delay, truck turnaround and '
+        'vessels inbound are not interchangeable. Compare the measure, '
+        'the date and the terminal before comparing the number. Carrier '
+        'call suspensions and service omissions are rotation changes, '
+        'reported separately; they are not a congestion score.</p>'
+        '<p>Before booking, confirm current conditions with the terminal '
+        'or your carrier and keep the edition date with any figure you '
+        'quote.</p></section>')
+    plan = {
+        "guides/customs-clearance/index.html": [
+            ("data-si-2026-1379-box", si_box)],
+        "routes/china-to-uk/index.html": [
+            ("data-2027-checklist", checklist)],
+        "resources/port-congestion-tracker/index.html": [
+            ("data-congestion-methodology", congestion)],
+        "resources/uk-port-congestion-report/index.html": [
+            ("data-congestion-methodology", congestion)],
+    }
+    for rel, blocks in plan.items():
+        page = output_dir / rel
+        if not page.exists():
+            print("intelligence-20261228 MISSING", rel)
+            continue
+        html = page.read_text(encoding="utf-8", errors="ignore")
+        orig = html
+        for marker, block in blocks:
+            if marker in html:
+                continue
+            if "</main>" in html:
+                html = html.replace("</main>", block + "</main>", 1)
+            elif "</body>" in html:
+                html = html.replace("</body>", block + "</body>", 1)
+            else:
+                html = html + block
+        if html != orig:
+            page.write_text(html, encoding="utf-8")
+            print("intelligence-20261228 applied", rel)
+
+
+
 def main():
     """Generate all static files and push to gh-pages."""
     
@@ -4472,6 +4606,7 @@ def main():
     apply_indexing_ctr_20261228(gh_pages_dir)
     apply_bing_fixes_20261228(gh_pages_dir)
     apply_meta_og_schema_20261228(gh_pages_dir)
+    apply_intelligence_20261228(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
