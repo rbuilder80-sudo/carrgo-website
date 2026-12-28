@@ -1,25 +1,16 @@
 name: Refresh port evidence
 
-# Fully automatic DAILY refresh (owner 28 Dec 2026, original GPT setup).
-# Free quota is 150 VesselAPI calls/month; a full 17-port refresh costs
-# 34 calls, so daily full refresh (~1020/month) cannot stay free.
-# Daily rotating mode refreshes 2 ports/day = 4 calls/day (~124/month),
-# cycling all 17 ports every 9 days, merging into latest.json with
-# per-port observation dates kept honest.
-# GitHub cron is UTC. Dual cron 05:00+06:00 UTC with a London-hour guard
-# gives 06:00 Europe/London year-round (GMT winter, BST summer); the
-# off-hour run skips with zero API calls. Daily guard in the script also
-# no-ops if already checked today, so retries never double-spend.
-# Deploy chain: commits pushed with GITHUB_TOKEN do NOT trigger the
-# push-based deploy workflow (GitHub anti-loop rule) — that is why the
-# 28 Dec bot commit did not go live until a manual deploy dispatch.
-# workflow_dispatch via the token DOES trigger, so after committing this
-# workflow dispatches "Build and Deploy to GitHub Pages" itself.
+# MANUAL full refresh (owner 28 Dec 2026: "keep it manual so all ports
+# are updated daily"). No schedule: the Paperclip manager dispatches this
+# workflow daily at 06:00 Europe/London, then verifies live data.
+# Full 17-port refresh = 34 VesselAPI calls. Free quota 150/month, so
+# daily full exhausts free quota in about 4-5 days; manager tracks calls
+# used, warns owner before quota runs out, never pays/upgrades without
+# explicit owner go-ahead.
+# Deploy chain: GITHUB_TOKEN commits do not trigger push-based deploy,
+# so this workflow dispatches deploy.yml itself after committing.
 
 on:
-  schedule:
-    - cron: '0 5 * * *'
-    - cron: '0 6 * * *'
   workflow_dispatch:
 
 permissions:
@@ -34,39 +25,24 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
-      - name: London 06:00 guard (scheduled runs only)
-        id: guard
-        run: |
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=Europe/London date +%H)" != "06" ]; then
-            echo "Not 06:00 London (dual-cron off-hour); skipping with zero API calls."
-            echo "run=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "run=true" >> "$GITHUB_OUTPUT"
-          fi
-
       - name: Checkout
-        if: steps.guard.outputs.run == 'true'
         uses: actions/checkout@v5
 
       - name: Setup Node.js
-        if: steps.guard.outputs.run == 'true'
         uses: actions/setup-node@v5
         with:
           node-version: '22'
 
-      - name: Refresh port evidence from VesselAPI (daily rotating)
-        if: steps.guard.outputs.run == 'true'
-        run: node scripts/refresh-port-evidence.mjs --daily-rotating
+      - name: Refresh port evidence from VesselAPI (full, all ports)
+        run: node scripts/refresh-port-evidence.mjs --force
         env:
           VESSELAPI_KEY: ${{ secrets.VESSELAPI_KEY }}
 
       - name: Validate evidence file
-        if: steps.guard.outputs.run == 'true'
         run: node scripts/validate-port-evidence.mjs public/data/port-evidence/latest.json
 
       - name: Commit and push changed evidence files
         id: commit
-        if: steps.guard.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -80,8 +56,8 @@ jobs:
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
-      - name: Dispatch deploy so refreshed data goes live automatically
-        if: steps.guard.outputs.run == 'true' && steps.commit.outputs.changed == 'true'
+      - name: Dispatch deploy so refreshed data goes live
+        if: steps.commit.outputs.changed == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh workflow run deploy.yml --ref main
