@@ -3979,7 +3979,8 @@ def apply_def0001_20261227(output_dir):
 def apply_cbam_sevington_20261228(output_dir):
     """Owner approved 28 Dec 2026: publish CBAM + Sevington boxes.
     Primary-verified GOV.UK 28 Dec 2026. Idempotent via markers.
-    No GBP 50,000 threshold quoted (not primary-verified on the records page).
+    GBP 50,000 threshold + Q1 2027 rates added 29 Dec 2026 by
+    apply_cbam_threshold_rates_20261229 (primary-verified GOV.UK).
     Facility street addresses omitted; site names only."""
     cbam = (
         '<section data-cbam-box="2026-12-28"><h2>UK CBAM record-keeping from 1 January 2027</h2>'
@@ -4037,6 +4038,60 @@ def apply_cbam_sevington_20261228(output_dir):
             page.write_text(html, encoding="utf-8")
             print("cbam-sevington applied", rel)
 
+
+
+def apply_cbam_threshold_rates_20261229(output_dir):
+    """Owner approved 29 Dec 2026: add CBAM GBP 50,000 registration
+    threshold + Q1 2027 rates to the existing CBAM box on the customs
+    guide. Primary-verified GOV.UK 29 Dec 2026 (registration-date,
+    rates and keeping-records guidance). Idempotent via marker inside
+    the existing data-cbam-box section; H1/JSON-LD untouched."""
+    addition = (
+        '<div data-cbam-threshold-rates="2026-12-29">'
+        '<h3>CBAM \u00a350,000 registration threshold</h3>'
+        '<p>You must register for CBAM when either test is met: '
+        '<strong>(1)</strong> on or after <strong>1 January 2027</strong>, you expect to import '
+        'CBAM goods worth <strong>\u00a350,000 or more within the next 30 days</strong>; or '
+        '<strong>(2)</strong> checking on the <strong>first day of each month</strong> from '
+        '1 January 2027, you have imported CBAM goods worth <strong>\u00a350,000 or more in the '
+        'previous 12 months</strong> (imports before 1 January 2027 do not count). If both tests '
+        'apply, the <strong>earliest date</strong> is your registration start date. The CBAM '
+        'registration service opens on <strong>1 January 2028</strong>; the record-keeping above '
+        'applies from 1 January 2027 to anyone importing CBAM goods, for 6 years, with a '
+        '\u00a3500 fixed penalty if records are not kept.</p>'
+        '<p>Exempt goods originating in the <strong>EU, EEA or Switzerland</strong> do not count '
+        'towards the \u00a350,000 threshold or a CBAM return, but you must still keep records for '
+        'them, including evidence of origin and of the exemption.</p>'
+        '<h3>Q1 2027 CBAM rates</h3>'
+        '<p>CBAM rates for <strong>Quarter 1 2027 (1 January to 31 March 2027)</strong>, per tonne '
+        'of CO2 equivalent (tCO2e): <strong>iron and steel \u00a310.33</strong>, '
+        '<strong>aluminium \u00a310.43</strong>, <strong>cement \u00a39.36</strong>, '
+        '<strong>fertiliser \u00a31.55</strong> and <strong>hydrogen \u00a39.85</strong>. '
+        'Rates change quarterly, so check the rate for the quarter your goods are imported.</p>'
+        '<p>Sources checked 29 December 2026: <a href="https://www.gov.uk/guidance/'
+        'work-out-the-date-youll-need-to-register-for-carbon-border-adjustment-mechanism-cbam">'
+        'GOV.UK \u2014 Work out the date you will need to register for CBAM</a> and '
+        '<a href="https://www.gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-'
+        'cbam">GOV.UK \u2014 Rates for CBAM</a>.</p></div>')
+    rel = "guides/customs-clearance/index.html"
+    page = output_dir / rel
+    if not page.exists():
+        print("cbam-threshold-rates MISSING", rel)
+        return
+    html = page.read_text(encoding="utf-8", errors="ignore")
+    if "data-cbam-threshold-rates" in html:
+        return
+    start = html.find('data-cbam-box')
+    if start == -1:
+        print("cbam-threshold-rates MISSING cbam box", rel)
+        return
+    end = html.find("</section>", start)
+    if end == -1:
+        print("cbam-threshold-rates MISSING section end", rel)
+        return
+    html = html[:end] + addition + html[end:]
+    page.write_text(html, encoding="utf-8")
+    print("cbam-threshold-rates applied", rel)
 
 
 def apply_indexing_ctr_20261228(output_dir):
@@ -4607,6 +4662,7 @@ def main():
     apply_bing_fixes_20261228(gh_pages_dir)
     apply_meta_og_schema_20261228(gh_pages_dir)
     apply_intelligence_20261228(gh_pages_dir)
+    apply_cbam_threshold_rates_20261229(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
