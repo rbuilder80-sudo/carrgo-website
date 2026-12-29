@@ -4744,6 +4744,51 @@ def apply_india_fta_origin_20261229(output_dir):
             print("india-fta-origin applied", rel)
 
 
+def apply_swappsy_taxi_bournemouth_20261229(output_dir):
+    """Owner approved 29 Dec 2026: reciprocal Swappsy link, due
+    before 1 Jan 2027. One contextual dofollow link from the
+    relevant south-coast port page (/ports/southampton) to
+    Wimborne Cab Taxis (taxi-bournemouth.com), Dorset Council
+    licensed hackney carriage, wheelchair-accessible taxis and
+    airport transfers across Wimborne, Poole, Bournemouth and
+    Dorset (verified 29 Dec 2026). Plain dofollow: no rel
+    attribute. Idempotent via marker. No phone/WhatsApp/address/
+    pallet/Tabac mention, no partnership claim."""
+    section = (
+        '<section data-swappsy-taxi-bournemouth="2026-12-29"><h2>'
+        'Onward travel on the south coast</h2>'
+        '<p>Freight arriving via Southampton often continues by '
+        'road across Hampshire and Dorset. For people travelling '
+        'in the Bournemouth and Poole area for port, airport or '
+        'business trips, a licensed local taxi such as '
+        '<a href="https://taxi-bournemouth.com/">Wimborne Cab '
+        'Taxis in Bournemouth</a> offers wheelchair-accessible '
+        'vehicles and airport transfers across Wimborne, Poole, '
+        'Bournemouth and Dorset.</p></section>')
+    rel = "ports/southampton/index.html"
+    page = output_dir / rel
+    if not page.exists():
+        print("swappsy-taxi-bournemouth MISSING", rel)
+        return
+    html = page.read_text(encoding="utf-8", errors="ignore")
+    if "data-swappsy-taxi-bournemouth" in html:
+        return
+    orig = html
+    if "</main>" in html:
+        html = html.replace("</main>", section + "</main>", 1)
+    elif "</body>" in html:
+        html = html.replace("</body>", section + "</body>", 1)
+    else:
+        html = html + section
+    html = re.sub(r'("dateModified"\s*:\s*")[^"]+(")',
+                  r'\g<1>2026-12-29\g<2>', html)
+    html = re.sub(r'(article:modified_time" content=")[^"]+(")',
+                  r'\g<1>2026-12-29\g<2>', html)
+    if html != orig:
+        page.write_text(html, encoding="utf-8")
+        print("swappsy-taxi-bournemouth applied", rel)
+
+
 def main():
     """Generate all static files and push to gh-pages."""
     
@@ -4889,6 +4934,7 @@ def main():
     apply_cbam_threshold_rates_20261229(gh_pages_dir)
     apply_commodity_eudr_20261229(gh_pages_dir)
     apply_india_fta_origin_20261229(gh_pages_dir)
+    apply_swappsy_taxi_bournemouth_20261229(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
