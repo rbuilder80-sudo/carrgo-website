@@ -4417,7 +4417,7 @@ def apply_intelligence_20261228(output_dir):
         'goods.</p>'
         '<p>Source checked 28 December 2026: <a href="https://www.'
         'legislation.gov.uk/uksi/2026/1379/made/data.xht">legislation.gov.uk '
-        '\\u2014 SI 2026/1379</a>. If you claim preferential origin for '
+        '\u2014 SI 2026/1379</a>. If you claim preferential origin for '
         'electrified vehicles or batteries traded with the EU or Turkey, '
         'check the substituted document version before your first 2027 '
         'shipment.</p></section>')
@@ -4427,22 +4427,22 @@ def apply_intelligence_20261228(output_dir):
         '<p>Three dated changes are worth checking before a 2027 shipment. '
         'Full detail sits in the <a href="/guides/customs-clearance/">UK '
         'customs clearance guide</a>.</p><ul>'
-        '<li><strong>1 January 2027 \\u2014 UK CBAM record-keeping.</strong> '
+        '<li><strong>1 January 2027 \u2014 UK CBAM record-keeping.</strong> '
         'If your goods are specified aluminium, cement, fertiliser, '
         'hydrogen or iron and steel, keep CBAM records from 1 January 2027 '
         'for <strong>6 years</strong>; HMRC may charge a <strong>\\u00a3500 '
         'penalty</strong> if records are not kept. CBAM registration opens '
         'on <strong>1 January 2028</strong>. Source: <a href="https://www.'
         'gov.uk/guidance/keeping-records-for-carbon-border-adjustment-'
-        'mechanism-cbam">GOV.UK \\u2014 Keeping records for CBAM</a>.</li>'
-        '<li><strong>1 January 2027 \\u2014 SI 2026/1379 origin '
+        'mechanism-cbam">GOV.UK \u2014 Keeping records for CBAM</a>.</li>'
+        '<li><strong>1 January 2027 \u2014 SI 2026/1379 origin '
         'documents.</strong> The EU v1.4 and Turkey v1.5 Origin Reference '
         'Documents (both dated 18 December 2026) apply to accounting '
         'segregation and origin statements/declarations for electrified '
         'vehicles and batteries only. It does not apply to China-origin '
         'goods. Source: <a href="https://www.legislation.gov.uk/uksi/2026/'
-        '1379/made/data.xht">legislation.gov.uk \\u2014 SI 2026/1379</a>.</li>'
-        '<li><strong>28 February 2027, 07:00 \\u2014 Sevington customs '
+        '1379/made/data.xht">legislation.gov.uk \u2014 SI 2026/1379</a>.</li>'
+        '<li><strong>28 February 2027, 07:00 \u2014 Sevington customs '
         'checks move.</strong> This matters only if your route uses Dover '
         'or Eurotunnel: customs checks move to Dover Western Docks and '
         'Eurotunnel Folkestone Services, while starting/ending transit '
@@ -4450,7 +4450,7 @@ def apply_intelligence_20261228(output_dir):
         '"https://www.gov.uk/government/publications/community-common-'
         'transit-and-tir-newsletters/december-2026-future-customs-'
         'infrastructure-arrangements-at-sevington-inland-border-facility-'
-        'update">GOV.UK \\u2014 Sevington update (December 2026)</a>.</li>'
+        'update">GOV.UK \u2014 Sevington update (December 2026)</a>.</li>'
         '</ul><p>Checked 28 December 2026. Check your commodity codes and '
         'route against each date before booking; the '
         '<a href="/guides/customs-clearance/">customs clearance guide</a> '
@@ -4476,7 +4476,7 @@ def apply_intelligence_20261228(output_dir):
         'high-is-good and congestion scores run high-is-bad; neither is '
         'currently verified, and no congestion score is derived from the '
         'vessel counts. Where no traceable primary measurement exists, '
-        'the figure is withheld as unknown \\u2014 unknown does not mean '
+        'the figure is withheld as unknown \u2014 unknown does not mean '
         'normal operations.</p>'
         '<p>Other published figures will differ because they measure '
         'different things on different dates at different terminals: '
@@ -4518,6 +4518,99 @@ def apply_intelligence_20261228(output_dir):
             page.write_text(html, encoding="utf-8")
             print("intelligence-20261228 applied", rel)
 
+
+def apply_commodity_eudr_20261229(output_dir):
+    """Owner approved 29 Dec 2026 18:02 GMT: publish commodity-codes
+    2027 box + EUDR Northern Ireland box + dateModified fix.
+    Primary-verified 29 Dec 2026: UK Trade Tariff 8-digit correlation
+    table 2026-2027 (9 Nov 2026, indicative); GOV.UK CDS document
+    codes + DAERA EUDR (NI from 30 Dec 2026, not GB). Idempotent
+    via markers. No address/phone/WhatsApp/pallet/air in new copy."""
+    commodity = (
+        '<section data-commodity-codes-2027-box="2026-12-29"><h2>'
+        'Commodity code changes on 1 January 2027</h2>'
+        '<p>Several 8-digit commodity codes are <strong>deleted on '
+        '31 December 2026</strong>, with replacement codes applying from '
+        '<strong>1 January 2027</strong>. Examples from the UK Trade '
+        'Tariff correlation table: lithium-ion batteries '
+        '<strong>85076000</strong> splits (starting 85076010); '
+        '<strong>85499900</strong> is replaced by 85499910, 85499930 '
+        'and 85499990; boneless beef <strong>02013000</strong> splits '
+        'to 02013010 and 02013090; and <strong>39076100</strong> (PET) '
+        'also splits. Separately, some 10-digit codes end on '
+        '31 December 2026 under the December dynamic-alignment '
+        'absorptions.</p>'
+        '<p>The correlation table is <strong>indicative only</strong>. '
+        'Before your first 2027 declaration, confirm the final code '
+        'for your goods on the <a href="https://www.trade-tariff.'
+        'service.gov.uk/">UK Trade Tariff</a> and check it against '
+        'your invoice and packing list; do not declare under a deleted '
+        'code. See also the <a href="/guides/customs-clearance/">UK '
+        'customs clearance guide</a>.</p>'
+        '<p>Source checked 29 December 2026: <a href="https://www.'
+        'trade-tariff.service.gov.uk/news/stories/8-digit-commodity-'
+        'code-correlation-table-2026--2027--9-november-2026">UK Trade '
+        'Tariff \u2014 8-digit commodity code correlation table '
+        '2026\u20132027 (9 November 2026)</a>.</p></section>')
+    eudr = (
+        '<section data-eudr-ni-box="2026-12-29"><h2>EU Deforestation '
+        'Regulation (EUDR) in Northern Ireland from 30 December '
+        '2026</h2>'
+        '<p>EUDR applies in <strong>Northern Ireland from 30 December '
+        '2026</strong> for medium and large operators, and from '
+        '<strong>30 June 2027</strong> for micro and small operators '
+        '(with an EUTR timber exception). It <strong>does not apply '
+        'in Great Britain</strong>, so GB-only imports are unaffected '
+        'by this start date.</p>'
+        '<p>For Northern Ireland movements in scope, the Customs '
+        'Declaration Service (CDS) document codes <strong>C716, C717, '
+        'C718, C720 and C725</strong> were added on 6 October 2026 in '
+        'preparation; use the code that applies to your declaration '
+        'and check the current CDS document-code list before '
+        'declaring. See the <a href="/routes/belfast-northern-'
+        'ireland/">Belfast and Northern Ireland route</a> and the '
+        '<a href="/guides/commodity-codes/">commodity-code guide</a> '
+        'for the related 2027 code changes.</p>'
+        '<p>Sources checked 29 December 2026: <a href="https://www.'
+        'gov.uk/government/publications/data-element-23-documents-'
+        'and-other-reference-codes-union-of-the-customs-declaration-'
+        'service-cds">GOV.UK \u2014 CDS document codes (data element '
+        '2/3)</a> and <a href="https://www.daera-ni.gov.uk/articles/'
+        'eu-deforestation-regulation-eudr">DAERA \u2014 EU '
+        'Deforestation Regulation (EUDR)</a>.</p></section>')
+    plan = {
+        "guides/commodity-codes/index.html": [
+            ("data-commodity-codes-2027-box", commodity)],
+        "guides/customs-clearance/index.html": [
+            ("data-eudr-ni-box", eudr)],
+        "routes/belfast-northern-ireland/index.html": [
+            ("data-eudr-ni-box", eudr)],
+    }
+    for rel, blocks in plan.items():
+        page = output_dir / rel
+        if not page.exists():
+            print("commodity-eudr MISSING", rel)
+            continue
+        html = page.read_text(encoding="utf-8", errors="ignore")
+        orig = html
+        for marker, block in blocks:
+            if marker in html:
+                continue
+            if "</main>" in html:
+                html = html.replace("</main>", block + "</main>", 1)
+            elif "</body>" in html:
+                html = html.replace("</body>", block + "</body>", 1)
+            else:
+                html = html + block
+        # dateModified fix: pages changed today must not carry a stale
+        # modified date (customs guide showed 2026-07-16).
+        html = re.sub(r'("dateModified"\s*:\s*")[^"]+(")',
+                      r'\g<1>2026-12-29\g<2>', html)
+        html = re.sub(r'(article:modified_time" content=")[^"]+(")',
+                      r'\g<1>2026-12-29\g<2>', html)
+        if html != orig:
+            page.write_text(html, encoding="utf-8")
+            print("commodity-eudr applied", rel)
 
 
 def main():
@@ -4663,6 +4756,7 @@ def main():
     apply_meta_og_schema_20261228(gh_pages_dir)
     apply_intelligence_20261228(gh_pages_dir)
     apply_cbam_threshold_rates_20261229(gh_pages_dir)
+    apply_commodity_eudr_20261229(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
