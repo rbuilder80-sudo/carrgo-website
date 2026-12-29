@@ -4613,6 +4613,137 @@ def apply_commodity_eudr_20261229(output_dir):
             print("commodity-eudr applied", rel)
 
 
+def apply_india_fta_origin_20261229(output_dir):
+    """Owner conditional approval 29 Dec 2026: India FTA outreach
+    5 Jan-5 Feb 2027 asset. Primary-verified 29 Dec 2026: DBT
+    business.gov.uk tariffs/customs India page, UK Trade Tariff
+    India FTA notice 13 Jul 2026, GOV.UK DCTS graduation India.
+    CETA in force 15 Jul 2026. Importer rules-of-origin section on
+    existing /routes/india-to-uk/ (no new thin page; exporter CETA
+    guide stays separate) + differentiating cross-link on that
+    guide. Idempotent via markers. No phone/WhatsApp/address/
+    pallet in new copy."""
+    section = (
+        '<section data-india-fta-origin="2026-12-29"><h2>UK-India '
+        'FTA rules of origin: claiming preferential duty on imports '
+        'from India</h2>'
+        '<p>The UK-India Free Trade Agreement (FTA), also called the '
+        'Comprehensive Economic and Trade Agreement (CETA), '
+        '<strong>entered into force on 15 July 2026</strong>. '
+        'Preferential duty on goods imported from India is '
+        '<strong>not automatic</strong>: the goods must qualify as '
+        'originating and the claim must be supported by the right '
+        'proof of origin. Incorrect claims can mean delays, '
+        'penalties or loss of preferential treatment.</p>'
+        '<h3>The three ways goods qualify as originating</h3>'
+        '<ol><li>Wholly obtained or produced in the UK or India.</li>'
+        '<li>Made entirely from originating materials sourced from '
+        'the UK or India.</li>'
+        '<li>Produced using non-originating materials but meeting '
+        'the product-specific rule (PSR) for that commodity '
+        'line.</li></ol>'
+        '<h3>Proof of origin for UK imports from India</h3>'
+        '<p>UK importers may claim preference on one of three '
+        'bases:</p>'
+        '<ul><li><strong>Origin declaration</strong> (document code '
+        '<strong>9001</strong>) \u2014 a self-certified declaration '
+        'by the exporter or producer.</li>'
+        '<li><strong>Certificate of origin</strong> (document code '
+        '<strong>N954</strong>) \u2014 issued by an issuing '
+        'authority in India.</li>'
+        '<li><strong>Importer\u2019s knowledge</strong> (document '
+        'code <strong>U112</strong>) \u2014 only where you hold '
+        'sufficient evidence, including documentation, that the '
+        'goods are originating; the importer, not the exporter, '
+        'is then responsible for substantiating the claim.</li>'
+        '</ul>'
+        '<h3>FTA or DCTS? You can choose until July 2028</h3>'
+        '<p>India leaves the Developing Countries Trading Scheme '
+        '(DCTS) on <strong>15 July 2028</strong>, after a two-year '
+        'transition. Until the transition ends on '
+        '<strong>14 July 2028</strong>, importers may claim under '
+        'either DCTS or the FTA, provided they meet that '
+        'arrangement\u2019s rules. The proofs are '
+        '<strong>not interchangeable</strong>: a DCTS origin '
+        'declaration or Form A cannot support an FTA claim, and '
+        'vice versa. Compare the duty saving under each route for '
+        'your commodity code before the goods ship, not after '
+        'they arrive.</p>'
+        '<h3>Before you ship: origin checklist</h3>'
+        '<ul><li>Confirm the commodity code and the '
+        'product-specific rule for your line.</li>'
+        '<li>Agree with your supplier which proof of origin will '
+        'be provided, and check it matches the invoice and '
+        'packing list.</li>'
+        '<li>Decide FTA versus DCTS while both routes are '
+        'available, and keep the supporting evidence for the '
+        'claim you make.</li>'
+        '<li>Send Carrgo the commodity code and proof-of-origin '
+        'route with your quote request so duty handling is '
+        'itemised before you commit.</li></ul>'
+        '<p>Exporting from the UK to India instead? See the '
+        '<a href="/guides/uk-india-ceta-tariffs-2027/">UK-India '
+        'CETA tariffs 2027 guide</a> for the staged tariff '
+        'step-downs and HMRC registration for UK exporters. For '
+        'the declaration itself, see '
+        '<a href="/services/customs-clearance/">UK customs '
+        'clearance</a>.</p>'
+        '<p>Sources checked 29 December 2026: <a href="https://'
+        'www.business.gov.uk/export-from-uk/markets/india/trade-'
+        'agreement/tariffs-and-customs-for-imports-from-and-'
+        'exports-to-india/">Department for Business and Trade '
+        '\u2014 tariffs and customs for imports from and exports '
+        'to India</a>; <a href="https://trade-tariff.service.gov.'
+        'uk/news/stories/india-free-trade-agreement-enters-into-'
+        'force-on-15-july-2026--13-july-2026">UK Trade Tariff '
+        '\u2014 India Free Trade Agreement (13 July 2026)</a>; '
+        '<a href="https://www.gov.uk/government/publications/'
+        'country-graduation-from-the-developing-countries-'
+        'trading-scheme-india/country-graduation-from-the-'
+        'developing-countries-trading-scheme-india">GOV.UK '
+        '\u2014 India graduation from DCTS</a>. General '
+        'information, not customs advice; confirm your line '
+        'before shipping.</p></section>')
+    crosslink = (
+        '<section data-india-importer-crosslink="2026-12-29"><h2>'
+        'Importing from India into the UK?</h2><p>This guide '
+        'covers UK exports to India. For the importer side '
+        '\u2014 FTA rules of origin, proof-of-origin document '
+        'codes 9001, N954 and U112, and choosing between FTA and '
+        'DCTS until 14 July 2028 \u2014 see '
+        '<a href="/routes/india-to-uk/">India to UK shipping and '
+        'FTA rules of origin</a>.</p></section>')
+    plan = {
+        "routes/india-to-uk/index.html": [
+            ("data-india-fta-origin", section)],
+        "guides/uk-india-ceta-tariffs-2027/index.html": [
+            ("data-india-importer-crosslink", crosslink)],
+    }
+    for rel, blocks in plan.items():
+        page = output_dir / rel
+        if not page.exists():
+            print("india-fta-origin MISSING", rel)
+            continue
+        html = page.read_text(encoding="utf-8", errors="ignore")
+        orig = html
+        for marker, block in blocks:
+            if marker in html:
+                continue
+            if "</main>" in html:
+                html = html.replace("</main>", block + "</main>", 1)
+            elif "</body>" in html:
+                html = html.replace("</body>", block + "</body>", 1)
+            else:
+                html = html + block
+        html = re.sub(r'("dateModified"\s*:\s*")[^"]+(")',
+                      r'\g<1>2026-12-29\g<2>', html)
+        html = re.sub(r'(article:modified_time" content=")[^"]+(")',
+                      r'\g<1>2026-12-29\g<2>', html)
+        if html != orig:
+            page.write_text(html, encoding="utf-8")
+            print("india-fta-origin applied", rel)
+
+
 def main():
     """Generate all static files and push to gh-pages."""
     
@@ -4757,6 +4888,7 @@ def main():
     apply_intelligence_20261228(gh_pages_dir)
     apply_cbam_threshold_rates_20261229(gh_pages_dir)
     apply_commodity_eudr_20261229(gh_pages_dir)
+    apply_india_fta_origin_20261229(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
