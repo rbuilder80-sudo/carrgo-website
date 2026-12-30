@@ -4789,6 +4789,138 @@ def apply_swappsy_taxi_bournemouth_20261229(output_dir):
         print("swappsy-taxi-bournemouth applied", rel)
 
 
+def apply_eudr_f47_ev_battery_20261230(output_dir):
+    """Owner approved 30 Dec 2026 09:58 GMT: Carrgo EUDR F47 +
+    EV battery boxes. Primary-verified 30 Dec 2026: GOV.UK CDS
+    Appendix 2 update log 30 Dec 2026 (F47 NI completion
+    instructions following EUDR introduction 30 Dec 2026;
+    pre-lodged NI declarations arriving after commencement may
+    need amendment before arrival to avoid rejection; DDS,
+    Declaration Identifiers or exemption document codes may be
+    added pre-arrival) and GOV.UK temporary rules of origin
+    arrangements for electrified vehicles and batteries traded
+    between the UK and EU (stricter product-specific rules
+    1 Jan 2027; Arrangement 1 supplier declaration on or before
+    31 Dec 2026, statements valid to 31 Dec 2028; Arrangement 2
+    accounting segregation to 31 Dec 2029). Both boxes on the
+    existing customs-clearance guide: F47 extends the 29 Dec
+    EUDR NI box without duplicating it, and EV origin is an
+    EU-wide customs topic, so a single-country route page would
+    fragment it. Idempotent via markers."""
+    f47 = (
+        '<section data-eudr-f47-ni-box="2026-12-30"><h2>EUDR in '
+        'Northern Ireland: CDS code F47 and pre-lodged declarations '
+        '(30 December 2026)</h2>'
+        '<p>On <strong>30 December 2026</strong>, HMRC updated '
+        'Additional Procedure Code <strong>F47</strong> in the '
+        'Customs Declaration Service (CDS) Appendix 2 F-Series '
+        'with completion instructions for Northern Ireland '
+        'declarations, following the introduction of the EU '
+        'Deforestation Regulation (EUDR) on 30 December 2026.</p>'
+        '<p>If you have an impacted Northern Ireland declaration '
+        'that was <strong>pre-lodged</strong> and the goods will '
+        'arrive <strong>after</strong> the EUDR changes come into '
+        'force, the declaration <strong>may require amendment '
+        'before the goods arrive</strong> to ensure it does not '
+        'get rejected. Due Diligence Statements (DDS), '
+        'Declaration Identifiers or exemption document codes may '
+        'be added to the pre-lodged Northern Ireland declaration '
+        'prior to arrival.</p>'
+        '<p>Check any pre-lodged Northern Ireland declaration for '
+        'goods in EUDR scope before arrival, and use the F47 '
+        'completion instructions that apply to your declaration. '
+        'See also the <a href="/routes/belfast-northern-ireland/">'
+        'Belfast and Northern Ireland route</a>.</p>'
+        '<p>Source checked 30 December 2026: <a href="https://'
+        'www.gov.uk/government/publications/appendix-2-de-111-'
+        'additional-procedure-codes-of-the-customs-declaration-'
+        'service-cds">GOV.UK \u2014 Appendix 2: Additional '
+        'Procedure Codes of the Customs Declaration Service '
+        '(CDS), update 30 December 2026</a>. General information, '
+        'not customs advice; confirm your declaration before '
+        'arrival.</p></section>')
+    ev = (
+        '<section data-ev-battery-origin-box="2026-12-30"><h2>'
+        'Electrified vehicles and batteries UK\u2013EU: supplier '
+        'declaration deadline 31 December 2026</h2>'
+        '<p>The UK and EU have introduced two temporary rules of '
+        'origin arrangements for certain batteries and electrified '
+        'vehicles traded between the UK and EU, ahead of '
+        '<strong>stricter product-specific rules from 1 January '
+        '2027</strong>.</p>'
+        '<h3>Arrangement 1: statements on origin valid to '
+        '31 December 2028</h3>'
+        '<p>A statement on origin made out in 2026, 2027 or 2028 '
+        'may remain valid until <strong>31 December 2028</strong> '
+        'for eligible products covered by the transitional '
+        'product-specific rules applicable until 31 December 2026, '
+        'including battery cells, modules and packs under heading '
+        '<strong>85.07</strong>, electrified vehicles under '
+        '<strong>Chapter 87</strong> (hybrid, plug-in hybrid and '
+        'fully electric), and truck tractors under heading '
+        '<strong>87.01</strong> where the relevant batteries meet '
+        'the transitional rules.</p>'
+        '<p>The statement on origin must be based on a '
+        '<strong>supplier declaration, long-term supplier '
+        'declaration or equivalent document made out on or before '
+        '31 December 2026</strong>, in accordance with the rules '
+        'applicable up until the end of 2026. Statements on origin '
+        'made out in 2027 or 2028 under this arrangement must '
+        'include the additional Article 56(4a) wording prescribed '
+        'in the GOV.UK guidance; statements made out in 2026 do '
+        'not need that additional wording.</p>'
+        '<h3>Arrangement 2: accounting segregation to '
+        '31 December 2029</h3>'
+        '<p>Until <strong>31 December 2029</strong>, manufacturers '
+        'may use accounting segregation for certain batteries and '
+        'electrified vehicles when applying the product-specific '
+        'rules applicable from 1 January 2027, subject to the '
+        'conditions in the GOV.UK guidance.</p>'
+        '<p>If you intend to use Arrangement 1, obtain the '
+        'supplier or long-term supplier declaration on or before '
+        '31 December 2026 and retain the supporting evidence. '
+        'For the declaration itself, see '
+        '<a href="/services/customs-clearance/">UK customs '
+        'clearance</a>.</p>'
+        '<p>Source checked 30 December 2026: <a href="https://'
+        'www.gov.uk/guidance/using-temporary-rules-of-origin-'
+        'arrangements-for-electrified-vehicles-and-batteries-'
+        'traded-between-the-uk-and-eu">GOV.UK \u2014 Using '
+        'temporary rules of origin arrangements for electrified '
+        'vehicles and batteries traded between the UK and EU</a>. '
+        'General information, not customs advice; confirm your '
+        'products meet the transitional rules before relying on '
+        'either arrangement.</p></section>')
+    plan = {
+        "guides/customs-clearance/index.html": [
+            ("data-eudr-f47-ni-box", f47),
+            ("data-ev-battery-origin-box", ev)],
+    }
+    for rel, blocks in plan.items():
+        page = output_dir / rel
+        if not page.exists():
+            print("eudr-f47-ev-battery MISSING", rel)
+            continue
+        html = page.read_text(encoding="utf-8", errors="ignore")
+        orig = html
+        for marker, block in blocks:
+            if marker in html:
+                continue
+            if "</main>" in html:
+                html = html.replace("</main>", block + "</main>", 1)
+            elif "</body>" in html:
+                html = html.replace("</body>", block + "</body>", 1)
+            else:
+                html = html + block
+        html = re.sub(r'("dateModified"\s*:\s*")[^"]+(")',
+                      r'\g<1>2026-12-30\g<2>', html)
+        html = re.sub(r'(article:modified_time" content=")[^"]+(")',
+                      r'\g<1>2026-12-30\g<2>', html)
+        if html != orig:
+            page.write_text(html, encoding="utf-8")
+            print("eudr-f47-ev-battery applied", rel)
+
+
 def main():
     """Generate all static files and push to gh-pages."""
     
@@ -4935,6 +5067,7 @@ def main():
     apply_commodity_eudr_20261229(gh_pages_dir)
     apply_india_fta_origin_20261229(gh_pages_dir)
     apply_swappsy_taxi_bournemouth_20261229(gh_pages_dir)
+    apply_eudr_f47_ev_battery_20261230(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
