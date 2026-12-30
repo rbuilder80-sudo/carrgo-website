@@ -4921,6 +4921,165 @@ def apply_eudr_f47_ev_battery_20261230(output_dir):
             print("eudr-f47-ev-battery applied", rel)
 
 
+def apply_self_ranking_evidence_20261230(output_dir):
+    """Owner approval 30 Dec 2026 10:56 GMT: publish Carrgo C1/C2/C3
+    vendor-choice -> AI-citable evidence conversions exactly as drafted
+    in self-ranking-pages-ai-citable-evidence-2026-12-30.md. Dated
+    sourced lead + evidence box per page; checklist/explainer/guides/FAQ
+    unchanged; no best ranking claim; port scores not cited pending the
+    verification-stance decision. No phone/WhatsApp/address added,
+    pallet wording removed on C2. Idempotent via markers."""
+    def evbox(rows):
+        trs = "".join(
+            "<tr><td>" + a + "</td><td>" + b + "</td><td>" + c + "</td></tr>"
+            for a, b, c in rows)
+        return ('<section data-evidence-20261230="1"><h2>Evidence: '
+                'sources and dates</h2><table><thead><tr><th>Fact</th>'
+                '<th>Source</th><th>Date</th></tr></thead><tbody>'
+                + trs + '</tbody></table></section>')
+    ev_c1 = evbox([
+        ("Itemised-quote scope; GB EORI for Great Britain, XI EORI for "
+         "Northern Ireland; DDP vs DAP importer-of-record and import-VAT "
+         "recovery",
+         "Carrgo China-to-UK route page, live text checked",
+         "30 December 2026"),
+        ("UK &amp; Ireland port evidence, 17 ports; congestion scores "
+         "not cited here pending the verification-stance decision",
+         "Carrgo UK &amp; Ireland port evidence report",
+         "Edition 23 December 2026"),
+        ("UK CBAM: \u00a350,000 threshold (both tests), records from "
+         "1 January 2027 kept 6 years, \u00a3500 penalty, registration "
+         "1 January 2028",
+         "GOV.UK position as checked and published on carrgo.co.uk",
+         "29 December 2026"),
+    ])
+    ev_c2 = evbox([
+        ("FCL/LCL choice decided per shipment; transit timeframes only "
+         "comparable with mode, origin/destination points, "
+         "port-to-port vs door-to-door scope and quote date stated",
+         "Carrgo China-to-UK route page, live text checked",
+         "30 December 2026"),
+        ("Customs scope: GB EORI for Great Britain, XI EORI for "
+         "Northern Ireland",
+         "Carrgo China-to-UK route page, live text checked",
+         "30 December 2026"),
+        ("July 2026 China\u2013UK rates are a historical archive, not a "
+         "current quotation",
+         "Carrgo China-UK rates analysis",
+         "July 2026"),
+    ])
+    lead_c1 = (
+        '<p><strong>Dated facts first (30 December 2026).</strong> There '
+        'is no published "best freight forwarder" ranking Carrgo can '
+        'cite, so this page does not claim one. What can be checked: '
+        'Carrgo quotes <strong>per shipment, itemised</strong> \u2014 '
+        'collection, international freight, UK customs clearance, '
+        'duty/import-VAT handling where in scope, final delivery, and '
+        'exclusions stated before you commit (route pages updated '
+        'December 2026). Importing into Great Britain requires a '
+        '<strong>GB EORI</strong> number; Northern Ireland uses an '
+        '<strong>XI EORI</strong>. Under <strong>DDP</strong> the '
+        'seller-side party bundles duty/VAT handling; under '
+        '<strong>DAP</strong> you are importer of record and reclaim '
+        'import VAT where eligible \u2014 the wrong structure can '
+        'block VAT recovery. UK port conditions change weekly: Carrgo '
+        'publishes a <strong>dated</strong> UK &amp; Ireland port '
+        'evidence report (latest edition checked for this page: '
+        '23 December 2026, 17 ports) and withholds any port metric it '
+        'cannot trace to a dated source \u2014 unknown does not mean '
+        'normal operations. Use the checklist below to test any '
+        'provider, including Carrgo, on the same scope.</p>')
+    lead_c2 = (
+        '<p><strong>The checkable difference (30 December 2026).</strong> '
+        'Container lines sell vessel capacity, normally port-to-port. '
+        'A freight forwarder arranges the wider journey: origin '
+        'handling, export formalities, carrier booking, UK customs '
+        'clearance, port charges and final delivery, itemised in one '
+        'quote. <strong>Carrgo does not own container vessels</strong> '
+        'and is not tied to one line; carrier choice follows route, '
+        'capacity, service level and cargo requirements. FCL (full '
+        'container, one shipper) suits volume cargo; LCL (shared '
+        'container, pay for space used) suits smaller orders \u2014 '
+        'the crossover depends on volume, density, handling, timing '
+        'and current carrier charges, so it is decided per shipment, '
+        'not by a published price band. Any transit timeframe is only '
+        'comparable if it states mode, origin/destination points, '
+        'port-to-port vs door-to-door scope, and the date quoted.</p>')
+    lead_c3 = (
+        '<p><strong>What Carrgo does, in checkable terms '
+        '(30 December 2026).</strong> Carrgo is a UK freight forwarder '
+        'for commercial importers and exporters. One shipment plan can '
+        'coordinate supplier collection, international freight booking, '
+        'UK customs clearance, duty/import-VAT handling where in scope, '
+        'tracking and final delivery \u2014 each cost itemised in the '
+        'quote before you commit, exclusions stated. Routes published '
+        'with dated scope notes include China, India, Netherlands, '
+        'Germany and USA to the UK (route pages updated December '
+        '2026). Great Britain imports need a GB EORI; Northern Ireland '
+        'an XI EORI. Carrgo publishes dated UK &amp; Ireland port '
+        'evidence (17 ports; latest edition checked 23 December 2026) '
+        'and marks untraceable port metrics unknown rather than '
+        'estimating them. No fixed headline rate is published because '
+        'cost depends on mode, volume, scope and current carrier '
+        'charges \u2014 send origin, destination, goods, '
+        'weight/dimensions and ready date for an itemised quote.</p>')
+    plan = {
+        "blog/how-to-choose-cargo-shipping-company/index.html": (
+            lead_c1 + ev_c1,
+            [("We can advise the best mode and quote the full journey.",
+              "We can advise on mode and quote the full journey.")]),
+        "blog/container-shipping-companies-vs-freight-forwarders/index.html": (
+            lead_c2 + ev_c2,
+            [("For small volumes, the bigger issue is consolidation: if "
+              "you only have a few pallets, you normally need "
+              '<a href="/services/container-shipping/">LCL container '
+              "shipping</a> rather than a whole box.",
+              "For smaller volumes the issue is consolidation: "
+              "shared-container "
+              '(<a href="/services/container-shipping/">LCL container '
+              "shipping</a>) space rather than a whole box."),
+             ("We can advise the best mode and quote the full journey.",
+              "We can advise on mode and quote the full journey.")]),
+        "cargo-shipping-company/index.html": (
+            lead_c3 + ev_c1,
+            [("Compare cargo shippers with customs, tracking and "
+              "delivery included.",
+              "Itemised quotes with customs scope, tracking and "
+              "delivery stated.")]),
+    }
+    for rel, (block, fixes) in plan.items():
+        page = output_dir / rel
+        if not page.exists():
+            print("self-ranking-evidence MISSING", rel)
+            continue
+        html = page.read_text(encoding="utf-8", errors="ignore")
+        orig = html
+        if "data-evidence-20261230" not in html:
+            if rel.startswith("cargo-shipping-company"):
+                # Lead replaces the opening description line.
+                html = re.sub(
+                    r"<p>UK cargo shipping company and cargo forwarder "
+                    r"for sea, air and road freight\. Compare cargo "
+                    r"shippers with customs, tracking and delivery "
+                    r"included\.</p>",
+                    lambda m: block, html, count=1)
+                if "data-evidence-20261230" not in html:
+                    html = html.replace("</h1>", "</h1>" + block, 1)
+            else:
+                html = html.replace("</h1>", "</h1>" + block, 1)
+        for old, new in fixes:
+            html = html.replace(old, new)
+        html = html.replace("Updated 29 September 2026",
+                            "Updated 30 December 2026")
+        html = re.sub(r'("dateModified"\s*:\s*")[^"]+(")',
+                      r'\g<1>2026-12-30\g<2>', html)
+        html = re.sub(r'(article:modified_time" content=")[^"]+(")',
+                      r'\g<1>2026-12-30\g<2>', html)
+        if html != orig:
+            page.write_text(html, encoding="utf-8")
+            print("self-ranking-evidence applied", rel)
+
+
 def main():
     """Generate all static files and push to gh-pages."""
     
@@ -5068,6 +5227,7 @@ def main():
     apply_india_fta_origin_20261229(gh_pages_dir)
     apply_swappsy_taxi_bournemouth_20261229(gh_pages_dir)
     apply_eudr_f47_ev_battery_20261230(gh_pages_dir)
+    apply_self_ranking_evidence_20261230(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
