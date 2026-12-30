@@ -5079,6 +5079,175 @@ def apply_self_ranking_evidence_20261230(output_dir):
             page.write_text(html, encoding="utf-8")
             print("self-ranking-evidence applied", rel)
 
+def apply_customs_timeline_20261230(output_dir):
+    """Owner approval 30 Dec 2026 12:17 GMT: publish Carrgo customs
+    timeline + CSV items 1-3 (carrgo-intelligence-1200 REPORT).
+    1. Dated timeline table + CSV download on customs guide, above
+       existing CBAM/EUDR/EV boxes. CSV ships as
+       public/data/uk-importer-customs-changes-2026-12-30.csv.
+    2. One contextual link each from china-to-uk, india-to-uk and
+       netherlands-to-uk route pages to the timeline anchor.
+    3. /press/ ready-to-copy dataset citation line.
+    All 8 rows primary-verified with source + checked date in CSV.
+    No phone/WhatsApp/address, brands separate. Idempotent."""
+    rows = [
+        ("30 December 2026",
+         "EUDR introduced for Northern Ireland; CDS Appendix 2 code "
+         "F47 completion instructions updated; impacted pre-lodged "
+         "Northern Ireland declarations arriving after commencement "
+         "may need amendment before arrival",
+         "GOV.UK, checked 30 December 2026",
+         "https://www.gov.uk/government/publications/appendix-2-de-111-"
+         "additional-procedure-codes-of-the-customs-declaration-"
+         "service-cds"),
+        ("31 December 2026",
+         "Deadline: supplier or long-term supplier declarations made "
+         "out on or before this date can support UK-EU electrified "
+         "vehicle/battery Arrangement 1 statements remaining valid "
+         "to 31 December 2028",
+         "GOV.UK, checked 30 December 2026",
+         "https://www.gov.uk/guidance/using-temporary-rules-of-origin-"
+         "arrangements-for-electrified-vehicles-and-batteries-traded-"
+         "between-the-uk-and-eu"),
+        ("1 January 2027",
+         "UK CBAM record-keeping starts for importers of CBAM goods "
+         "(aluminium, cement, fertiliser, iron and steel, hydrogen); "
+         "records kept 6 years; \u00a3500 fixed penalty",
+         "GOV.UK, checked 29 December 2026",
+         "https://www.gov.uk/guidance/keeping-records-for-carbon-"
+         "border-adjustment-mechanism-cbam"),
+        ("1 January 2027",
+         "CBAM registration threshold tests apply: \u00a350,000 or "
+         "more of CBAM goods expected in the next 30 days on/after "
+         "1 January 2027, or imported in the previous 12 months "
+         "(pre-2027 imports excluded); EU/EEA/Switzerland-origin "
+         "exempt goods do not count towards the threshold",
+         "GOV.UK, checked 29 December 2026",
+         "https://www.gov.uk/guidance/work-out-the-date-youll-need-"
+         "to-register-for-carbon-border-adjustment-mechanism-cbam"),
+        ("1 January 2027",
+         "CBAM Q1 2027 rates per tCO2e: iron and steel \u00a310.33, "
+         "aluminium \u00a310.43, cement \u00a39.36, fertiliser "
+         "\u00a31.55, hydrogen \u00a39.85",
+         "GOV.UK, checked 29 December 2026",
+         "https://www.gov.uk/guidance/rates-for-the-carbon-border-"
+         "adjustment-mechanism-cbam"),
+        ("1 January 2027",
+         "SI 2026/1379 in force: EU Origin Reference Document v1.4 "
+         "and Turkey v1.5 apply (electrified vehicles and batteries "
+         "scope only)",
+         "legislation.gov.uk, checked 28 December 2026",
+         "https://www.legislation.gov.uk/uksi/2026/1379/made/data.xht"),
+        ("28 February 2027, 07:00",
+         "Sevington customs checks move to Dover Western Docks and "
+         "Eurotunnel Folkestone; transit and SPS checks stay",
+         "GOV.UK, checked 28 December 2026",
+         "https://www.gov.uk/government/publications/community-"
+         "common-transit-and-tir-newsletters/december-2026-future-"
+         "customs-infrastructure-arrangements-at-sevington-inland-"
+         "border-facility-update"),
+        ("1 January 2028",
+         "UK CBAM registration opens",
+         "GOV.UK, checked 29 December 2026",
+         "https://www.gov.uk/guidance/work-out-the-date-youll-need-"
+         "to-register-for-carbon-border-adjustment-mechanism-cbam"),
+    ]
+    trs = "".join(
+        "<tr><td>" + d + "</td><td>" + c + "</td><td>"
+        '<a href="' + u + '">' + s + "</a></td></tr>"
+        for d, c, s, u in rows)
+    timeline = (
+        '<section id="customs-changes-timeline" '
+        'data-customs-timeline="2026-12-30"><h2>UK importer customs '
+        'changes timeline (30 December 2026)</h2>'
+        '<p>One dated list of the UK importer customs changes '
+        'verified on this guide, each with its primary source and '
+        'checked date. <strong>Analysis:</strong> the 31 December '
+        '2026 supplier-declaration deadline is the only item '
+        'requiring action this week.</p>'
+        '<table><thead><tr><th>Effective date</th><th>Change</th>'
+        '<th>Source</th></tr></thead><tbody>' + trs +
+        '</tbody></table>'
+        '<p>Download the dataset: <a href="/data/'
+        'uk-importer-customs-changes-2026-12-30.csv" download>'
+        'UK importer customs changes 2026-12-30 (CSV, 8 rows)</a>. '
+        'Methodology: compiled by Carrgo from the primary sources '
+        'listed per row; checked dates shown; dated editions are '
+        'never silently rewritten and corrections are dated. '
+        'General information, not customs advice; confirm your '
+        'codes and obligations against current GOV.UK guidance.'
+        '</p></section>')
+    route_link = (
+        '<section data-customs-timeline-link="2026-12-30"><h2>'
+        'Customs changes on this route</h2><p>Check the '
+        '<a href="/guides/customs-clearance/#customs-changes-'
+        'timeline">2027 customs changes that affect this route</a> '
+        'in Carrgo\u2019s dated UK importer customs changes '
+        'timeline (30 December 2026), including CBAM '
+        'record-keeping from 1 January 2027 and the Sevington '
+        'checks move on 28 February 2027.</p></section>')
+    press = (
+        '<section data-customs-dataset-citation="2026-12-30"><h2>'
+        'Cite the customs changes dataset</h2><p>Ready-to-copy '
+        'citation: Carrgo, "UK importer customs changes timeline '
+        '(30 December 2026)", checked 30 December 2026, '
+        'https://www.carrgo.co.uk/guides/customs-clearance/'
+        '#customs-changes-timeline \u2014 dataset (CSV): '
+        'https://www.carrgo.co.uk/data/'
+        'uk-importer-customs-changes-2026-12-30.csv</p></section>')
+    plan = {
+        "guides/customs-clearance/index.html": (
+            "data-customs-timeline", timeline, True),
+        "routes/china-to-uk/index.html": (
+            "data-customs-timeline-link", route_link, False),
+        "routes/india-to-uk/index.html": (
+            "data-customs-timeline-link", route_link, False),
+        "routes/netherlands-to-uk/index.html": (
+            "data-customs-timeline-link", route_link, False),
+        "press/index.html": (
+            "data-customs-dataset-citation", press, False),
+    }
+    box_markers = ("data-cbam-box", "data-eudr-ni-box",
+                   "data-eudr-f47-ni-box", "data-ev-battery-origin-box",
+                   "data-si-2026-1379-box")
+    for rel, (marker, block, above_boxes) in plan.items():
+        page = output_dir / rel
+        if not page.exists():
+            print("customs-timeline MISSING", rel)
+            continue
+        html = page.read_text(encoding="utf-8", errors="ignore")
+        orig = html
+        if marker not in html:
+            inserted = False
+            if above_boxes:
+                positions = [html.find("<section " + m) if
+                             html.find("<section " + m) >= 0 else
+                             html.find(m) for m in box_markers]
+                positions = [p for p in positions if p >= 0]
+                if positions:
+                    pos = min(positions)
+                    # Back up to the section tag start if needed.
+                    tag = html.rfind("<section", 0, pos + 1)
+                    if tag >= 0 and pos - tag < 80:
+                        pos = tag
+                    html = html[:pos] + block + html[pos:]
+                    inserted = True
+            if not inserted:
+                if "</main>" in html:
+                    html = html.replace("</main>", block + "</main>", 1)
+                elif "</body>" in html:
+                    html = html.replace("</body>", block + "</body>", 1)
+                else:
+                    html = html + block
+        html = re.sub(r'("dateModified"\s*:\s*")[^"]+(")',
+                      r'\g<1>2026-12-30\g<2>', html)
+        html = re.sub(r'(article:modified_time" content=")[^"]+(")',
+                      r'\g<1>2026-12-30\g<2>', html)
+        if html != orig:
+            page.write_text(html, encoding="utf-8")
+            print("customs-timeline applied", rel)
+
+
 
 def main():
     """Generate all static files and push to gh-pages."""
@@ -5228,6 +5397,7 @@ def main():
     apply_swappsy_taxi_bournemouth_20261229(gh_pages_dir)
     apply_eudr_f47_ev_battery_20261230(gh_pages_dir)
     apply_self_ranking_evidence_20261230(gh_pages_dir)
+    apply_customs_timeline_20261230(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
