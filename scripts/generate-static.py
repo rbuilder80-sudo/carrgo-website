@@ -730,7 +730,7 @@ ROUTES = {
     },
     "/routes/china-to-uk": {
         "title": "China to UK Shipping | Cost Factors & Customs Quote | Carrgo",
-        "description": "Shipping China to UK by sea or rail, FCL/LCL: cost and transit-time factors, DDP customs scope, door delivery. Send cargo details for an itemised quote.",
+        "description": "China to UK shipping by sea and rail, FCL or LCL, with DDP customs scope and door delivery itemised before you book. Send cargo details for a quote.",
         "keywords": "china to uk shipping, shipping from china to uk, china to uk freight, sea freight china to uk, import from china",
         "canonical": "https://www.carrgo.co.uk/routes/china-to-uk",
         "h1": "Shipping from China to UK — Sea, Air &amp; Rail Freight",
@@ -757,14 +757,14 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "Shipping China to UK by sea or rail, FCL/LCL: cost and transit-time factors, DDP customs scope, door delivery. Send cargo details for an itemised quote.",
+                "description": "China to UK shipping by sea and rail, FCL or LCL, with DDP customs scope and door delivery itemised before you book. Send cargo details for a quote.",
                 "url": "https://www.carrgo.co.uk/routes/china-to-uk"
             }
         ]
     },
     "/routes/germany-to-uk": {
         "title": "Germany to UK Shipping | Road, Sea & Customs | Carrgo",
-        "description": "Germany to UK shipping by road and sea from Hamburg and Bremerhaven, with UK customs clearance and final delivery. Request an itemised quote.",
+        "description": "Germany to UK freight by road and sea via Hamburg and Bremerhaven, with UK customs clearance and delivery itemised in one quote. Send shipment details.",
         "keywords": "germany to uk shipping, shipping from germany to uk, germany to uk freight, road freight germany uk",
         "canonical": "https://www.carrgo.co.uk/routes/germany-to-uk",
         "h1": "Germany to UK Shipping — Road &amp; Sea Freight",
@@ -774,6 +774,7 @@ ROUTES = {
 <p>Carrgo arranges Germany to UK shipping for commercial importers by road groupage and full loads, and by sea from Hamburg and Bremerhaven where container volume suits it. The quote covers German collection, ferry or tunnel routing or the sea leg, UK customs clearance and final delivery, itemised so road and sea can be compared on the same scope.</p>
 <h2>What a Germany to UK quote needs</h2>
 <p>Send the collection postcode in Germany, the UK delivery postcode, a cargo description with the commodity code if known, weight and dimensions, the Incoterm agreed with your supplier and the cargo-ready date. Importing into Great Britain needs a GB EORI number; Carrgo confirms the customs scope, duty and import VAT handling, and exclusions before you book. See <a href="/services/road-freight/">European road freight</a> and <a href="/services/customs-clearance/">UK customs clearance</a>.</p>
+<p>Before booking a China shipment, check the <a href="/guides/customs-clearance/">UK customs clearance guide</a> for documents, EORI and the CDS entry process.</p>
 """,
         "structuredData": [
             {
@@ -787,7 +788,7 @@ ROUTES = {
                     "url": "https://www.carrgo.co.uk"
                 },
                 "areaServed": "GB",
-                "description": "Germany to UK shipping by road and sea from Hamburg and Bremerhaven, with UK customs clearance and final delivery. Request an itemised quote.",
+                "description": "Germany to UK freight by road and sea via Hamburg and Bremerhaven, with UK customs clearance and delivery itemised in one quote. Send shipment details.",
                 "url": "https://www.carrgo.co.uk/routes/germany-to-uk"
             }
         ]
@@ -861,7 +862,7 @@ ROUTES = {
     },
     "/routes/india-to-uk": {
         "title": "India to UK Shipping | Sea, Air & Customs Quote | Carrgo",
-        "description": "India to UK shipping from Nhava Sheva, Mundra and Chennai to Felixstowe, Southampton and London Gateway, with customs clearance. Get an itemised quote.",
+        "description": "India to UK shipping by sea from Nhava Sheva, Mundra and Chennai to Felixstowe, Southampton and London Gateway, customs itemised. Request a quote.",
         "keywords": "india to uk shipping, shipping from india to uk, india to uk freight, sea freight india to uk, import from india",
         "canonical": "https://www.carrgo.co.uk/routes/india-to-uk",
         "h1": "India to UK Shipping — Sea &amp; Air Freight",
@@ -871,6 +872,7 @@ ROUTES = {
 <p>Carrgo arranges India to UK shipping from Nhava Sheva, Mundra, Chennai and other Indian gateways to Felixstowe, Southampton and London Gateway, with UK customs clearance and final delivery. Sea freight suits volume cargo as a full container (FCL) or shared container space (LCL); air freight suits urgent or high-value stock. The right mode depends on cargo size, weight, value and deadline, so options are compared on a shipment-specific quote rather than fixed price bands.</p>
 <h2>What an India to UK quote needs</h2>
 <p>Send the supplier collection point or origin port, the UK delivery postcode, a cargo description with the commodity code if known, weight and dimensions, the Incoterm agreed with your supplier and the cargo-ready date. Importing into Great Britain needs a GB EORI number; the quote itemises freight, customs scope, duty and import VAT handling, and delivery, and states what is excluded. See <a href="/services/customs-clearance/">UK customs clearance</a> and <a href="/services/sea-freight/">sea freight</a>.</p>
+<p>Importing from India? Read the <a href="/guides/customs-clearance/">UK customs clearance guide: paperwork, duty and VAT steps</a> before your cargo sails.</p>
 """,
         "structuredData": [
             {
@@ -2303,6 +2305,8 @@ STATIC_REDIRECTS = {
     "/shipping-calculator": "/tools/cost-calculator",
     "/china-to-uk-rates": "/resources/china-uk-rates-july-2026",
     "/routes/china-to-uk-rates": "/resources/china-uk-rates-july-2026",
+    # CTR batch 31 Dec 2026: GSC impression-earning July rates news URL was a live 404; send to dated archive owner.
+    "/news/china-to-uk-container-rates-july-2026": "/resources/china-uk-rates-july-2026",
 }
 
 # Redirect targets that are preserved static pages, not ROUTES entries
