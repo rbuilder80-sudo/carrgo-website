@@ -330,3 +330,5 @@ http://carrgo-uk-website.netlify.app/* https://www.carrgo.co.uk/:splat 301!
 /china-to-uk-rates.html /resources/china-uk-rates-july-2026 301
 /routes/china-to-uk-rates /resources/china-uk-rates-july-2026 301
 /routes/china-to-uk-rates.html /resources/china-uk-rates-july-2026 301
+/news/china-to-uk-container-rates-july-2026 /resources/china-uk-rates-july-2026 301
+/news/china-to-uk-container-rates-july-2026/ /resources/china-uk-rates-july-2026/ 301
