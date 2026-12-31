@@ -743,6 +743,7 @@ ROUTES = {
 <h2>Customs and delivery in the UK</h2>
 <p>Importing into Great Britain needs a GB EORI number, and Northern Ireland uses an XI EORI. Carrgo can coordinate UK import declarations and final delivery to a warehouse, shop, site or fulfilment centre, including Amazon FBA delivery where required. See <a href="https://www.carrgo.co.uk/services/customs-clearance/">UK customs clearance</a>, <a href="https://www.carrgo.co.uk/services/ddp-shipping-uk/">DDP shipping to the UK</a> and <a href="https://www.carrgo.co.uk/routes/vietnam-to-uk/">Vietnam to UK shipping</a> if you are comparing sourcing countries.</p>
 <p><a href="https://www.carrgo.co.uk/get-a-quote/">Request a China to UK freight quote</a> with your route, goods, weight or volume and timing.</p>
+<p>Before booking a China shipment, check the <a href="/guides/customs-clearance/">UK customs clearance guide</a> for documents, EORI and the CDS entry process.</p>
 """
     ,
         "structuredData": [
@@ -774,7 +775,6 @@ ROUTES = {
 <p>Carrgo arranges Germany to UK shipping for commercial importers by road groupage and full loads, and by sea from Hamburg and Bremerhaven where container volume suits it. The quote covers German collection, ferry or tunnel routing or the sea leg, UK customs clearance and final delivery, itemised so road and sea can be compared on the same scope.</p>
 <h2>What a Germany to UK quote needs</h2>
 <p>Send the collection postcode in Germany, the UK delivery postcode, a cargo description with the commodity code if known, weight and dimensions, the Incoterm agreed with your supplier and the cargo-ready date. Importing into Great Britain needs a GB EORI number; Carrgo confirms the customs scope, duty and import VAT handling, and exclusions before you book. See <a href="/services/road-freight/">European road freight</a> and <a href="/services/customs-clearance/">UK customs clearance</a>.</p>
-<p>Before booking a China shipment, check the <a href="/guides/customs-clearance/">UK customs clearance guide</a> for documents, EORI and the CDS entry process.</p>
 """,
         "structuredData": [
             {
@@ -861,7 +861,7 @@ ROUTES = {
         ]
     },
     "/routes/india-to-uk": {
-        "title": "Sea Freight from India to UK | FCL, LCL & Customs | Carrgo",
+        "title": "India to UK Shipping | Sea, Air & Customs Quote | Carrgo",
         "description": "India to UK shipping by sea from Nhava Sheva, Mundra and Chennai to Felixstowe, Southampton and London Gateway, customs itemised. Request a quote.",
         "keywords": "india to uk shipping, shipping from india to uk, india to uk freight, sea freight india to uk, import from india",
         "canonical": "https://www.carrgo.co.uk/routes/india-to-uk",
@@ -1795,7 +1795,7 @@ for slug, port_name in PORT_EVIDENCE_NAMES.items():
         "staticBody": f"""
 <h2>Current congestion measurements: unknown</h2>
 <p>No comparable, timestamped primary measurement has been verified for {port_name} port-wide waiting time, vessel queues, berth utilisation or congestion. Unknown does not mean normal operations.</p>
-<p>Evidence basis: dated primary notices only; last full port-evidence refresh 31 Dec 2026 (VesselAPI quota 148/150 used, resets 18 Jan 2027 — freshness capped until then, no figure is estimated to fill the gap).</p><p><a href="/resources/port-congestion-tracker/">Check dated primary notices and limitations</a>, read the <a href="/resources/uk-port-congestion-report/">UK port congestion report archive (23 Dec 2026)</a>, or <a href="/get-a-quote/">ask about a shipment through {port_name}</a>.</p>
+<p><a href="/resources/port-congestion-tracker/">Check dated primary notices and limitations</a> or <a href="/get-a-quote/">ask about a shipment through {port_name}</a>.</p>
 """,
     })
 
@@ -2120,69 +2120,6 @@ _append_body("/routes/usa-to-uk", """
 <ul>
 <li><a href="/blog/air-freight-services-when-to-use-air-cargo/">When air cargo justifies the cost</a>.</li>
 </ul>
-</section>
-""")
-
-
-# --- Weak-pages Packages B/C (owner approved 31 Dec 2026) ---
-# Evidence/process depth only: no invented capacity, prices or transit times.
-def _append_bc(route, html):
-    body = ROUTES[route].get("staticBody", "") or ""
-    if "data-weak-pages-bc-20261231" in body:
-        return
-    ROUTES[route]["staticBody"] = body + html
-
-_append_bc("/services/warehousing", """
-<section data-weak-pages-bc-20261231="warehousing">
-<h2>What to send for a warehousing quote</h2>
-<p>Storage is quoted on the stock itself, not a headline rate. Send: pallet or carton count and dimensions, average and peak stock levels, expected inbound frequency, pick-and-pack order profile, any labelling or rework, and how long stock typically stays. That lets Carrgo itemise receiving, storage, handling and fulfilment separately, so a slow-moving line is not priced like fast-moving stock.</p>
-<h2>Documents and stock control</h2>
-<p>Inbound stock should arrive with a packing list that matches the cartons, plus the customs entry reference where Carrgo handled clearance, so goods-in can be reconciled against the declaration. Discrepancies found at receiving are reported before stock is put away, not discovered at pick. Inventory is managed so pick-and-pack orders draw on counted stock, and fulfilment is planned with the inbound freight rather than after it lands.</p>
-<p>Compare <a href="/services/customs-clearance/">UK customs clearance</a> and <a href="/services/door-to-door/">door-to-door freight</a>, or <a href="/get-a-quote/">request an itemised warehousing quote</a>.</p>
-</section>
-""")
-
-_append_bc("/services/container-shipping", """
-<section data-weak-pages-bc-20261231="container-shipping">
-<h2>FCL or LCL: how the choice is made</h2>
-<p>Full container load (FCL) suits orders that fill a 20ft, 40ft or 40ft high-cube container, or cargo that should not be co-loaded. Less than container load (LCL) suits smaller orders: you pay for the space used, and the cargo is consolidated with other shipments, which adds handling at both ends. The quote states which basis is used and what consolidation, terminal handling and delivery charges are included, so an LCL price is never compared against an FCL price as if they were the same product.</p>
-<h2>What a container quote needs</h2>
-<p>Origin port or supplier collection point, UK delivery postcode, cargo description and commodity code if known, weight, dimensions or CBM, Incoterm and ready date. Importing into Great Britain needs a GB EORI number; duty and import VAT handling are itemised with the freight, not left as a surprise after arrival.</p>
-<p>See the <a href="/resources/container-size-guide/">container size guide</a> and <a href="/services/sea-freight/">sea freight services</a>, or <a href="/get-a-quote/">request an itemised container quote</a>.</p>
-</section>
-""")
-
-_append_bc("/services/sea-freight", """
-<section data-weak-pages-bc-20261231="sea-freight">
-<h2>How a sea freight quote is built</h2>
-<p>A sea freight price is a chain, not a single rate: origin collection or port charges, ocean freight, UK terminal handling, customs clearance, duty and import VAT handling, and final delivery. Carrgo itemises each leg in the quote and states what is excluded, so two quotes can be compared line by line. Surcharges that can move between booking and sailing are named in the quote rather than absorbed silently.</p>
-<h2>Documents that keep cargo moving</h2>
-<p>Commercial invoice, packing list, bill of lading details and the commodity code drive the UK import declaration. Errors in weights, carton counts or commodity codes are the commonest cause of clearance delay, so documents are checked against the cargo description before the vessel arrives, not after it berths. Port conditions at the discharge port are checked against dated evidence before booking.</p>
-<p>Check the <a href="/resources/port-congestion-tracker/">UK port evidence tracker</a> and <a href="/guides/customs-clearance/">UK customs clearance guide</a>, or <a href="/get-a-quote/">request an itemised sea freight quote</a>.</p>
-</section>
-""")
-
-_append_bc("/routes/dublin-ireland", """
-<section data-weak-pages-bc-20261231="dublin-ireland">
-<h2>Ireland to UK: customs still applies</h2>
-<p>Goods moving from Ireland into Great Britain are imports for customs purposes: a GB EORI number, commodity code, value and origin are needed for the declaration, and duty and import VAT treatment depends on the goods and any preference claimed. Northern Ireland movements follow different rules from Great Britain movements, so the quote states which regime your shipment is planned under. Send origin, delivery postcode, goods description, weight, dimensions, Incoterm and ready date for an itemised quote.</p>
-<p>See <a href="/services/customs-clearance/">UK customs clearance</a> and <a href="/routes/belfast-northern-ireland/">Belfast and Northern Ireland freight</a>.</p>
-</section>
-""")
-
-_append_bc("/routes/uae-to-uk", """
-<section data-weak-pages-bc-20261231="uae-to-uk">
-<h2>UAE to UK: what the quote itemises</h2>
-<p>Sea freight from UAE gateways such as Jebel Ali is quoted as a chain: origin handling, ocean freight, UK terminal handling, customs clearance, duty and import VAT handling, and final delivery. Re-exported goods need particular care with origin and value evidence, because duty treatment follows the goods' origin, not the port they sailed from. Send supplier or port of loading, delivery postcode, commodity code if known, weight, dimensions or CBM, Incoterm and ready date.</p>
-<p>Compare <a href="/services/sea-freight/">sea freight</a> and <a href="/services/customs-clearance/">UK customs clearance</a>, or <a href="/get-a-quote/">request an itemised quote</a>.</p>
-</section>
-""")
-
-_append_bc("/routes/spain-to-uk", """
-<section data-weak-pages-bc-20261231="spain-to-uk">
-<h2>Spain to UK: road, ferry and customs</h2>
-<p>Spain to UK freight is planned around the crossing and the customs entry together: goods need a GB EORI number, commodity code, value and origin for the UK declaration, and preference claims need the right origin evidence. The quote itemises collection, crossing, clearance, duty and import VAT handling, and delivery, and states what is excluded. Send collection point, delivery postcode, goods description, weight, dimensions, Incoterm and ready date.</p>
-<p>See <a href="/services/road-freight/">road freight</a> and the <a href="/guides/customs-clearance/">UK customs clearance guide</a>, or <a href="/get-a-quote/">request an itemised quote</a>.</p>
 </section>
 """)
 
