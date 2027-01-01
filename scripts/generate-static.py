@@ -4126,9 +4126,11 @@ def apply_cbam_threshold_rates_20261229(output_dir):
         'registration service opens on <strong>1 January 2028</strong>; the record-keeping above '
         'applies from 1 January 2027 to anyone importing CBAM goods, for 6 years, with a '
         '\u00a3500 fixed penalty if records are not kept.</p>'
-        '<p>Exempt goods originating in the <strong>EU, EEA or Switzerland</strong> do not count '
-        'towards the \u00a350,000 threshold or a CBAM return, but you must still keep records for '
-        'them, including evidence of origin and of the exemption.</p>'
+        '<p><strong>Correction, 1 January 2027:</strong> an exemption for goods originating in '
+        'the <strong>EU, EEA or Switzerland</strong> is <strong>draft only, not law</strong>. Do '
+        'not treat those goods as exempt from the \u00a350,000 threshold or a CBAM return unless '
+        'and until the exemption is enacted; keep records, including evidence of origin, either '
+        'way.</p>'
         '<h3>Q1 2027 CBAM rates</h3>'
         '<p>CBAM rates for <strong>Quarter 1 2027 (1 January to 31 March 2027)</strong>, per tonne '
         'of CO2 equivalent (tCO2e): <strong>iron and steel \u00a310.33</strong>, '
@@ -5187,8 +5189,8 @@ def apply_customs_timeline_20261230(output_dir):
          "CBAM registration threshold tests apply: \u00a350,000 or "
          "more of CBAM goods expected in the next 30 days on/after "
          "1 January 2027, or imported in the previous 12 months "
-         "(pre-2027 imports excluded); EU/EEA/Switzerland-origin "
-         "exempt goods do not count towards the threshold",
+         "(pre-2027 imports excluded); the EU/EEA/Switzerland "
+         "exemption is draft only, not law (corrected 1 January 2027)",
          "GOV.UK, checked 29 December 2026",
          "https://www.gov.uk/guidance/work-out-the-date-youll-need-"
          "to-register-for-carbon-border-adjustment-mechanism-cbam"),
@@ -5314,6 +5316,330 @@ def apply_customs_timeline_20261230(output_dir):
             page.write_text(html, encoding="utf-8")
             print("customs-timeline applied", rel)
 
+
+
+
+def apply_january_packages_20270101(output_dir):
+    """Owner approved 1 Jan 2027 10:59 GMT: all six Carrgo January
+    content packages, existing pages only, body content only (31 Dec
+    titles/metas frozen). Gaps only -- India FTA origin/proof, China
+    quote/DDP-DAP, Germany docs/EORI, CBAM threshold/rates/records and
+    the Sevington box were already live and are not duplicated.
+    Facts primary-checked 1 Jan 2027 (business.gov.uk India FTA in
+    force 15 Jul 2026; GOV.UK CBAM in force 1 Jan 2027, EU/EEA/Swiss
+    exemption draft only; GOV.UK Sevington Dec 2026 update).
+    No Carrgo phone/WhatsApp/address, no invented prices/transit.
+    Dover/Eurotunnel addresses are official check locations, labelled.
+    Idempotent via markers."""
+    india = (
+        '<section data-jan2027-india-fta-table="2027-01-01"><h2>'
+        'UK-India FTA: what it does and does not do for importers</h2>'
+        '<p>Updated 1 January 2027. The origin rules, proof-of-origin '
+        'options and origin checklist are in the section above; this '
+        'table separates the duty preference from everything that '
+        'still applies.</p>'
+        '<table><thead><tr><th>The FTA does</th><th>The FTA does not</th></tr></thead><tbody>'
+        '<tr><td>Allow a preferential (reduced) duty rate on goods '
+        'imported from India <strong>only where the goods qualify as '
+        'originating</strong> and the claim is supported by an origin '
+        'declaration, a certificate of origin from an Indian issuing '
+        'authority, or importer\u2019s knowledge with sufficient '
+        'evidence.</td><td>Remove the UK import declaration: goods '
+        'from India still need a customs entry with commodity code, '
+        'value and origin, whoever claims the preference.</td></tr>'
+        '<tr><td>Give importers a choice between FTA and DCTS '
+        'preference until 14 July 2028, where each arrangement\u2019s '
+        'rules are met (proofs are not interchangeable).</td>'
+        '<td>Remove import VAT: VAT treatment still applies on '
+        'import and depends on your VAT status and who acts as '
+        'importer of record.</td></tr>'
+        '<tr><td>Reward checking the product-specific rule for your '
+        'commodity line before shipping.</td><td>Remove product '
+        'compliance: licences, certificates and restrictions for '
+        'your goods still apply exactly as they would without a '
+        'preference claim.</td></tr>'
+        '</tbody></table>'
+        '<h3>India to UK documents checklist</h3>'
+        '<ul><li>Commercial invoice and packing list, consistent '
+        'with the cargo.</li><li>Transport document for the '
+        'shipment.</li><li>Your GB EORI number (XI for Northern '
+        'Ireland) and the commodity code.</li><li>The agreed '
+        'proof of origin, matching the invoice and packing '
+        'list.</li><li>Any licence or certificate your goods '
+        'need.</li></ul>'
+        '<p>For a quote, send the origin point, UK delivery '
+        'postcode, goods description and commodity code, weight and '
+        'dimensions, Incoterm, ready date and which proof-of-origin '
+        'route you will use, so duty handling is itemised before '
+        'you commit. Source: <a href="https://www.business.gov.uk/'
+        'export-from-uk/markets/india/trade-agreement/tariffs-and-'
+        'customs-for-imports-from-and-exports-to-india/">Department '
+        'for Business and Trade \u2014 tariffs and customs for '
+        'imports from and exports to India</a>, checked 1 January '
+        '2027. General information, not customs advice.</p></section>')
+    china = (
+        '<section data-jan2027-china-fob-ddp="2027-01-01"><h2>'
+        'FOB vs DDP from China: who carries which cost and risk</h2>'
+        '<p>Updated 1 January 2027. The quote checklist, documents '
+        'and DDP-vs-DAP importer-of-record guidance are above; this '
+        'table covers the FOB decision importers most often get '
+        'wrong.</p>'
+        '<table><thead><tr><th></th><th>FOB (free on board)</th>'
+        '<th>DDP (delivered duty paid)</th></tr></thead><tbody>'
+        '<tr><td>Supplier covers</td><td>Goods delivered on board '
+        'the vessel at the named Chinese port, export cleared.</td>'
+        '<td>Freight, UK duty and import VAT handling bundled to '
+        'your door in one price.</td></tr>'
+        '<tr><td>You arrange/pay</td><td>International freight, UK '
+        'customs clearance, duty and import VAT handling, and final '
+        'delivery \u2014 each itemised in your quote.</td>'
+        '<td>Confirm in writing who is importer of record; if the '
+        'wrong party is, you may be unable to reclaim import VAT '
+        'or evidence the import.</td></tr>'
+        '<tr><td>Choose it when</td><td>You want control of the '
+        'freight booking, clearance on your own EORI and a '
+        'line-by-line landed cost.</td><td>Simplicity matters more '
+        'than line-by-line control, and the importer-of-record and '
+        'VAT position are confirmed before you agree terms.</td></tr>'
+        '</tbody></table>'
+        '<h3>Exclusions to confirm on any China to UK quote</h3>'
+        '<ul><li>Duty and import VAT, if the quote is not DDP or '
+        'they are stated as excluded.</li><li>HMRC inspection, '
+        'storage or demurrage if documents or clearance are '
+        'delayed.</li><li>Licences or certificates for restricted '
+        'goods.</li><li>Delivery constraints at the destination '
+        '(access, booking slots, unloading) not stated in the '
+        'quote.</li><li>Any leg not named: collection, terminal '
+        'handling and final delivery are separate lines, not '
+        'assumptions.</li></ul>'
+        '<p>No fixed transit time or price is published here '
+        'because both depend on mode, scope, origin and '
+        'destination points and the date quoted; compare quotes on '
+        'the same itemised scope. See the <a href="/guides/'
+        'customs-clearance/">UK customs clearance guide</a> or '
+        '<a href="/get-a-quote/">request an itemised quote</a>.'
+        '</p></section>')
+    congestion = (
+        '<section data-jan2027-congestion-dates="2027-01-01"><h2>'
+        'Dates on this page: published, updated, data through</h2>'
+        '<ul><li><strong>Published:</strong> 18 December 2026 '
+        '(this dated edition).</li>'
+        '<li><strong>Updated:</strong> 1 January 2027 (this dating '
+        'note only; the dated figures above are unchanged).</li>'
+        '<li><strong>Data through:</strong> the latest port-'
+        'evidence refresh was 31 December 2026, covering 16 of 17 '
+        'ports. Vessel-data refresh is currently <strong>paused'
+        '</strong>: the VesselAPI free quota stands at 148 of 150 '
+        'calls used and resets on 18 January 2027, so no newer '
+        'vessel figures are published until refresh resumes.</li>'
+        '</ul><p>Nothing on this page is live conditions. Check '
+        'the edition date before using any figure to plan a '
+        'shipment, and confirm current conditions with the '
+        'terminal or your carrier before booking. Unknown does '
+        'not mean normal operations.</p></section>')
+    customs = (
+        '<section data-jan2027-cbam-in-force="2027-01-01"><h2>'
+        'UK CBAM is now in force: law, guidance and Carrgo\u2019s '
+        'service</h2>'
+        '<p>Last verified 1 January 2027. UK CBAM applies to '
+        'imports from <strong>1 January 2027</strong> in the '
+        'aluminium, cement, fertiliser, hydrogen and iron and '
+        'steel sectors (specified commodity codes). The threshold '
+        'tests, Q1 2027 rates and record-keeping detail are in the '
+        'CBAM box on this guide; what follows is how to read '
+        'them.</p>'
+        '<table><thead><tr><th>Layer</th><th>What it is</th></tr>'
+        '</thead><tbody>'
+        '<tr><td><strong>Law</strong></td><td>CBAM applies from '
+        '1 January 2027. Records must be kept from that date for '
+        '6 years, even below the \u00a350,000 threshold, and a '
+        '\u00a3500 fixed penalty is possible if they are not. '
+        'Registration opens 1 January 2028; importers liable in '
+        '2027 must register by <strong>31 January 2028</strong>, '
+        'with the first return and payment due <strong>31 May '
+        '2028</strong>.</td></tr>'
+        '<tr><td><strong>HMRC guidance</strong></td><td>GOV.UK '
+        'guidance explains the two \u00a350,000 threshold tests '
+        '(expect \u00a350,000 or more in the next 30 days, or '
+        '\u00a350,000 or more imported in the previous 12 months, '
+        'counting only imports from 1 January 2027), the records '
+        'to keep and the quarterly rates. Guidance explains the '
+        'law; it is not itself the law.</td></tr>'
+        '<tr><td><strong>Draft, not law</strong></td><td>An '
+        'exemption for EU, EEA or Swiss-origin goods is '
+        '<strong>draft only</strong>. Do not plan on those goods '
+        'being exempt from the threshold or a return unless and '
+        'until it is enacted; keep origin evidence either way. '
+        'Earlier wording on this page presented that exemption as '
+        'settled and was corrected on 1 January 2027.</td></tr>'
+        '<tr><td><strong>Carrgo service</strong></td><td>Carrgo '
+        'can coordinate the freight and UK import declaration and '
+        'flag CBAM-scope commodity codes in your quote. CBAM '
+        'registration, records and returns remain the '
+        'importer\u2019s responsibility.</td></tr>'
+        '</tbody></table>'
+        '<p>Sources checked 1 January 2027: <a href="https://www.'
+        'gov.uk/guidance/keeping-records-for-carbon-border-'
+        'adjustment-mechanism-cbam">GOV.UK \u2014 Keeping records '
+        'for CBAM</a>, <a href="https://www.gov.uk/guidance/work-'
+        'out-the-date-youll-need-to-register-for-carbon-border-'
+        'adjustment-mechanism-cbam">GOV.UK \u2014 Work out the '
+        'date you will need to register for CBAM</a> and '
+        '<a href="https://www.gov.uk/guidance/rates-for-the-'
+        'carbon-border-adjustment-mechanism-cbam">GOV.UK \u2014 '
+        'Rates for CBAM</a>. General information, not tax or '
+        'customs advice.</p></section>')
+    sevington = (
+        '<section id="sevington-2027" data-jan2027-sevington-detail'
+        '="2027-01-01"><h2>Sevington move in detail: what changes '
+        'and what does not</h2>'
+        '<p>Last verified 1 January 2027 against the GOV.UK '
+        'December 2026 update. The summary box is above; this is '
+        'the operational detail for Channel-route shipments.</p>'
+        '<h3>What changes from 7am on Sunday 28 February 2027</h3>'
+        '<ul><li>Sevington Inland Border Facility stops customs '
+        'checks and some processes.</li>'
+        '<li>Route 1 (documentary) and Route 2 (physical) checks, '
+        'inbound and outbound, move to the official check '
+        'locations at <strong>Port of Dover, Western Docks, Lord '
+        'Warden Square, Dover CT17 9DN</strong> and '
+        '<strong>Eurotunnel, Folkestone Services, Junction 11 '
+        'M20, Hythe CT21 4BL</strong>. These are the official '
+        'facility addresses for attending checks, not Carrgo '
+        'addresses.</li>'
+        '<li>Office of Transit checks, ATA and TIR carnet '
+        'processing and licence processing move to the same two '
+        'facilities.</li></ul>'
+        '<h3>What does not change</h3>'
+        '<ul><li>Until 28 February 2027, keep using Sevington and '
+        'existing processes.</li>'
+        '<li>Transit Office of Departure and Destination stays at '
+        'Sevington temporarily, until further notice.</li>'
+        '<li>Sanitary and phytosanitary (SPS) checks stay at '
+        'Sevington Border Control Post.</li></ul>'
+        '<h3>Actions for importers and hauliers</h3>'
+        '<ul><li>Follow the site named in your CDS, GVMS or '
+        'GOV.UK instructions for each movement; attending the '
+        'wrong site means being turned away.</li>'
+        '<li>Brief drivers and agents on the 28 February change '
+        'before the first affected movement, not on the day.</li>'
+        '<li>Keep declaration readiness (EORI, commodity codes, '
+        'documents) ahead of collection so a check-site change '
+        'does not compound a paperwork delay.</li></ul>'
+        '<p>Source: <a href="https://www.gov.uk/government/'
+        'publications/community-common-transit-and-tir-'
+        'newsletters/december-2026-future-customs-infrastructure-'
+        'arrangements-at-sevington-inland-border-facility-update">'
+        'GOV.UK \u2014 Future customs infrastructure arrangements '
+        'at Sevington Inland Border Facility update (December '
+        '2026)</a>, checked 1 January 2027.</p></section>')
+    germany = (
+        '<section data-jan2027-germany-groupage="2027-01-01"><h2>'
+        'Groupage or dedicated load from Germany?</h2>'
+        '<p>Updated 1 January 2027. Documents, EORI and DDP-vs-DAP '
+        'guidance are above; this covers the load decision and '
+        'the Incoterms behind it.</p>'
+        '<table><thead><tr><th></th><th>Groupage (part load)</th>'
+        '<th>Dedicated (full load)</th></tr></thead><tbody>'
+        '<tr><td>Suits</td><td>Smaller consignments sharing '
+        'vehicle space with other cargo.</td><td>Loads that fill '
+        'the vehicle, or cargo that should not be co-loaded.</td>'
+        '</tr><tr><td>Planning</td><td>Consolidation and '
+        'deconsolidation handling at both ends; collection and '
+        'delivery windows follow the groupage schedule.</td>'
+        '<td>Direct collection to delivery on your timing, with '
+        'the crossing and declaration planned around the load.</td>'
+        '</tr><tr><td>Compare on</td><td colspan="2">The same '
+        'itemised scope: collection, crossing, UK customs '
+        'clearance, duty and import VAT handling, and delivery, '
+        'with exclusions stated. A groupage price and a dedicated '
+        'price are not the same product.</td></tr></tbody></table>'
+        '<h3>Incoterms on Germany to UK quotes</h3>'
+        '<table><thead><tr><th>Term</th><th>Supplier covers</th>'
+        '<th>You arrange</th></tr></thead><tbody>'
+        '<tr><td>EXW</td><td>Goods ready at their premises.</td>'
+        '<td>Collection, export and UK import declarations, '
+        'freight and delivery.</td></tr>'
+        '<tr><td>FCA</td><td>Goods delivered, export cleared, to '
+        'the named place or carrier.</td><td>Main carriage, UK '
+        'clearance and delivery.</td></tr>'
+        '<tr><td>FOB</td><td>For sea freight via Hamburg or '
+        'Bremerhaven: goods on board the vessel, export '
+        'cleared.</td><td>Ocean freight, UK clearance and '
+        'delivery.</td></tr>'
+        '<tr><td>DAP</td><td>Carriage to the named UK place; you '
+        'are importer of record.</td><td>UK duty and import VAT '
+        'handling, reclaiming VAT where eligible.</td></tr>'
+        '<tr><td>DDP</td><td>Freight, duty and import VAT handling '
+        'bundled to your door.</td><td>Confirm who is importer of '
+        'record before agreeing terms.</td></tr>'
+        '</tbody></table>'
+        '<p><strong>Dated note:</strong> from 7am on Sunday '
+        '28 February 2027, Sevington customs checks move to Dover '
+        'Western Docks and Eurotunnel Folkestone. See the '
+        '<a href="/guides/customs-clearance/#sevington-2027">'
+        'Sevington update: what changes and what does not</a> '
+        'before planning Channel-route movements around that '
+        'date.</p></section>')
+    plan = {
+        "routes/india-to-uk/index.html": [
+            ("data-jan2027-india-fta-table", india)],
+        "routes/china-to-uk/index.html": [
+            ("data-jan2027-china-fob-ddp", china)],
+        "resources/uk-port-congestion-report/index.html": [
+            ("data-jan2027-congestion-dates", congestion)],
+        "resources/port-congestion-tracker/index.html": [
+            ("data-jan2027-congestion-dates", congestion)],
+        "guides/customs-clearance/index.html": [
+            ("data-jan2027-cbam-in-force", customs),
+            ("data-jan2027-sevington-detail", sevington)],
+        "routes/germany-to-uk/index.html": [
+            ("data-jan2027-germany-groupage", germany)],
+    }
+    # Correct the pre-1-Jan exemption wording wherever it is already
+    # built into the preserved customs guide (box + timeline row).
+    corrections = [
+        ("Exempt goods originating in the <strong>EU, EEA or "
+         "Switzerland</strong> do not count towards the \u00a350,000 "
+         "threshold or a CBAM return, but you must still keep records "
+         "for them, including evidence of origin and of the exemption.",
+         "<strong>Correction, 1 January 2027:</strong> an exemption "
+         "for goods originating in the <strong>EU, EEA or "
+         "Switzerland</strong> is <strong>draft only, not law</strong>. "
+         "Do not treat those goods as exempt from the \u00a350,000 "
+         "threshold or a CBAM return unless and until the exemption "
+         "is enacted; keep records, including evidence of origin, "
+         "either way."),
+        ("EU/EEA/Switzerland-origin exempt goods do not count "
+         "towards the threshold",
+         "the EU/EEA/Switzerland exemption is draft only, not law "
+         "(corrected 1 January 2027)"),
+    ]
+    for rel, blocks in plan.items():
+        page = output_dir / rel
+        if not page.exists():
+            print("january-packages MISSING", rel)
+            continue
+        html = page.read_text(encoding="utf-8", errors="ignore")
+        orig = html
+        for old, new in corrections:
+            html = html.replace(old, new)
+        for marker, block in blocks:
+            if marker in html:
+                continue
+            if "</main>" in html:
+                html = html.replace("</main>", block + "</main>", 1)
+            elif "</body>" in html:
+                html = html.replace("</body>", block + "</body>", 1)
+            else:
+                html = html + block
+        if html != orig:
+            html = re.sub(r'("dateModified"\s*:\s*")[^"]+(")',
+                          r'\g<1>2027-01-01\g<2>', html)
+            html = re.sub(r'(article:modified_time" content=")[^"]+(")',
+                          r'\g<1>2027-01-01\g<2>', html)
+            page.write_text(html, encoding="utf-8")
+            print("january-packages applied", rel)
 
 
 def main():
@@ -5465,6 +5791,7 @@ def main():
     apply_eudr_f47_ev_battery_20261230(gh_pages_dir)
     apply_self_ranking_evidence_20261230(gh_pages_dir)
     apply_customs_timeline_20261230(gh_pages_dir)
+    apply_january_packages_20270101(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
