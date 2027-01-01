@@ -5642,6 +5642,156 @@ def apply_january_packages_20270101(output_dir):
             print("january-packages applied", rel)
 
 
+def apply_maersk_port_charges_20270101(output_dir):
+    """Owner approved 1 Jan 2027 13:10 GMT: Maersk UK port charges
+    effective 1 Jan 2027, verified Maersk primary advisories published
+    28 Dec 2026, checked 1 Jan 2027. Totals are Carrgo Analysis for
+    one container/one entry, new charges only. Existing customs guide
+    + news index only, no new page, titles/metas frozen."""
+    rows = [
+        ("Liverpool","\u00a3103.58","\u00a328.28","\u00a3131.86"),
+        ("London Gateway","\u00a374.21","\u00a324.40","\u00a398.61"),
+        ("Southampton","\u00a354.61","\u00a324.40","\u00a379.01"),
+        ("Tilbury (CNS)","\u00a333.44","\u00a334.19","\u00a367.63"),
+        ("Tilbury (MCP)","\u00a333.40","\u00a334.18","\u00a367.58"),
+        ("Greenock","\u00a334.97","\u00a328.28","\u00a363.25"),
+        ("Teesport","\u00a314.99","\u00a323.57","\u00a338.56"),
+        ("Grangemouth","\u00a337.21","\u2014","\u00a337.21"),
+        ("Thamesport","\u00a318.73","\u00a317.84","\u00a336.57"),
+        ("Portsmouth","\u00a330.49","\u2014","\u00a330.49"),
+        ("Hull","\u00a316.18","\u2014","\u00a316.18"),
+        ("Immingham","\u00a316.18","\u2014","\u00a316.18"),
+        ("Felixstowe","\u00a35.97","\u2014","\u00a35.97"),
+    ]
+    trs = "".join(
+        f"<tr><td>{a}</td><td>{b}</td><td>{c}</td><td><strong>{d}</strong></td></tr>"
+        for a,b,c,d in rows)
+    section = (
+        '<section id="maersk-uk-port-charges-2027" '
+        'data-maersk-port-charges="2027-01-01"><h2>New UK port charges '
+        'on Maersk customs-clearance invoices from 1 January 2027</h2>'
+        '<p>Updated 1 January 2027. From 1 January 2027, a number of UK '
+        'ports have implemented new per-container charges. Maersk passes '
+        'these charges on to customers where Maersk provides the customs '
+        'clearance service, invoices them accordingly and will backdate '
+        'them where applicable. Some import charges were still shown as '
+        'pending in Maersk\u2019s schedule. Port Entry is charged per '
+        'customs entry, not per container. Charges are valid at time of '
+        'shipment and subject to change. Other port charges that did not '
+        'increase at the start of the year are listed separately by '
+        'Maersk and are <strong>not</strong> included in the totals '
+        'below \u2014 so these are the new-charge element only, not the '
+        'full port bill.</p>'
+        '<h3>New import charges totalled by port (Carrgo analysis)</h3>'
+        '<p>\u201cPer container\u201d sums every new per-container charge '
+        'listed for that port; Port Entry is shown separately because it '
+        'is per entry. The final column is a worked example for '
+        '<strong>one container on one entry</strong> only.</p>'
+        '<table><thead><tr><th>Port (import)</th><th>New charges per '
+        'container</th><th>Port Entry (per entry)</th><th>1 container / '
+        '1 entry total</th></tr></thead><tbody>' + trs +
+        '</tbody></table>'
+        '<p>Workings (per container): Liverpool \u00a32.00 inventory + '
+        '\u00a379.19 security/ISPS + \u00a322.39 infrastructure; London '
+        'Gateway \u00a33.09 + \u00a332.30 + \u00a319.07 + \u00a319.75 '
+        'energy adjustment; Southampton \u00a33.09 + \u00a329.96 + '
+        '\u00a321.56; Tilbury CNS \u00a33.09 + \u00a311.40 + '
+        '\u00a312.95 + \u00a36.00, MCP \u00a32.84 + \u00a311.39 + '
+        '\u00a312.95 + \u00a36.22 (MCP inventory taken as \u00a32.84 '
+        'of the \u00a32.84/\u00a33.09 pair Maersk lists; MCP '
+        'infrastructure \u00a312.95, or \u00a315.54 at the Riverside '
+        'RoRo berth \u2014 add \u00a32.59 there); Greenock \u00a32.00 + '
+        '\u00a332.97; Teesport \u00a32.00 + \u00a32.34 + \u00a310.65; '
+        'Grangemouth \u00a32.00 + \u00a315.50 BCP common user + '
+        '\u00a36.21 energy transition + \u00a313.50; Thamesport '
+        '\u00a32.00 + \u00a311.86 + \u00a34.87 emergency fuel; '
+        'Portsmouth \u00a33.09 + \u00a32.40 + \u00a32.00 + \u00a34.50 '
+        '+ \u00a37.50 + \u00a311.00; Hull/Immingham \u00a32.00 + '
+        '\u00a314.18 UK border controls; Felixstowe \u00a32.00 + '
+        '\u00a33.97 emergency fuel.</p>'
+        '<p><strong>Exports:</strong> new Port Inventory charge '
+        '\u00a30.47 per container at every listed UK port, plus '
+        'port-specific items \u2014 Liverpool Port Security \u00a346.20, '
+        'Greenock infrastructure \u00a334.30, Grangemouth \u00a313.50 + '
+        '\u00a36.21, Tilbury \u00a312.95 + \u00a36.22, Teesport '
+        '\u00a310.65 + \u00a32.34, Thamesport Port Entry \u00a38.58 '
+        'per entry.</p>'
+        '<h3>What importers should check</h3><ol>'
+        '<li>Is Maersk doing your clearance? These pass-throughs apply '
+        'where Maersk provides clearance \u2014 other agents or ports '
+        'may differ.</li>'
+        '<li>Liverpool and London Gateway clearance invoices will jump '
+        'most; budget the per-entry charge once per entry, not per box, '
+        'on multi-container entries.</li>'
+        '<li>Backdating: January invoices may be reissued \u2014 query '
+        'any charge not matching your port and entry count.</li>'
+        '<li>This is separate from duty and import VAT and from CBAM '
+        'record-keeping, which also started 1 January 2027.</li></ol>'
+        '<p>Charge names, amounts and dates are verified from Maersk '
+        'primary advisories published 28 December 2026 and checked '
+        '1 January 2027: <a href="https://www.maersk.com/news/articles/'
+        '2026/12/28/uk-import-port-charges-january">Maersk UK import port '
+        'charges</a> and <a href="https://www.maersk.com/news/articles/'
+        '2026/12/28/uk-export-port-charges-january">Maersk UK export port '
+        'charges</a>. Port totals and importer guidance are Carrgo '
+        'analysis from that schedule. Dataset: <a href="/data/'
+        'maersk-uk-port-charges-2027-01-01.csv">Maersk UK port charges '
+        '2027-01-01 (CSV)</a> \u2014 new charges only, methodology and '
+        'source in the file. General information, not customs advice.'
+        '</p></section>')
+    news = (
+        '<section data-maersk-news-update="2027-01-01"><h2>Maersk UK '
+        'port charges from 1 January 2027 \u2014 checked 1 January '
+        '2027</h2><p>New UK port charges apply from 1 January 2027 and '
+        'Maersk passes them on where it provides customs clearance, '
+        'backdating where applicable. Carrgo\u2019s worked totals for '
+        'one container on one entry (new charges only, not the full port '
+        'bill) put Liverpool highest at \u00a3131.86, then London '
+        'Gateway \u00a398.61 and Southampton \u00a379.01; Felixstowe '
+        'is \u00a35.97. Port Entry is per entry, not per container. '
+        'Full table, workings, export charges and importer checks: '
+        '<a href="/guides/customs-clearance/'
+        '#maersk-uk-port-charges-2027">new UK port charges on Maersk '
+        'customs-clearance invoices</a>. Dataset: <a href="/data/'
+        'maersk-uk-port-charges-2027-01-01.csv">CSV, checked 1 January '
+        '2027</a>. Sources: Maersk import and export advisories '
+        'published 28 December 2026, linked in the guide.</p></section>')
+    plan = {
+        "guides/customs-clearance/index.html": (
+            "data-maersk-port-charges", section, None),
+        "news/index.html": (
+            "data-maersk-news-update", news,
+            "<h2>Original data series</h2>"),
+    }
+    for rel, (marker, block, anchor) in plan.items():
+        page = output_dir / rel
+        if not page.exists():
+            print("maersk-port-charges MISSING", rel)
+            continue
+        html = page.read_text(encoding="utf-8", errors="ignore")
+        orig = html
+        if marker not in html:
+            if anchor and anchor in html:
+                html = html.replace(anchor, block + anchor, 1)
+            elif "</main>" in html:
+                html = html.replace("</main>", block + "</main>", 1)
+            elif "</body>" in html:
+                html = html.replace("</body>", block + "</body>", 1)
+            else:
+                html = html + block
+        if rel == "news/index.html":
+            html = html.replace("Updated 21 December 2026.",
+                                  "Updated 1 January 2027.", 1)
+        if html != orig:
+            html = re.sub(r'("dateModified"\s*:\s*")[^"]+(")',
+                          r'\g<1>2027-01-01\g<2>', html)
+            html = re.sub(r'(article:modified_time" content=")[^"]+(")',
+                          r'\g<1>2027-01-01\g<2>', html)
+            page.write_text(html, encoding="utf-8")
+            print("maersk-port-charges applied", rel)
+
+
+
 def main():
     """Generate all static files and push to gh-pages."""
     
@@ -5792,6 +5942,7 @@ def main():
     apply_self_ranking_evidence_20261230(gh_pages_dir)
     apply_customs_timeline_20261230(gh_pages_dir)
     apply_january_packages_20270101(gh_pages_dir)
+    apply_maersk_port_charges_20270101(gh_pages_dir)
 
     update_sitemap_with_indexable_pages(gh_pages_dir)
 
