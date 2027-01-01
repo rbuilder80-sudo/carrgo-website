@@ -145,8 +145,8 @@ export default function PortCongestion() {
   return (
     <>
       <Seo
-        title="UK Port Congestion Tracker | Updated 18 Dec 2026 | Carrgo"
-        description="Port congestion tracker for 17 UK and Ireland ports, checked 18 Dec 2026: primary-source operating notices for Felixstowe, Southampton and London Gateway."
+        title="UK Port Congestion Tracker | Updated 31 Dec 2026 | Carrgo"
+        description="UK port congestion tracker for 17 UK and Ireland ports, checked 31 Dec 2026: Dublin 15 vessels inbound, Belfast 11, Immingham 10; dated evidence, not live."
         canonical="https://www.carrgo.co.uk/resources/port-congestion-tracker/"
         ogUrl="https://www.carrgo.co.uk/resources/port-congestion-tracker/"
         ogImage="https://www.carrgo.co.uk/og-image.png"
@@ -274,6 +274,6 @@ export default function PortCongestion() {
         </summary>
         <div className="p-3"><QuickQuote id="port-quote-mobile" /></div>
       </details>
-    <section className="py-10"><div className="container mx-auto px-4"><p>Felixstowe snapshot (18 Dec 2026): 4 inbound / 47 events in the latest.json source used by the congestion report.</p><h2>Plan your shipment around UK port conditions</h2><p>Compare routes and clearance before you book: <a href="/routes/china-to-uk/">China to UK shipping</a>, <a href="/routes/pakistan-to-uk/">Pakistan to UK shipping</a>, <a href="/routes/india-to-uk/">India to UK shipping</a> , <a href="/routes/germany-to-uk/">Germany to UK freight</a>, <a href="/routes/usa-to-uk/">USA to UK shipping</a>, <a href="/routes/vietnam-to-uk/">Vietnam to UK freight</a>, <a href="/routes/france-to-uk/">France to UK freight</a> and <a href="/services/customs-clearance/">UK customs clearance</a>. Each route page lets you request an itemised quote with customs and delivery itemised separately.</p></div></section></>
+    <section className="py-10"><div className="container mx-auto px-4"><p>Felixstowe snapshot (31 Dec 2026): 4 inbound / 17 events in the latest.json source used by the congestion report.</p><h2>Plan your shipment around UK port conditions</h2><p>Compare routes and clearance before you book: <a href="/routes/china-to-uk/">China to UK shipping</a>, <a href="/routes/pakistan-to-uk/">Pakistan to UK shipping</a>, <a href="/routes/india-to-uk/">India to UK shipping</a> , <a href="/routes/germany-to-uk/">Germany to UK freight</a>, <a href="/routes/usa-to-uk/">USA to UK shipping</a>, <a href="/routes/vietnam-to-uk/">Vietnam to UK freight</a>, <a href="/routes/france-to-uk/">France to UK freight</a> and <a href="/services/customs-clearance/">UK customs clearance</a>. Each route page lets you request an itemised quote with customs and delivery itemised separately.</p></div></section></>
   );
 }

@@ -45,10 +45,10 @@ ROUTES = {
 <p>How it works is simple. You send us the goods, weight and size. We send one clear quote. The quote lists each cost. There are no hidden fees. We then book the ship or plane. We clear customs. We deliver to your warehouse.</p>
 <h2>What your itemised quote includes</h2>
 <p>Every Carrgo quote separates: origin collection and export customs; ocean, air or rail freight with its charging basis (per CBM for LCL, per container for FCL, chargeable weight for air); UK port and devanning charges; CDS customs entry, duty and import VAT treatment (including postponed VAT accounting where eligible); and final delivery to your warehouse or Amazon FBA centre. The validity period and exclusions — such as examination, storage and demurrage or detention — are stated on the quote, so you can compare any forwarder on the same scope.</p>
-<p>To quote we need: origin, destination postcode, goods description and commodity code if known, weight, dimensions or CBM, Incoterm and ready date. See <a href="/services/customs-clearance/">customs clearance UK</a>, <a href="/routes/china-to-uk/">China to UK shipping</a> and the dated <a href="/resources/uk-port-congestion-report/">UK port congestion report (23 Dec 2026)</a> before you book.</p>
+<p>To quote we need: origin, destination postcode, goods description and commodity code if known, weight, dimensions or CBM, Incoterm and ready date. See <a href="/services/customs-clearance/">customs clearance UK</a>, <a href="/routes/china-to-uk/">China to UK shipping</a> and the dated <a href="/resources/uk-port-congestion-report/">UK port congestion report (31 Dec 2026)</a> before you book.</p>
 <p>Compare <a href="https://www.carrgo.co.uk/services/air-freight/">door-to-door air freight</a>, <a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK shipping</a> and <a href="https://www.carrgo.co.uk/routes/turkey-to-uk/">Turkey to UK freight</a> for your route and delivery requirements.</p>
 <p data-bridge-release="2026-12-21">Shipping from Europe or further afield? Compare <a href="/routes/germany-to-uk/">Germany to UK road and sea freight</a>, <a href="/routes/usa-to-uk/">USA to UK shipping</a>, <a href="/routes/vietnam-to-uk/">Vietnam to UK freight</a> and <a href="/routes/france-to-uk/">France to UK freight</a> for your origin, then check <a href="/services/customs-clearance/">UK customs clearance</a> before you book — port conditions, transit and clearance are planned together in one itemised quote.</p>
-<p>Before you book, check the dated <a href="/resources/uk-port-congestion-report/">UK port congestion report (23 Dec 2026)</a> and <a href="/resources/port-congestion-tracker/">UK port evidence tracker</a>, then read the <a href="/guides/customs-clearance/">UK customs clearance guide</a>. Browse all <a href="https://www.carrgo.co.uk/services/">freight services</a>, or read <a href="https://www.carrgo.co.uk/news/">Carrgo Freight News</a> for dated updates with sources and methodology.</p>
+<p>Before you book, check the dated <a href="/resources/uk-port-congestion-report/">UK port congestion report (31 Dec 2026)</a> and <a href="/resources/port-congestion-tracker/">UK port evidence tracker</a>, then read the <a href="/guides/customs-clearance/">UK customs clearance guide</a>. Browse all <a href="https://www.carrgo.co.uk/services/">freight services</a>, or read <a href="https://www.carrgo.co.uk/news/">Carrgo Freight News</a> for dated updates with sources and methodology.</p>
 <p>New to importing? Start with the <a href="https://www.carrgo.co.uk/guides/">UK import guides</a>. North West businesses can see <a href="https://www.carrgo.co.uk/freight-forwarder-manchester/">freight forwarder Manchester</a> and <a href="https://www.carrgo.co.uk/customs-clearance-manchester/">customs clearance Manchester</a>, or browse the <a href="https://www.carrgo.co.uk/sitemap/">full sitemap</a>.</p>
 """,
         "ogImage": "https://www.carrgo.co.uk/og-image.png",
@@ -1139,11 +1139,11 @@ ROUTES = {
         ]
     },
     "/resources/port-congestion-tracker": {
-        "title": "UK Port Congestion Tracker | Updated 18 Dec 2026 | Carrgo",
-        "description": "UK port congestion tracker for 17 UK and Ireland ports, checked 18 Dec 2026: dated port congestion UK evidence for Felixstowe, Southampton and London Gateway.",
+        "title": "UK Port Congestion Tracker | Updated 31 Dec 2026 | Carrgo",
+        "description": "UK port congestion tracker for 17 UK and Ireland ports, checked 31 Dec 2026: Dublin 15 vessels inbound, Belfast 11, Immingham 10; dated evidence, not live.",
         "keywords": "uk port congestion evidence, port operating notices, felixstowe port status, southampton port status, liverpool port notices, dublin port notices",
         "canonical": "https://www.carrgo.co.uk/resources/port-congestion-tracker/",
-        "h1": "UK Port Congestion Tracker — UK &amp; Ireland Ports", "staticBody": """<p>This tracker records dated UK port congestion evidence — port congestion in the UK and Ireland from primary-source operating notices, with unknowns kept unknown. For the latest dated edition see the <a href="/resources/uk-port-congestion-report/">UK port congestion report (23 Dec 2026)</a>.</p><p>Felixstowe snapshot (18 Dec 2026): 4 inbound / 47 events in the latest.json source used by the congestion report.</p><h2>Plan your shipment</h2><ul><li><a href="https://www.carrgo.co.uk/resources/uk-port-congestion-report/">UK port congestion report — 23 Dec 2026</a></li><li><a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK shipping</a></li><li><a href="https://www.carrgo.co.uk/routes/pakistan-to-uk/">Pakistan to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/india-to-uk/">India to UK freight</a></li><li><a href="https://www.carrgo.co.uk/resources/post-brexit-customs-guide/">UK customs clearance guide</a></li><li><a href="https://www.carrgo.co.uk/routes/germany-to-uk/">Germany to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/usa-to-uk/">USA to UK shipping</a></li><li><a href="https://www.carrgo.co.uk/routes/vietnam-to-uk/">Vietnam to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/france-to-uk/">France to UK freight</a></li><li><a href="https://www.carrgo.co.uk/get-a-quote/">Get a freight quote</a></li></ul><section data-cite-dataset="2026-12-18"><h2>Cite this dataset</h2><p>Figshare DOI: <a href="https://doi.org/10.6084/m9.figshare.35491909">10.6084/m9.figshare.35491909</a>. Zenodo DOI: <a href="https://doi.org/10.5281/zenodo.25627250">10.5281/zenodo.25627250</a>. CC BY 4.0, dated 18 Dec 2026; inbound vessels observed is not a congestion score.</p></section><p>Port conditions affect each origin differently: European road freight can reroute between crossings, while deep-sea arrivals from China, Pakistan, Vietnam and the USA are tied to the discharge port. Check the dated evidence above, then plan the route and customs together.</p>""",
+        "h1": "UK Port Congestion Tracker — UK &amp; Ireland Ports", "staticBody": """<p>This tracker records dated UK port congestion evidence — port congestion in the UK and Ireland from primary-source operating notices, with unknowns kept unknown. For the latest dated edition see the <a href="/resources/uk-port-congestion-report/">UK port congestion report (31 Dec 2026)</a>.</p><p>Felixstowe snapshot (31 Dec 2026): 4 inbound / 17 events in the latest.json source used by the congestion report.</p><h2>Plan your shipment</h2><ul><li><a href="https://www.carrgo.co.uk/resources/uk-port-congestion-report/">UK port congestion report — 31 Dec 2026</a></li><li><a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK shipping</a></li><li><a href="https://www.carrgo.co.uk/routes/pakistan-to-uk/">Pakistan to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/india-to-uk/">India to UK freight</a></li><li><a href="https://www.carrgo.co.uk/resources/post-brexit-customs-guide/">UK customs clearance guide</a></li><li><a href="https://www.carrgo.co.uk/routes/germany-to-uk/">Germany to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/usa-to-uk/">USA to UK shipping</a></li><li><a href="https://www.carrgo.co.uk/routes/vietnam-to-uk/">Vietnam to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/france-to-uk/">France to UK freight</a></li><li><a href="https://www.carrgo.co.uk/get-a-quote/">Get a freight quote</a></li></ul><section data-cite-dataset="2026-12-18"><h2>Cite this dataset</h2><p>Figshare DOI: <a href="https://doi.org/10.6084/m9.figshare.35491909">10.6084/m9.figshare.35491909</a>. Zenodo DOI: <a href="https://doi.org/10.5281/zenodo.25627250">10.5281/zenodo.25627250</a>. CC BY 4.0, dated 18 Dec 2026; inbound vessels observed is not a congestion score.</p></section><p>Port conditions affect each origin differently: European road freight can reroute between crossings, while deep-sea arrivals from China, Pakistan, Vietnam and the USA are tied to the discharge port. Check the dated evidence above, then plan the route and customs together.</p>""",
         "ogImage": "https://www.carrgo.co.uk/og-image.png"
     ,
         "structuredData": [
@@ -1307,7 +1307,7 @@ ROUTES = {
 <li>Commercial invoice and packing list</li>
 <li>Customs value, duty, VAT and origin evidence</li>
 </ul>
-<h2>Plan the route alongside customs</h2><ul><li><a href="https://www.carrgo.co.uk/resources/port-congestion-tracker/">UK port congestion tracker</a></li><li><a href="https://www.carrgo.co.uk/resources/uk-port-congestion-report/">UK port congestion report — 18 Dec 2026</a></li><li><a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/pakistan-to-uk/">Pakistan to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/india-to-uk/">India to UK freight</a></li><li><a href="https://www.carrgo.co.uk/quote/">Get a freight quote</a></li></ul><p>Need the declaration handled for you? See <a href="https://www.carrgo.co.uk/services/customs-clearance/">UK customs clearance service</a> for scope and documents.</p>
+<h2>Plan the route alongside customs</h2><ul><li><a href="https://www.carrgo.co.uk/resources/port-congestion-tracker/">UK port congestion tracker</a></li><li><a href="https://www.carrgo.co.uk/resources/uk-port-congestion-report/">UK port congestion report — 31 Dec 2026</a></li><li><a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/pakistan-to-uk/">Pakistan to UK freight</a></li><li><a href="https://www.carrgo.co.uk/routes/india-to-uk/">India to UK freight</a></li><li><a href="https://www.carrgo.co.uk/quote/">Get a freight quote</a></li></ul><p>Need the declaration handled for you? See <a href="https://www.carrgo.co.uk/services/customs-clearance/">UK customs clearance service</a> for scope and documents.</p>
 <p data-bridge-release="2026-12-21">Shipping from Europe or further afield? Compare <a href="https://www.carrgo.co.uk/routes/germany-to-uk/">Germany to UK road and sea freight</a>, <a href="https://www.carrgo.co.uk/routes/usa-to-uk/">USA to UK shipping</a>, <a href="https://www.carrgo.co.uk/routes/vietnam-to-uk/">Vietnam to UK freight</a> and <a href="https://www.carrgo.co.uk/routes/france-to-uk/">France to UK freight</a> alongside the route above, then check <a href="https://www.carrgo.co.uk/services/customs-clearance/">UK customs clearance</a> before you book — port conditions, transit and clearance are planned together in one itemised quote.</p>
 <p><a href="https://www.carrgo.co.uk/get-a-quote/">Get customs clearance help</a></p>
 """,
@@ -1795,7 +1795,7 @@ for slug, port_name in PORT_EVIDENCE_NAMES.items():
         "staticBody": f"""
 <h2>Current congestion measurements: unknown</h2>
 <p>No comparable, timestamped primary measurement has been verified for {port_name} port-wide waiting time, vessel queues, berth utilisation or congestion. Unknown does not mean normal operations.</p>
-<p>Evidence basis: dated primary notices only; last full port-evidence refresh 31 Dec 2026 (VesselAPI quota 148/150 used, resets 18 Jan 2027 — freshness capped until then, no figure is estimated to fill the gap).</p><p><a href="/resources/port-congestion-tracker/">Check dated primary notices and limitations</a>, read the <a href="/resources/uk-port-congestion-report/">UK port congestion report archive (23 Dec 2026)</a>, or <a href="/get-a-quote/">ask about a shipment through {port_name}</a>.</p>
+<p>Evidence basis: dated primary notices only; last full port-evidence refresh 31 Dec 2026 (VesselAPI quota 148/150 used, resets 18 Jan 2027 — freshness capped until then, no figure is estimated to fill the gap).</p><p><a href="/resources/port-congestion-tracker/">Check dated primary notices and limitations</a>, read the <a href="/resources/uk-port-congestion-report/">UK port congestion report archive (31 Dec 2026)</a>, or <a href="/get-a-quote/">ask about a shipment through {port_name}</a>.</p>
 """,
     })
 
@@ -3332,7 +3332,7 @@ def apply_ctr_citation_20261225(output_dir):
     if report.exists():
         h = report.read_text(encoding="utf-8", errors="ignore")
         h = h.replace("<title>UK Port Congestion Report | Carrgo</title>",
-                      "<title>UK Port Congestion Report 18 Dec 2026 | 17 Ports | Carrgo</title>")
+                      "<title>UK Port Congestion Report 31 Dec 2026 | 17 Ports | Carrgo</title>")
         report.write_text(h, encoding="utf-8")
     cite = ('<section data-cite-dataset="2026-12-18"><h2>Cite this dataset</h2>'
             '<p>UK and Ireland ports: inbound vessels observed, 18 December 2026. '
@@ -3404,7 +3404,7 @@ def apply_internal_pages_20261225(output_dir):
     }
     editions = ["2026-09-11", "2026-09-18", "2026-09-25", "2026-10-09",
                 "2026-10-16", "2026-10-23", "2026-10-30", "2026-12-18",
-                "2026-12-23"]
+                "2026-12-23", "2026-12-31"]
     edition_links = (
         '<section data-internal-pages-20261225="editions">'
         '<h2>Dated report editions</h2><ul>'
@@ -4530,11 +4530,9 @@ def apply_intelligence_20261228(output_dir):
         '<p>These pages are a <strong>dated snapshot, not live '
         'conditions</strong> and not a guarantee of berthing, waiting time '
         'or turnaround on the day your vessel arrives. The latest dated '
-        'report edition in the archive is <strong>23 December 2026</strong>; '
-        'the tracker was last updated <strong>18 December 2026</strong>. '
-        'Port evidence sources were checked again on 28 December 2026 for '
-        'this note; that check does not update the dated figures, and the '
-        'archive editions are unchanged.</p>'
+        'report edition in the archive is <strong>31 December 2026</strong> '
+        '(published 1 January 2027); the tracker was last updated '
+        '<strong>31 December 2026</strong>.</p>'
         '<p>Sources behind the dated figures: VesselAPI vessel-movement '
         'counts (vessels inbound and port events for the 24 hours to the '
         'check time), primary-source port operating notices, and, for the '
@@ -5422,10 +5420,9 @@ def apply_january_packages_20270101(output_dir):
     congestion = (
         '<section data-jan2027-congestion-dates="2027-01-01"><h2>'
         'Dates on this page: published, updated, data through</h2>'
-        '<ul><li><strong>Published:</strong> 18 December 2026 '
-        '(this dated edition).</li>'
-        '<li><strong>Updated:</strong> 1 January 2027 (this dating '
-        'note only; the dated figures above are unchanged).</li>'
+        '<ul><li><strong>Published:</strong> 1 January 2027 '
+        '(31 December 2026 dated edition).</li>'
+        '<li><strong>Updated:</strong> 1 January 2027.</li>'
         '<li><strong>Data through:</strong> the latest port-'
         'evidence refresh was 31 December 2026, covering 16 of 17 '
         'ports. Vessel-data refresh is currently <strong>paused'
