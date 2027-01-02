@@ -23,30 +23,32 @@ def normalize_page_url(url):
 # === Route metadata: pain-point-focused SEO for every page ===
 ROUTES = {
     "/": {
-        "title": "UK Freight Forwarder | Sea, Air & Customs Quotes | Carrgo",
-        "description": "UK freight forwarder: sea, air and door-to-door imports with customs, delivery and dated UK port evidence. Get an itemised quote.",
+        "title": "Freight Forwarder UK | Itemised Shipping & Customs Quote | Carrgo",
+        "description": "UK freight forwarder for commercial importers: China, India and Europe to UK shipping with customs clearance, dated port evidence and one itemised quote.",
         "keywords": "freight forwarder uk, china to uk shipping, usa to uk shipping, customs clearance uk, sea freight uk",
         "canonical": "https://www.carrgo.co.uk/",
-        "h1": "UK Freight Forwarder for Cargo Shipping and Customs",
+        "h1": "Freight Forwarder UK for Commercial Importers",
         "staticBody": """
-<h2>Cargo services for UK importers and exporters</h2>
-<p>Carrgo is a UK freight forwarder for businesses that need cargo services, shipping and cargo support by sea, air, road or rail. We handle collection, freight booking, customs clearance, tracking and final delivery in one quote.</p>
+<h2>Shipping to the UK with customs and delivery in one itemised quote</h2>
+<p>Carrgo is a UK freight forwarder for commercial importers shipping from China, India, Europe and the USA. One itemised quote separates freight, UK port charges, customs clearance, duty and VAT treatment and final delivery, with validity and exclusions stated, so you can compare forwarders on total landed scope.</p>
+<p>Start with your route: <a href="/routes/china-to-uk/">China to UK shipping</a>, <a href="/routes/india-to-uk/">India to UK shipping</a> or <a href="/routes/germany-to-uk/">Germany to UK freight</a>, check <a href="/services/customs-clearance/">UK customs clearance</a> and the dated <a href="/resources/uk-port-congestion-report/">UK port congestion report (31 Dec 2026)</a>, then <a href="/get-a-quote/">request an itemised freight quote</a>.</p>
 <p>Compare Carrgo with other UK freight forwarders on total landed scope — freight, customs, port charges and delivery — not on the ocean rate alone.</p>
 <p><a href="https://www.carrgo.co.uk/cargo-shipping-company/">Compare freight forwarding services</a> before you request a quote.</p>
-<h2>Customs clearance UK, China to UK and USA to UK shipping</h2>
+<h2>Route and customs pages for UK importers</h2>
 <p>Need customs clearance in the UK? We clear your goods at UK ports. We work out duty and VAT. We book delivery to your door. One quote covers it all.</p>
 <ul>
 <li><a href="https://www.carrgo.co.uk/services/customs-clearance/">Customs clearance UK</a> — import and export entries, duty and VAT.</li>
 <li><a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK shipping</a> — sea, rail and air, door to door.</li>
 <li><a href="https://www.carrgo.co.uk/routes/usa-to-uk/">USA to UK shipping</a> — sea and air freight with customs included.</li>
 <li><a href="https://www.carrgo.co.uk/services/sea-freight/">Sea freight UK</a> — full loads and shared loads.</li>
-<li><a href="https://www.carrgo.co.uk/services/air-freight/">Air freight to the UK</a> — fast door-to-door delivery.</li>
+<li><a href="https://www.carrgo.co.uk/routes/india-to-uk/">India to UK shipping</a> — sea freight with customs itemised.</li>
+<li><a href="https://www.carrgo.co.uk/resources/port-congestion-tracker/">UK port evidence tracker</a> — dated port observations before you book.</li>
 </ul>
-<p>How it works is simple. You send us the goods, weight and size. We send one clear quote. The quote lists each cost. There are no hidden fees. We then book the ship or plane. We clear customs. We deliver to your warehouse.</p>
+<p>How it works is simple. You send us the goods, weight and size. We send one clear quote. The quote lists each cost. Exclusions are stated on the quote. We then book the shipment. We clear customs. We deliver to your warehouse.</p>
 <h2>What your itemised quote includes</h2>
 <p>Every Carrgo quote separates: origin collection and export customs; ocean, air or rail freight with its charging basis (per CBM for LCL, per container for FCL, chargeable weight for air); UK port and devanning charges; CDS customs entry, duty and import VAT treatment (including postponed VAT accounting where eligible); and final delivery to your warehouse or Amazon FBA centre. The validity period and exclusions — such as examination, storage and demurrage or detention — are stated on the quote, so you can compare any forwarder on the same scope.</p>
 <p>To quote we need: origin, destination postcode, goods description and commodity code if known, weight, dimensions or CBM, Incoterm and ready date. See <a href="/services/customs-clearance/">customs clearance UK</a>, <a href="/routes/china-to-uk/">China to UK shipping</a> and the dated <a href="/resources/uk-port-congestion-report/">UK port congestion report (31 Dec 2026)</a> before you book.</p>
-<p>Compare <a href="https://www.carrgo.co.uk/services/air-freight/">door-to-door air freight</a>, <a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK shipping</a> and <a href="https://www.carrgo.co.uk/routes/turkey-to-uk/">Turkey to UK freight</a> for your route and delivery requirements.</p>
+<p>Compare <a href="https://www.carrgo.co.uk/routes/china-to-uk/">China to UK shipping</a>, <a href="https://www.carrgo.co.uk/routes/india-to-uk/">India to UK shipping</a> and <a href="https://www.carrgo.co.uk/routes/turkey-to-uk/">Turkey to UK freight</a> for your route and delivery requirements.</p>
 <p data-bridge-release="2026-12-21">Shipping from Europe or further afield? Compare <a href="/routes/germany-to-uk/">Germany to UK road and sea freight</a>, <a href="/routes/usa-to-uk/">USA to UK shipping</a>, <a href="/routes/vietnam-to-uk/">Vietnam to UK freight</a> and <a href="/routes/france-to-uk/">France to UK freight</a> for your origin, then check <a href="/services/customs-clearance/">UK customs clearance</a> before you book — port conditions, transit and clearance are planned together in one itemised quote.</p>
 <p>Before you book, check the dated <a href="/resources/uk-port-congestion-report/">UK port congestion report (31 Dec 2026)</a> and <a href="/resources/port-congestion-tracker/">UK port evidence tracker</a>, then read the <a href="/guides/customs-clearance/">UK customs clearance guide</a>. Browse all <a href="https://www.carrgo.co.uk/services/">freight services</a>, or read <a href="https://www.carrgo.co.uk/news/">Carrgo Freight News</a> for dated updates with sources and methodology.</p>
 <p>New to importing? Start with the <a href="https://www.carrgo.co.uk/guides/">UK import guides</a>. North West businesses can see <a href="https://www.carrgo.co.uk/freight-forwarder-manchester/">freight forwarder Manchester</a> and <a href="https://www.carrgo.co.uk/customs-clearance-manchester/">customs clearance Manchester</a>, or browse the <a href="https://www.carrgo.co.uk/sitemap/">full sitemap</a>.</p>
@@ -4243,7 +4245,7 @@ def apply_bing_fixes_20261228(output_dir):
        address added; congestion winner untouched.
     """
     h1_pages = {
-        "index.html": "UK Freight Forwarder for Cargo Shipping and Customs",
+        "index.html": "Freight Forwarder UK for Commercial Importers",
         "about/index.html": "About Carrgo \u2014 UK Freight Forwarder Based in Bolton",
         "contact/index.html": "Contact Carrgo \u2014 Freight Forwarding Support",
         "resources/container-size-guide/index.html":

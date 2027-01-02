@@ -23,7 +23,7 @@ const faqData = [
 
 /* ── Data ── */
 const services = [
-  { icon: Ship, title: 'UK Freight Forwarder | Sea, Air & Customs Quotes | Carrgo', desc: 'FCL & LCL container shipping worldwide to UK ports', href: '/services/sea-freight' },
+  { icon: Ship, title: 'Sea Freight', desc: 'FCL & LCL container shipping worldwide to UK ports', href: '/services/sea-freight' },
   { icon: Plane, title: 'Door-to-Door Air Freight', desc: 'Express & economy air cargo with customs and final delivery', href: '/services/air-freight' },
   { icon: Truck, title: 'Road Freight', desc: 'FTL & LTL European haulage to and from the UK', href: '/services/road-freight' },
   { icon: TrainFront, title: 'Rail Freight', desc: 'China to UK via New Silk Road — 14-20 days', href: '/services/rail-freight-china-uk' },
@@ -132,8 +132,8 @@ export default function Home() {
       <meta itemProp="name" content="Freight Forwarder UK &amp; Ireland | Sea, Air, Road &amp; Rail Shipping | Carrgo" />
       <meta itemProp="description" content="Carrgo coordinates UK and Ireland sea freight, air cargo, road haulage, rail freight and customs support." />
       <Seo
-        title="UK Freight Forwarder | Sea, Air & Customs Quotes | Carrgo"
-        description="UK freight forwarder for sea, air and door-to-door imports via Felixstowe, Southampton and London Gateway — itemised quote with customs and delivery."
+        title="Freight Forwarder UK | Itemised Shipping & Customs Quote | Carrgo"
+        description="UK freight forwarder for commercial importers: China, India and Europe to UK shipping with customs clearance, dated port evidence and one itemised quote."
         keywords="cargo services uk, freight forwarder uk, freight forwarding company uk, shipping and cargo services, cargo transportation, cargo logistics, cargo freight forwarding, cargo forwarder, shipping company uk, logistics company, freight company, freight forwarding services, sea freight services uk, air freight quotes, customs clearance agents uk, container shipping uk, shipping from china to uk, freight quote uk, freight forwarder northern ireland, belfast port freight, dublin port customs clearance, amazon fba freight uk, door to door freight"
         ogUrl="https://www.carrgo.co.uk/"
         canonical="https://www.carrgo.co.uk/"
@@ -195,16 +195,16 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h1 id="hero-heading" itemProp="name" className="text-4xl lg:text-5xl font-extrabold leading-tight mb-4">
-                UK Freight Forwarder for Cargo Services and Fast Quotes
+                Freight Forwarder UK for Commercial Importers
               </h1>
               {/* Direct answer block for AI search readiness */}
               <div className="bg-white/10 backdrop-blur rounded-lg p-4 mb-6 border border-white/20" itemScope itemType="https://schema.org/Answer">
                 <p className="text-lg text-white leading-relaxed" itemProp="text">
-                  <strong className="text-green-300">Carrgo provides UK cargo services and freight coordination</strong>, covering sea freight (FCL/LCL), door-to-door air freight, road haulage, rail freight, customs support and final delivery. Quote scope is matched to the shipment details supplied.
+                  <strong className="text-green-300">Carrgo is a UK freight forwarder for commercial importers</strong> shipping from China, India, Europe and the USA, with customs clearance and final delivery in one itemised quote. Freight, port charges, duty and VAT treatment, validity and exclusions are separated so you can compare total landed scope.
                 </p>
               </div>
               <p className="text-xl text-brand-100 mb-8 leading-relaxed">
-                <span itemProp="description">Cargo services for sea freight, air cargo, road haulage, rail freight, and customs clearance.</span> Get an all-inclusive door-to-door shipment-specific shipping quote.
+                <span itemProp="description">China, India and Europe to UK shipping with customs clearance and dated UK port evidence.</span> Request a shipment-specific itemised quote.
               </p>
 
             </div>
